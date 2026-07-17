@@ -416,6 +416,10 @@
   #chpanel .ch .cp{font-size:10px;color:var(--plasma)}
   #chpanel .ch .cr{margin-left:auto;font-size:10px;color:#ffd96a;white-space:nowrap}
   #chpanel .ch .cd{font-size:10.5px;color:var(--dim);line-height:1.5;margin-top:3px}
+  #chpanel .ch .chk{color:#7fe6a0}
+  /* the active Field Scout wears its cyan tag in the Compendium roster */
+  #codex .sp .scouttag{font:600 8px var(--ui);letter-spacing:.09em;color:#6fd3ff;
+    border:1px solid rgba(111,211,255,0.5);border-radius:999px;padding:1px 6px;margin-left:5px;vertical-align:1px;white-space:nowrap}
   #events{position:fixed;top:calc(var(--topbar-h,100px) + 80px);left:18px;z-index:12;width:318px;max-height:min(64vh,560px);overflow-y:auto;display:none;
     background:var(--glass);border:1px solid var(--glass-brd);border-radius:15px;padding:11px;
     backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 18px 50px rgba(0,0,0,0.55)}
@@ -458,6 +462,20 @@
   #duelbox #duel-log{margin:10px 0 0;max-height:160px;overflow-y:auto;font-size:10.5px;line-height:1.55;color:#cfd6f2;
     background:rgba(5,6,12,0.55);border:1px solid var(--glass-brd);border-radius:10px;padding:8px 10px}
   #duelbox #duel-log .crit{color:#ffcf8a;font-weight:600}
+  /* MUD-style chronicle (v1.2.6, Dakk): color carries the meaning — no bold.
+     Your side cyan, theirs ember; damage yellow, misses dim, staggers gold,
+     burns orange, mends green, lifesteal violet, thorns lime, deaths red. */
+  #duelbox #duel-log .dl-you{color:#6fd3ff}
+  #duelbox #duel-log .dl-foe{color:#ffb08a}
+  #duelbox #duel-log .dl-dmg{color:#e8d27f}
+  #duelbox #duel-log .dl-miss{color:var(--faint);font-style:italic}
+  #duelbox #duel-log .dl-stun{color:#ffd96a}
+  #duelbox #duel-log .dl-burn{color:#ff9a5a}
+  #duelbox #duel-log .dl-heal{color:#7fe6a0}
+  #duelbox #duel-log .dl-ls{color:#d6a0ff}
+  #duelbox #duel-log .dl-tb{color:#a8e87f}
+  #duelbox #duel-log .dl-ex{color:#ff8a72}
+  #duelbox #duel-log .dl-death{color:#ff5a4a}
   #duelbox #duel-result{font:600 13px var(--ui);text-align:center;margin:10px 0 2px;color:var(--ink)}
   #duelbox #duel-setup{margin:10px 0 0}
   #duelbox .dnote{font-size:10.5px;color:var(--faint);line-height:1.55;margin:0 0 8px}
@@ -541,6 +559,20 @@
     font:12px/1.45 var(--body);color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,0.5);cursor:pointer;
     backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);animation:tin .3s ease}
   #toast .tst .tt{font-family:var(--ui);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--plasma);margin-bottom:2px}
+  /* MUD event language: toasts + tray tinted by event class (edge stripe +
+     title color) — harm red, milestone gold, resource gain green, info calm */
+  #toast .tst.tk-harm{border-left:3px solid #ff5a4a}
+  #toast .tst.tk-harm .tt{color:#ff8a72}
+  #toast .tst.tk-gold{border-left:3px solid #ffd96a}
+  #toast .tst.tk-gain{border-left:3px solid #7fe6a0}
+  #toast .tst.tk-gain .tt{color:#7fe6a0}
+  #toast .tst.tk-info{border-left:3px solid rgba(150,162,210,0.55)}
+  #toast .tst.tk-info .tt{color:#9fc2ff}
+  #tray .nt.tk-harm .dot{background:#ff5a4a;box-shadow:0 0 7px rgba(255,90,74,0.7)}
+  #tray .nt.tk-harm .tt{color:#ff8a72}
+  #tray .nt.tk-gain .dot{background:#7fe6a0;box-shadow:0 0 7px rgba(127,230,160,0.7)}
+  #tray .nt.tk-gain .tt{color:#9fe6b8}
+  #tray .nt.tk-info .dot{background:#9fc2ff;box-shadow:0 0 7px rgba(159,194,255,0.6)}
   @keyframes tin{from{transform:translateY(10px);opacity:0}to{transform:none;opacity:1}}
 
   /* ---- panel share / name buttons & life scan row ---- */
@@ -1289,7 +1321,7 @@
   <h3>Celestial Frontier</h3>
   <div class="lore">
     <p>You are not the first to chart this universe. An order of explorers came before you — the <em>Pathfinders</em> — and for an age their beacons mapped the dark. Then, one by one, the beacons went quiet. They died a single discovery short of completing their master survey.</p>
-    <p>What they left behind: nine unclaimed <em>Signatures</em>; field notes that swear the spectrum runs <em>deeper than Prismatic</em>; and scattered warnings of <em>named titans</em> that rule the worlds where it runs deepest. Document a worthy example of every Signature, and the completed Codex will reveal what no chart has ever shown — the <em>Celestial Frontier</em>.</p>
+    <p>What they left behind: nine unclaimed <em>Signatures</em>; field notes that swear the spectrum runs <em>deeper than Prismatic</em>; and scattered warnings of <em>named titans</em> that rule the worlds where it runs deepest. Document a worthy example of every Signature, and the completed Prime Codex will reveal what no chart has ever shown — the <em>Celestial Frontier</em>.</p>
     <p class="creed">Master the infinite — you cannot finish it. But you can become the first <em>Celestial Pathfinder</em>.</p>
   </div>
   <p class="nnote">First, what shall the stars call <em>you</em>?</p>
@@ -5561,10 +5593,12 @@ function renderPanel(p, isLocked){
         /* prefixes must match the ACTUAL descriptor strings: airless worlds
            say "None — effectively airless", lifeless ones "No known life"
            (v1.2 review catch — Mercury glanced as having both) */
-        if(_val('Atmosphere') && !/^None/i.test(_val('Atmosphere'))) reads.push('atmosphere');
-        if(/liquid|ocean|river/i.test(_val('Water'))) reads.push('liquid-water signature');
-        if(_val('Life') && !/^No known life/i.test(_val('Life'))) reads.push('biosignatures');
-        if((civHead && !/^None/.test(civHead[1])) || sigRow) reads.push('⟁ structured signals');
+        /* each read wears its family color — water cyan, life green,
+           signals violet — matching the card's own row language */
+        if(_val('Atmosphere') && !/^None/i.test(_val('Atmosphere'))) reads.push('<span style="color:#9fdfe8">atmosphere</span>');
+        if(/liquid|ocean|river/i.test(_val('Water'))) reads.push('<span style="color:#6fd3ff">liquid-water signature</span>');
+        if(_val('Life') && !/^No known life/i.test(_val('Life'))) reads.push('<span style="color:#7fe6a0">biosignatures</span>');
+        if((civHead && !/^None/.test(civHead[1])) || sigRow) reads.push('<span style="color:#cdbcff">⟁ structured signals</span>');
         rows+='<div class="row"><span class="k">Long-range</span><span class="v">'+
           (reads.length?reads.join(' · '):'a quiet, dark world')+'</span></div>';
         rows+='<div class="row"><span class="v" style="color:var(--faint)">'+(TOUCH?'Tap':'Click')+' to run an orbital survey.</span></div>';
@@ -5585,7 +5619,7 @@ function renderPanel(p, isLocked){
             /* orbit knows SOMEONE is down there — the census takes a
                SUCCESSFUL first contact (land; a wary reception wounds) */
             civHtml='<div class="row civ"><span class="k">'+civHead[0]+'</span>'+
-              '<span class="v">Signals from an organized world — <b>land to make contact</b></span></div>';
+              '<span class="v">Signals from an organized world — land to make contact</span></div>';
           } else if(civDet.length){
             const _co=!!(cardExpand&2);
             civHtml='<div class="grp'+(_co?' open':'')+'"><div class="row civ ghead" data-gtoggle="2" role="button" tabindex="0" '+
@@ -5649,7 +5683,7 @@ function renderPanel(p, isLocked){
           '<span class="v" style="color:'+_gT.hex+'">'+_gd.name+' — '+_gT.name+' · Power '+_gS.total+'</span></div>';
         conqBtn='<button class="act" data-act="conq" data-guide="guardians" data-tip="A named, one-of-a-kind summit-grade apex rules this world — defeat it in conquest and it joins your Compendium">Challenge '+_gd.name+'</button>';
       } else if(!c){
-        conqBtn='<button class="act" data-act="conq" data-guide="conquest" data-tip="Choose a champion — you or a codex creature — and battle this world\u2019s apex native">Conquer Planet</button>';
+        conqBtn='<button class="act" data-act="conq" data-guide="conquest" data-tip="Choose a champion — you or a Compendium creature — and battle this world\u2019s apex native">Conquer Planet</button>';
       } else {
         const ready=Date.now()-c.t>=HARVEST_CD;
         conqBtn='<button class="act'+(ready?'':' in')+'" data-act="harv" data-guide="harvest" data-tip="Settled worlds yield ☄ Stardust once an hour — and their bioscans are always safe.">'+
@@ -5836,7 +5870,7 @@ function addToLog(d){
 }
 function renderLog(){
   if(logMap.size===0){
-    logEl.innerHTML='<div class="empty">Nothing saved yet.<br>Open any survey and press <b>+ Add to Star Atlas</b>.<br>Star favorites and set a home, then jump between them from here.</div>';
+    logEl.innerHTML='<div class="empty">Nothing saved yet.<br>Open any survey and press <b>+ Add to Star Atlas</b>.<br>Star your favorites and set a home, then jump between them from here.</div>';
     return;
   }
   if(homeId && !logMap.has(homeId)) homeId=null;
@@ -5862,7 +5896,9 @@ function renderLog(){
     const isHome=it.id===homeId;
     const th = it.thumb ? '<img class="t'+(it.sq?' sq':'')+'" src="'+it.thumb+'" alt="">' : '<span class="t"></span>';
     const star = it.star ? '<span class="rstar">'+it.star+'</span>' : '';
-    const badge = (!isHome && it.badge) ? '<span class="badge">'+it.badge+'</span>' : '';
+    /* badges wear the card language: life green, civilization violet, signals lavender */
+    const _bc={Life:'#7fe6a0',Biosphere:'#7fe6a0',Signal:'#cdbcff',Civilized:'#d6a0ff',Advanced:'#d6a0ff'}[it.badge];
+    const badge = (!isHome && it.badge) ? '<span class="badge"'+(_bc?' style="color:'+_bc+';border-color:'+_bc+'66"':'')+'>'+it.badge+'</span>' : '';
     html+='<div class="item'+(isHome?' ishome':'')+'" data-id="'+it.id+'" role="button" tabindex="0" title="Travel to '+it.title.replace(/"/g,'')+'">'+th+
       '<div class="meta"><div class="nm">'+(isHome?'<span class="hm">⌂</span>':'')+it.title+star+'</div>'+
         '<div class="ds">'+it.sub+'</div></div>'+
@@ -6071,7 +6107,7 @@ function passiveDrift(){
   const a=all[(r()*all.length)|0], b=all[(r()*all.length)|0];
   if(a.id===b.id) return;
   const child=evolveGenome(crossGenome(a.genome, b.genome), 1);
-  const hy=_storeSpecies(child, a.name+' x '+b.name+' (drift)');
+  const hy=_storeSpecies(child, a.name+' × '+b.name+' (drift)');
   if(hy){ flashCodex(); if(codexOpen) renderCodex(); }
 }
 function showReveal(entry, isHybrid){
@@ -6124,10 +6160,10 @@ function showReveal(entry, isHybrid){
       '<div class="sb"><span class="k" style="color:'+(gr?gr.hex:'')+'">Power</span><div class="bar"><i style="width:'+
       Math.min(100,Math.round(S.total/420*100))+'%;background:'+(gr?gr.hex:'#9fb6d6')+'"></i></div><span class="n">'+S.total+'</span></div>'+
       (function(){ const cc=creatureCondition(entry.genome);
-        return '<div class="abil"><b>'+(S.vit*3)+' HP</b> in battle · Condition: <b style="color:'+cc.col+'">'+cc.label+'</b> — '+
+        return '<div class="abil">'+(S.vit*3)+' HP in battle · Condition: <b style="color:'+cc.col+'">'+cc.label+'</b> — '+
           (cc.h>0
-            ? 'wounded ('+Math.round(cc.h*100)+'% hurt) and fighting below its strength. <b>Feed it flora it ♥ loves to mend.</b>'
-            : 'friendly duels are sport, but conquest leaves scars and a fallen champion is <b>lost forever</b>.')+'</div>'; })();
+            ? 'wounded ('+Math.round(cc.h*100)+'% hurt) and fighting below its strength. Feed it flora it ♥ loves to mend.'
+            : 'friendly duels are sport, but conquest leaves scars and a fallen champion is lost forever.')+'</div>'; })();
     if(entry.kind==='Flora'){
       const _fs=floraStat(entry.genome), _m=STAT_META[_fs]||{name:'a stat',col:'#7fe6a0'};
       stEl.innerHTML+='<div class="abil"><span style="color:'+_m.col+'">Nourishes <b>'+_m.name+'</b></span> — eat it, or feed it to a beast that loves it, to grow that stat'+(entry.grade?' (+'+(1+entry.grade.tier)+')':'')+'.'+((entry.genome.brood)?'<br>♞ Bred line: gen '+(entry.genome.gen||0):'')+'</div>';
@@ -6154,7 +6190,7 @@ function showReveal(entry, isHybrid){
         '<button id="rev-duel" type="button" data-guide="duels" data-tip="A friendly duel — sport only, nothing is lost.">Duel</button>'+
         (codex.has(entry.id) ? '<button id="rev-breed" type="button" data-guide="breeding" data-tip="Forge a new bloodline — both parents are consumed, win or lose.">Breed</button>' : '')+
         (entry.kind==='Fauna' && codex.has(entry.id) ? '<button id="rev-feed" type="button" data-guide="feeding" data-tip="A welcome meal grows its bloodline and mends its wounds — a toxic one poisons, and can finish a beast with nothing left.">Feed</button>' : '')+
-        (entry.kind==='Fauna' && codex.has(entry.id) ? '<button id="rev-scout" type="button"'+(scoutId===entry.id?' class="on"':'')+' data-guide="discover" data-tip="Your field scout takes the hit when a bioscan turns hostile — wounds and all. A scout with nothing left is lost forever.">'+(scoutId===entry.id?'Scouting ✓':'Scout')+'</button>' : '')+
+        (entry.kind==='Fauna' && codex.has(entry.id) ? '<button id="rev-scout" type="button"'+(scoutId===entry.id?' class="on"':'')+' data-guide="discover" data-tip="Your Field Scout takes the hit when a bioscan turns hostile — wounds and all. A scout with nothing left is lost forever.">'+(scoutId===entry.id?'Scouting ✓':'Scout')+'</button>' : '')+
         (codex.has(entry.id) ? '<button id="rev-rename" type="button" data-tip="Your name rides inside its creature code too.">✎ Rename</button>' : '')+
         (entry.grade && entry.grade.tier>=5 ? '<button id="rev-record" type="button" data-tip="Copy a keepsake record of this find — flavor, stats and its creature code.">Record</button>' : '');
     }
@@ -6175,7 +6211,7 @@ revealEl.addEventListener('click', (e)=>{
   if(e.target && e.target.id==='rev-scout' && _revEntry){
     scoutId = (scoutId===_revEntry.id) ? null : _revEntry.id;
     if(scoutId) gameEvent('scout-set', {id:scoutId});
-    toast('🐾 Field scout', scoutId
+    toast('🐾 Field Scout', scoutId
       ? _revEntry.name+' now walks point — it takes the hit when a bioscan turns hostile.'
       : _revEntry.name+' stands down. Hostile scans risk your own HP again.');
     showReveal(_revEntry, _revEntry.hybrid);           /* refresh the button state */
@@ -6199,7 +6235,7 @@ function flashCodex(){
 function renderCodex(){
   if(codexView==='binder'){ renderBinder(); return; }
   if(codex.size===0){
-    codexEl.innerHTML=_codexTabs()+'<div class="empty">Your Compendium is empty.<br><br>Fly down to any <b>living world</b> and open its survey — every species is catalogued automatically, like a field guide that fills itself.<br><br>Your discoveries then <b>interbreed and evolve on their own</b>, so new hybrids keep appearing the more you explore.</div>';
+    codexEl.innerHTML=_codexTabs()+'<div class="empty">Your Compendium is empty.<br><br>Find a living world and press Discover Life on its survey card — every species found is catalogued automatically, like a field guide that fills itself.<br><br>Your discoveries then interbreed and evolve on their own, so new hybrids keep appearing the more you explore.</div>';
     return;
   }
   const all=[...codex.values()];
@@ -6210,7 +6246,7 @@ function renderCodex(){
   for(const e of all){ const t=e.grade?e.grade.name:'—'; counts[t]=(counts[t]||0)+1; }
   const rareLine = rarest&&rarest.grade ? '<span style="color:'+rarest.grade.hex+'">Rarest: '+rarest.grade.name+' '+(rarest.grade.star||'')+' '+rarest.name+'</span>' : '';
   let html=_codexTabs()+'<div class="lab"><div class="lt">⚗ Compendium</div>'+
-    '<div class="labnote">Every world you survey is catalogued automatically. Your discoveries interbreed on their own and keep evolving as the cosmos ages — so the collection is endless. '+
+    '<div class="labnote">Every world you scan with Discover Life is catalogued automatically. Your discoveries interbreed on their own and keep evolving as the cosmos ages — so the collection is endless. '+
     rareLine+'</div></div>';
   html+='<div class="chead">'+codex.size+' species · '+hybrids+' hybrid'+(hybrids===1?'':'s')+' bred</div>';
   /* drill-down categories: Fauna first (your fighters), then the rest */
@@ -6231,6 +6267,7 @@ function renderCodex(){
     const ccx=creatureCondition(sp.genome);
     return '<div class="sp" data-pick="'+sp.id+'" role="button" tabindex="0" style="'+bstyle+'"><img class="art" src="'+sp.art+'" alt="">'+
       '<div class="info"><div class="nm">'+(REALM_ICON[realm]||KIND_ICON[sp.kind]||'')+' '+sp.name+' '+rar+
+      (sp.id===scoutId?'<span class="scouttag">SCOUT</span>':'')+
       (ccx.h>0?' <span style="color:'+ccx.col+';font-size:9px">● '+ccx.label+'</span>':'')+
       '</div><div class="ds">'+sp.desc+
       (sp.diet?' · '+sp.diet:'')+'</div>'+
@@ -6376,7 +6413,7 @@ function renderBinder(){
     {ic:'🌿', name:'Flora Flavours',     slots:STAT_KEYS.map(k=>({label:STAT_META[k].name, hex:STAT_META[k].col, have:own.flavors.has(k)}))},
     {ic:'📏', name:'Size Classes',       slots:FA_SIZE.map((s,i)=>({label:s, hex:'#cfd6f2', have:own.sizes.has(i)}))},
   ];
-  let html=_codexTabs()+'<div class="bind-head">Collect <b>types</b>, not individuals — the slots are the same for every explorer; <b>your</b> universe decides which specimen fills each.</div>';
+  let html=_codexTabs()+'<div class="bind-head">Collect types, not individuals — the slots are the same for every explorer; your universe decides which specimen fills each.</div>';
   for(const p of pages){
     const got=p.slots.filter(s=>s.have).length;
     html+='<h4 class="bh">'+p.ic+' '+p.name+' <span class="bcnt">'+got+' / '+p.slots.length+'</span></h4><div class="bgrid">'+
@@ -6384,7 +6421,7 @@ function renderBinder(){
   }
   const pn=paragonsOwned();
   html+='<h4 class="bh">🜲 The Fifty Paragons <span class="bcnt">'+pn+' / '+PARAGON_N+'</span></h4>'+
-    '<div class="bind-head">Named one-of-a-kind legends at fixed worlds — the same fifty for every explorer. <b>Tap a silhouette</b> to plot a course to its last-known world, then <b>scan</b> there to catalogue it.</div><div class="bgrid">';
+    '<div class="bind-head">Named one-of-a-kind legends at fixed worlds — the same fifty for every explorer. <b>Tap a silhouette</b> to plot a course to its last-known world, then scan there to catalogue it.</div><div class="bgrid">';
   for(let i=0;i<PARAGON_N;i++){
     const have=codex.has('s'+paragonSeed(i));
     html+='<span class="bslot pslot'+(have?'':' miss')+'" data-par="'+i+'" role="button" tabindex="0"'+(have?' style="border-color:#3fe8c8;color:#3fe8c8"':'')+'>'+
@@ -6490,7 +6527,7 @@ function travelTo(w){
   const dist=Math.hypot((w.gal.x-st.ucam.x)||0, (w.gal.y-st.ucam.y)||0);
   const mult=(typeof driveMult==='function')?driveMult():1;
   const dur=clamp(800+(dist*3)/mult, 800, Math.max(1200, 8000/mult));
-  if(dist>1400 && mult===1) toast('🚀 Long Burn','The old fusion-chemical drive strains across '+Math.round(dist)+' u of void — research better drives at the 🧰 Cargo bench.');
+  if(dist>1400 && mult===1) toast('🚀 Long Burn','The old fusion-chemical drive strains across '+Math.round(dist)+' u of void — research better drives at the Research Bench in your 🧰 Cargo hold.');
   _trav={t0:performance.now(), dur, w, hex:'#cfe0ff', jumped:false, zEnd:0};
   playWhoosh();                        /* the lane opens */
 }
@@ -6619,8 +6656,19 @@ function _introUp(){
 function _trainingUp(){
   try{ return document.body.classList.contains('training'); }catch(_){ return false; }
 }
+/* the event color language (MUD pass): every toast and tray entry is
+   classified from its title, so all ~50 call sites inherit the tint with
+   no signature change. Words always carry the meaning too — color is the
+   at-a-glance layer, never the only one. */
+function evClass(tt){
+  const t=String(tt);
+  if(/☠|🩸|⚠|lost|wounded|badly|Failed|stands down|Toxic|Poisoned/i.test(t)) return 'harm';
+  if(/Charter complete|Achievement|Rank Up|🏆|👑|✦|🤝|🎉|Bloodline|Rare Find|First contact/i.test(t)) return 'gold';
+  if(/⛏|☄|⛳|Harvest|Mined|Deposits|samples|Ground survey|Cargo/i.test(t)) return 'gain';
+  return 'info';
+}
 function _showToast(title, msg){
-  const el=document.createElement('div'); el.className='tst';
+  const el=document.createElement('div'); el.className='tst tk-'+evClass(title);
   el.innerHTML='<div class="tt">'+title+'</div>'+msg;
   /* linger long enough to actually read: ~reading speed, 4.2s—9s */
   const hold=Math.min(9000, 4200 + String(title+msg).replace(/<[^>]*>/g,'').length*38);
@@ -6679,7 +6727,7 @@ function renderTray(){
     return;
   }
   trayList.innerHTML=notifications.map(n=>
-    '<div class="nt'+(n.read?' read':'')+'" data-nt="'+n.id+'" title="Click to mark '+(n.read?'unread':'read')+'">'+
+    '<div class="nt tk-'+evClass(n.tt)+(n.read?' read':'')+'" data-nt="'+n.id+'" title="Click to mark '+(n.read?'unread':'read')+'">'+
     '<span class="dot"></span><div class="m"><div class="tt">'+n.tt+'</div>'+
     '<div class="ms">'+n.ms+'</div><div class="ago">'+timeAgo(n.t)+'</div></div></div>').join('');
 }
@@ -6929,7 +6977,7 @@ function tiersOwned(){ const s=new Set(); for(const e of codex.values()) if(e.gr
 function realmsOwned(){ const s=new Set(); for(const e of codex.values()) if(e.realm) s.add(e.realm); return s.size; }
 const ACH=[
   /* — Cataloguing — */
-  {id:'first',   cat:'Cataloguing', ic:'🧬', name:'First Contact',   d:'Catalogue your first species', t:()=>codex.size>=1},
+  {id:'first',   cat:'Cataloguing', ic:'🧬', name:'First Specimen',  d:'Catalogue your first species', t:()=>codex.size>=1},
   {id:'field10', cat:'Cataloguing', ic:'📓', name:'Field Biologist', d:'Catalogue 10 species', t:()=>codex.size>=10},
   {id:'field50', cat:'Cataloguing', ic:'🏛', name:'Menagerie',       d:'Catalogue 50 species', t:()=>codex.size>=50},
   {id:'codex150',cat:'Cataloguing', ic:'📚', name:'Grand Archive',   d:'Catalogue 150 species', t:()=>codex.size>=150},
@@ -6951,9 +6999,9 @@ const ACH=[
   {id:'transc',  cat:'Rarity', ic:'💫', name:'One in a Million', d:'Discover a Transcendent', t:()=>stats.best>=11},
   {id:'summit',  cat:'Rarity', ic:'🗻', name:'Beyond the Million', d:'Own a summit-grade creature (Empyrean or better)', t:()=>stats.best>=12},
   {id:'tiers8',  cat:'Rarity', ic:'🎨', name:'Full Spectrum', d:'Own species of 8 different rarity tiers', t:()=>tiersOwned()>=8},
-  {id:'tiers12', cat:'Rarity', ic:'🌈', name:'The Deep Spectrum', d:'Own species of all 12 rarity tiers', t:()=>tiersOwned()>=12},
+  {id:'tiers12', cat:'Rarity', ic:'🌈', name:'The Deep Spectrum', d:'Own species of all 12 rarity tiers through Transcendent through Transcendent', t:()=>tiersOwned()>=12},
   /* — Worlds — */
-  {id:'survey5',  cat:'Worlds', ic:'🛰', name:'Boots Down',      d:'Survey 5 living worlds', t:()=>stats.surveys>=5},
+  {id:'survey5',  cat:'Worlds', ic:'🛰', name:'Eyes Down',       d:'Survey 5 living worlds', t:()=>stats.surveys>=5},
   {id:'survey25', cat:'Worlds', ic:'🌍', name:'World Walker',    d:'Survey 25 living worlds', t:()=>stats.surveys>=25},
   {id:'survey100',cat:'Worlds', ic:'🛸', name:'Centurion',       d:'Survey 100 living worlds', t:()=>stats.surveys>=100},
   {id:'survey250',cat:'Worlds', ic:'🚁', name:'Survey Fleet',    d:'Survey 250 living worlds', t:()=>stats.surveys>=250},
@@ -7003,7 +7051,7 @@ const ACH=[
   {id:'survivor', cat:'Survival', ic:'🩸', name:'Bitten, Not Beaten', d:'Survive a hostile strike in the field — a bioscan gone wrong, or a wary first contact', t:null},
   {id:'brink',    cat:'Survival', ic:'💔', name:'On the Brink',      d:'Drop below 20 HP and live to tell it', t:null},
   {id:'fieldmedic',cat:'Survival',ic:'💚', name:'Field Medic',       d:'Heal yourself with flora', t:null},
-  {id:'gambler',  cat:'Survival', ic:'🎰', name:'Cruel Bargain',     d:'Heal with a flora over 40% poison risk and survive', t:null},
+  {id:'gambler',  cat:'Survival', ic:'🎰', name:'Cruel Bargain',     d:'Heal with flora above 40% poison risk and survive', t:null},
   /* — Husbandry — */
   {id:'bred1',  cat:'Husbandry', ic:'💞', name:'Matchmaker',       d:'Successfully breed a pair', t:()=>(stats.breedwins||0)>=1},
   {id:'bred10', cat:'Husbandry', ic:'🐣', name:'Brood Master',     d:'10 successful breedings', t:()=>(stats.breedwins||0)>=10},
@@ -7375,7 +7423,7 @@ function travelToCode(code){
   const dec=decodeWhere(code);
   if(!dec || !dec.where || !dec.where.gal){ toast('Code Not Recognized','That doesn\u2019t look like a CF1 share code. Codes start with CF1-.'); return false; }
   if(!withinReach(dec.where.gal.x, dec.where.gal.y)){
-    toast('Beyond Your Charter','Those coordinates lie past your reach. Claim more Prime Codex signatures, then plot this course again.');
+    toast('Beyond Your Charter','Those coordinates lie past your reach. Claim more Prime Codex Signatures, then plot this course again.');
     return false;
   }
   if(dec.name && dec.where.pseed!=null) customNames.set('p'+dec.where.pseed, dec.name);
@@ -7416,7 +7464,7 @@ function runSearch(qRaw){
     searchRes.style.display='block'; return;
   }
   if(q.includes('cfb-')){
-    searchRes.innerHTML='<div class="none">That\u2019s a <b>creature code</b> — open any specimen card in your Compendium and press <b>⚔ Duel vs code</b> to battle it.</div>';
+    searchRes.innerHTML='<div class="none">That\u2019s a <b>creature code</b> — open any specimen card in your Compendium and press <b>Duel</b> to battle it.</div>';
     searchRes.style.display='block'; return;
   }
   _srOut=[];
@@ -8057,31 +8105,35 @@ function fightNow(mine, theirs, opts){
   const _plain=[];
   const say=(html, plain)=>{ lg.insertAdjacentHTML('beforeend','<div>'+html+'</div>'); _plain.push(plain); lg.scrollTop=lg.scrollHeight; };
   const abOf=(side)=>side==='A'?res.A.ab:res.B.ab;
+  /* MUD-style chronicle: color carries the meaning (Dakk — no bold). Your
+     side reads cyan, theirs ember, so every line says who acted at a
+     glance; the plain-text twin for Share is untouched. */
+  const nmc=(x)=>'<span class="'+(x===mine.name?'dl-you':'dl-foe')+'">'+x+'</span>';
   const narrate=(L)=>{
     if(L.tick){
-      const bits=[];
-      if(L.bA) bits.push(mine.name+' burns for '+L.bA);
-      if(L.bB) bits.push(theirs.name+' burns for '+L.bB);
-      if(L.rA) bits.push(mine.name+' knits '+L.rA+' back');
-      if(L.rB) bits.push(theirs.name+' knits '+L.rB+' back');
-      say('<span style="opacity:.8">— '+bits.join(' · ')+'</span>', '   ...'+bits.join(' / '));
+      const hb=[], pb=[];
+      if(L.bA){ hb.push('<span class="dl-burn">'+nmc(mine.name)+' burns for '+L.bA+'</span>'); pb.push(mine.name+' burns for '+L.bA); }
+      if(L.bB){ hb.push('<span class="dl-burn">'+nmc(theirs.name)+' burns for '+L.bB+'</span>'); pb.push(theirs.name+' burns for '+L.bB); }
+      if(L.rA){ hb.push('<span class="dl-heal">'+nmc(mine.name)+' knits '+L.rA+' back</span>'); pb.push(mine.name+' knits '+L.rA+' back'); }
+      if(L.rB){ hb.push('<span class="dl-heal">'+nmc(theirs.name)+' knits '+L.rB+' back</span>'); pb.push(theirs.name+' knits '+L.rB+' back'); }
+      say('<span style="opacity:.85">— '+hb.join(' · ')+'</span>', '   ...'+pb.join(' / '));
       return;
     }
-    if(L.stun){ say('<b>'+L.an+' is staggered</b> — the strike never comes!', L.an+' is staggered — the strike never comes!'); return; }
-    if(L.dodge){ say(L.an+' lunges — but <b>'+L.dn+' '+pick(['slips aside','melts away','is simply not there'])+'!</b>', L.an+' lunges — but '+L.dn+' evades!'); return; }
+    if(L.stun){ say('<span class="dl-stun">'+nmc(L.an)+' is staggered — the strike never comes!</span>', L.an+' is staggered — the strike never comes!'); return; }
+    if(L.dodge){ say('<span class="dl-miss">'+nmc(L.an)+' lunges — but '+nmc(L.dn)+' '+pick(['slips aside','melts away','is simply not there'])+'!</span>', L.an+' lunges — but '+L.dn+' evades!'); return; }
     const defMax=L.side==='A'?res.maxB:res.maxA;
     const frac=L.dmg/Math.max(1,defMax);
     const v=pick(VERBS[frac<0.06?0:frac<0.12?1:frac<0.2?2:frac<0.3?3:4]);
     const ab=abOf(L.side);
-    let h=(L.crit?'<b class="crit">CRITICAL!</b> ':'')+L.an+(L.fs?', striking from '+pick(['ambush','the first breath','nowhere'])+',':'')+
-      ' '+v+' '+L.dn+' with '+(ab.n||'its art')+' for <b'+(L.crit?' class="crit"':'')+'>'+L.dmg+'</b>'+
-      (L.ex?' — <b>punishing the wounded</b>':'')+(L.stp?' — <b>'+L.dn+' reels, staggered</b>':'');
+    let h=(L.crit?'<span class="crit">CRITICAL!</span> ':'')+nmc(L.an)+(L.fs?', striking from '+pick(['ambush','the first breath','nowhere'])+',':'')+
+      ' '+v+' '+nmc(L.dn)+' with '+(ab.n||'its art')+' for <span class="'+(L.crit?'crit':'dl-dmg')+'">'+L.dmg+'</span>'+
+      (L.ex?'<span class="dl-ex"> — punishing the wounded</span>':'')+(L.stp?'<span class="dl-stun"> — '+L.dn+' reels, staggered</span>':'');
     let p=(L.crit?'CRITICAL! ':'')+L.an+(L.fs?' (first strike)':'')+' '+v+' '+L.dn+' with '+(ab.n||'its art')+' for '+L.dmg+(L.ex?' (execute)':'')+(L.stp?' (stagger)':'');
-    if(L.tb){ h+=' — thorns bite back for '+L.tb; p+=' — thorns recoil '+L.tb; }
-    if(L.ls){ h+=' — and <b>drinks '+L.ls+' vitality</b>'; p+=' — drains '+L.ls; }
+    if(L.tb){ h+='<span class="dl-tb"> — thorns bite back for '+L.tb+'</span>'; p+=' — thorns recoil '+L.tb; }
+    if(L.ls){ h+='<span class="dl-ls"> — and drinks '+L.ls+' vitality</span>'; p+=' — drains '+L.ls; }
     say(h+'.', p+'.');
     const downed=(L.side==='A'&&L.hpB<=0)?theirs.name:(L.side==='B'&&L.hpA<=0)?mine.name:null;
-    if(downed) say('☠ <b>'+downed+' falls</b> — slain by '+L.an+'’s '+(ab.n||'final blow')+'.', '*** '+downed+' falls — slain by '+L.an+'.');
+    if(downed) say('<span class="dl-death">☠ '+downed+' falls — slain by '+L.an+'’s '+(ab.n||'final blow')+'.</span>', '*** '+downed+' falls — slain by '+L.an+'.');
   };
   const _statsLines=()=>{
     const T={A:{hit:0,miss:0,crit:0,big:0,dealt:0,burn:0,thorn:0,heal:0,stun:0},B:{hit:0,miss:0,crit:0,big:0,dealt:0,burn:0,thorn:0,heal:0,stun:0}};
@@ -8108,9 +8160,12 @@ function fightNow(mine, theirs, opts){
     if(duelBox.style.display!=='flex') return;
     if(i>=res.log.length){
       const win=res.winner==='A'?mine.name:(res.winner==='B'?theirs.name:null);
-      document.getElementById('duel-result').textContent = opts.resultText
+      const _drEl=document.getElementById('duel-result');
+      _drEl.textContent = opts.resultText
         ? opts.resultText(res, win)
         : (win ? '\ud83c\udfc6 '+win+' wins!' : 'A draw — both champions stand.');
+      /* the verdict wears the outcome: victory gold, defeat red, draw grey */
+      _drEl.style.color = res.winner==='A' ? '#ffd96a' : (res.winner==='B' ? '#ff5a4a' : 'var(--faint)');
       /* the closing ledger + the share button — fights aren't saved, but a
          great one can be pasted anywhere, like a screenshot */
       const SL=_statsLines();
@@ -8184,7 +8239,7 @@ duelFightBtn.addEventListener('click', ()=>{
 function shareCreature(entry){
   const code=encodeCreature(entry);
   shareBox.querySelector('.who').textContent=entry.name+' — battle-ready creature code';
-  shareBox.querySelector('.note').textContent='Your friend opens any specimen card, presses \u201cDuel vs code\u201d, and pastes this. Same code, same creature, same stats — everywhere.';
+  shareBox.querySelector('.note').textContent='Your friend opens any specimen card, presses Duel, and pastes this. Same code, same creature, same stats — everywhere.';
   shareLink.value=code;
   const btn=document.getElementById('sharecopy');
   btn.textContent='Copy code';
@@ -8364,7 +8419,7 @@ function removeFromCodex(id){
      pass through here) */
   if(scoutId===id){
     scoutId=null;
-    toast('Scout stands down','Your field scout is gone from the Compendium — hostile bioscans risk your own HP again.');
+    toast('Scout stands down','Your Field Scout is gone from the Compendium — hostile bioscans risk your own HP again.');
     queueSave();
   }
   codexCountEl.textContent=codex.size;
@@ -8429,7 +8484,7 @@ function feedPair(faunaEntry, floraEntry, roll){
   const pois = S.ab.gutsy ? 0 : clamp((pref==='disliked'?0.16:0.05) + tF*0.05 - S.res/800, 0.02, 0.5);
   if(roll<pois){
     /* poison wounds, it doesn't execute: the toxin bites off a chunk of the
-       beast's condition — rarer flora bites far deeper — and only a beast
+       beast's condition — rarer flora bite far deeper — and only a beast
        whose HP (condition) hits zero dies of it */
     const sev=(pois-roll)/Math.max(0.0001,pois);            /* deeper failed rolls bite harder */
     const dmg=clamp(0.16 + sev*0.22 + tF*0.045, 0.1, 0.92);
@@ -8480,11 +8535,11 @@ function openPicker(mode, base){
     : (e.kind==='Flora'));
   document.getElementById('pick-title').textContent = isBreed ? '🧬 Breed '+base.name : (isHeal ? '❤ Heal yourself — '+hp+'/'+HP_MAX+' HP' : '🌿 Feed '+base.name);
   document.getElementById('pick-note').innerHTML = isBreed
-    ? 'Choose a mate. <b>Both parents are consumed by the union — win or lose.</b> Rarer pairs are far harder to breed; success forges a brand-new bloodline with boosted stats.'+
+    ? 'Choose a mate. Both parents are consumed by the union — win or lose. Rarer pairs are far harder to breed; success forges a brand-new bloodline with boosted stats.'+
       (stardustBonus()>0?' ☄ Stardust bonus: +'+Math.round(stardustBonus()*100)+'% odds.':'')
     : isHeal
-    ? 'Eat a flora from your Compendium — the plant is always consumed. It also <b>permanently grows one of your battle stats</b> — each plant nourishes a different one. The higher its poison chance, the more it restores; a toxic roll wounds you instead.'
-    : 'Choose a flora to feed it. The plant is always consumed. A good meal grants <b>permanent strength</b> — a toxic one <b>poisons it</b>, costing real condition; a beast with nothing left to lose <b>dies</b>. Rarer flora: bigger gains, deeper venom.';
+    ? 'Eat a flora from your Compendium — the plant is always consumed. It also permanently grows one of your battle stats — each plant nourishes a different one. The higher its poison chance, the more it restores; a toxic roll wounds you instead.'
+    : 'Choose a flora to feed it. The plant is always consumed. A good meal grants permanent strength — a toxic one poisons it, costing real condition; a beast with nothing left to lose dies. Rarer flora: bigger gains, deeper venom.';
   document.getElementById('pick-result').innerHTML='';
   if(!cands.length){
     pickList.innerHTML='<div style="font-size:11px;color:var(--faint);padding:12px;text-align:center">'+
@@ -8580,7 +8635,7 @@ pickList.addEventListener('click', e=>{
       playFailTone(); playThud(); fxShake();
       stats.feedfails=(stats.feedfails||0)+1;
       if(r.dead){
-        resEl.innerHTML='\u2620 <span style="color:#ff8a72">Toxic reaction.</span> The '+other.name+' poisoned '+_pickBase.name+(r.pref==='disliked'?' \u2014 it never liked '+STAT_META[r.ftype].name+'-rich flora':'')+'. With nothing left to give, <b>it did not survive</b>.';
+        resEl.innerHTML='\u2620 <span style="color:#ff8a72">Toxic reaction.</span> The '+other.name+' poisoned '+_pickBase.name+(r.pref==='disliked'?' \u2014 it never liked '+STAT_META[r.ftype].name+'-rich flora':'')+'. <span style="color:#ff5a4a">With nothing left to give, it did not survive.</span>';
         revealEl.style.display='none';
       } else {
         resEl.innerHTML='\u2620 <span style="color:#ff8a72">Toxic reaction.</span> The '+other.name+' poisoned '+_pickBase.name+(r.pref==='disliked'?' \u2014 it never liked '+STAT_META[r.ftype].name+'-rich flora':'')+'. '+
@@ -8674,7 +8729,7 @@ function damageExplorer(amount, why){
   playFailTone(); fxShake();
   if(hp<=0){ showDeath(why); return true; }
   if(hp<20) unlock('brink');
-  toast('🩸 \u2212'+amount+' HP', why+' You\u2019re at '+hp+' HP — click the ❤ by your health bar to heal with flora.');
+  toast('🩸 \u2212'+amount+' HP', why+' You\u2019re at '+hp+' HP — tap the ❤ by your HP bar to heal with flora.');
   return false;
 }
 function healExplorer(floraEntry, roll){
@@ -8717,49 +8772,51 @@ let seenGuide=false, _nameInitial=false;
 const GUIDE=[
 {icon:'🚀', cat:'Getting Around', blurb:'Zoom, survey, search, share, travel', topics:[
  {id:'zoom', t:'Flying the universe', k:'zoom pan pinch scroll drag modes universe galaxy system surface navigate controls', body:
-  '<p>The whole cosmos is one continuous view. <b>Pinch or scroll to zoom, drag to pan.</b> Zooming dives through four scales: <em>universe → galaxy → star system → planet surface</em> — and zooming out climbs back up. Everything you can see, you can visit.</p><ul><li>Tap any object to open its <b>survey card</b>; tap it again (or tap elsewhere) to release.</li><li>On a surface, you walk the world itself — the survey card stays pinned.</li><li>Travel beyond your charted frontier is gated — see <span data-gt="regions">Frontier regions</span>.</li></ul>'},
- {id:'survey', t:'Survey cards', k:'survey card panel tap inspect atmosphere climate water gravity descriptor lock pin', body:
-  '<p>Knowing a world comes in three acts. <b>Glance</b>: on a computer, hovering shows the long-range reads — color class, atmosphere, water signatures, whispers of life (on a phone your tap goes straight to the survey). <b>Orbital survey</b>: tap to lock the card and the instruments speak — environment, biosphere, signals. <b>Ground survey</b>: <b>land</b> — press the card&#8217;s Land button or zoom all the way in; planetfall opens the census of any civilization and the mineral veins of dead worlds. Every line is generated from the object’s seed, so <b>your survey matches every other explorer’s</b>.</p><ul><li>Tapping <b>locks</b> the card in place so you can press its buttons while the object drifts.</li><li>A planet&#8217;s card leads with its actions and headlines; the <b>Environment</b> row&#8217;s <b>expand</b> pill unfolds the full readings, and a civilization&#8217;s headline unfolds its census. Cards remember whether you like them open or folded.</li><li>An organized world announces itself from orbit as <b>⟁ signals</b> — land to attempt <b>first contact</b>. Most receptions are warm; a wary one <b>wounds you</b> (a named Field Scout takes the hit instead), and the census stays sealed until a landing goes well. Conquest never needs to ask.</li><li>Worlds with a biosphere show <b>Discover Life</b> — see <span data-gt="discover">Discovering life</span>.</li><li>The bookmark row saves the place — see <span data-gt="atlas">The Star Atlas</span>.</li></ul>'},
+  '<p>The whole cosmos is one continuous view. <b>Pinch or scroll to zoom, drag to pan.</b> Zooming dives through four scales: <em>universe → galaxy → star system → planet surface</em> — and zooming out climbs back up. Everything you can see, you can visit.</p><ul><li>Tap any object to open its <b>survey card</b>; tap it again (or tap elsewhere) to release.</li><li>When a planet fills the view but sits off-center, keep zooming — the camera glides the rest of the way down and lands. Panning and pinching are never hijacked.</li><li>On a surface, you walk the world itself — the survey card stays pinned.</li><li>Travel beyond your charted frontier is gated — see <span data-gt="regions">Frontier regions</span>.</li></ul>'},
+ {id:'survey', t:'Survey cards', k:'survey card panel tap inspect atmosphere climate water gravity descriptor lock pin land contact census glance ground', body:
+  '<p>Knowing a world comes in three acts. <b>Glance</b>: on a computer, hovering shows the long-range reads — color class, atmosphere, water signatures, whispers of life (on a phone your tap goes straight to the survey). <b>Orbital survey</b>: tap to lock the card and the instruments speak — environment, biosphere, signals. <b>Ground survey</b>: <b>land</b> — press the card&#8217;s Land button or zoom all the way in; planetfall opens the census of any civilization and the mineral veins of dead worlds. Every line is generated from the object’s seed, so your survey matches every other explorer’s.</p><ul><li>Tapping locks the card in place so you can press its buttons while the object drifts.</li><li>A planet&#8217;s card leads with its actions and headlines; the <b>Environment</b> row&#8217;s <b>expand</b> pill unfolds the full readings, and a civilization&#8217;s headline unfolds its census. Cards remember whether you like them open or folded — the ⟁ Signal row never hides, and a world you&#8217;ve stood on wears a <b>Ground-surveyed</b> tag.</li><li>An organized world announces itself from orbit as <b>⟁ signals</b> — land to attempt <b>first contact</b>. Most receptions are warm; a wary one wounds you (a named Field Scout takes the hit instead), and the census stays sealed until a landing goes well. Conquest never needs to ask.</li><li>Worlds with a biosphere show <b>Discover Life</b> — see <span data-gt="discover">Discovering life</span>.</li><li>The bookmark row saves the place — see <span data-gt="atlas">The Star Atlas</span>.</li></ul>'},
  {id:'search', t:'Search', k:'search box find discoveries paste code lookup', body:
-  '<p>The search box (top bar) hunts across <b>everything you’ve already discovered</b>: Atlas places, Compendium species, even cosmic events you’ve witnessed. It also accepts pasted codes:</p><ul><li><b>CF1-…</b> world codes — jump straight to a friend’s discovery.</li><li><b>CFB-…</b> creature codes — load a friend’s creature for a duel.</li></ul><p>See <span data-gt="codes">Share codes</span>.</p>'},
+  '<p>The search box (top bar) hunts across everything you’ve already discovered: Atlas places, Compendium species, even cosmic events you’ve witnessed. It also accepts pasted codes:</p><ul><li><b>CF1-…</b> world codes — jump straight to a friend’s discovery.</li><li><b>CFB-…</b> creature codes — load a friend’s creature for a duel.</li></ul><p>See <span data-gt="codes">Share codes</span>.</p>'},
  {id:'codes', t:'Share codes (CF1 / CFB)', k:'share code link friend cf1 cfb copy multiplayer social', body:
-  '<p>There is no server — the universe is mathematics, identical on every device. A share code is just an <b>address into that shared math</b>:</p><ul><li><b>⇪ Share this discovery</b> on a survey card copies a <b>CF1-</b> code/link. Anyone who opens it lands on the exact same world, with your name for it attached.</li><li><b>⇪ Code</b> on a creature card copies a <b>CFB-</b> code carrying the full genome — the identical creature, stats and all, appears on your friend’s device for a duel.</li></ul><p>Codes are sanitized on arrival; a tampered code can’t hurt your save.</p>'},
+  '<p>There is no server — the universe is mathematics, identical on every device. A share code is just an address into that shared math:</p><ul><li><b>⇪ Share this discovery</b> on a survey card copies a <b>CF1-</b> code/link. Anyone who opens it lands on the exact same world, with your name for it attached.</li><li><b>⇪ Code</b> on a creature card copies a <b>CFB-</b> code carrying the full genome — the identical creature, stats and all, appears on your friend’s device for a duel.</li></ul><p>Codes are sanitized on arrival; a tampered code can’t hurt your save.</p>'},
  {id:'charters', t:'Expedition Charters', k:'charter charters hunt board weekly goals task starter reward stardust', body:
-  '<p>The <b>Charters</b> board (left rail) always has work for an explorer. Fresh expeditions receive five <b>starter charters</b> — one for each trade, in the order they chain: make planetfall, prospect a dead world, discover life, name a Field Scout, conquer a world. Each pays <b>☄ Stardust</b> the moment it completes.</p><p>Once the trades are learned, the board turns weekly: <b>three charters a week, identical for every explorer in the universe</b> — deterministic, like everything else out here. Compare boards with a friend; they match.</p>'},
+  '<p>The <b>Charters</b> board (left rail) always has work for an explorer. Fresh expeditions receive five <b>starter charters</b> — one for each trade, in the order they chain: make planetfall, prospect a dead world, discover life, name a Field Scout, conquer a world. Each pays <b>☄ Stardust</b> the moment it completes — and trades you&#8217;ve already proven are quietly marked complete.</p><p>Once the trades are learned, the board turns weekly: three charters a week, identical for every explorer in the universe — deterministic, like everything else out here. Compare boards with a friend; they match.</p>'},
  {id:'beacon', t:'Traveler’s Beacon', k:'beacon daily random destination five minutes', body:
   '<p>The <b>Traveler’s Beacon</b> (left rail) offers a fresh destination every <b>5 minutes</b> — somewhere notable, picked deterministically, so every explorer’s beacon points at the same place at the same moment. An easy way to see something new when the infinite feels too big.</p>'},
  {id:'atlas', t:'The Star Atlas', k:'atlas bookmark favorite home save place travel star log', body:
-  '<p>Your personal map of the infinite. On any survey card:</p><ul><li><b>+ Add to Star Atlas</b> bookmarks the place.</li><li><b>☆ Favorite</b> marks your best finds (and auto-saves them).</li><li><b>⌂ Home</b> marks one place as home — yours to change anytime.</li></ul><p>Open the <b>Star Atlas</b> (right rail) and tap any entry to ride the <b>hyperlane</b> there — the camera dives out, the sky stretches into a streak tunnel <b>tinted by your destination’s light</b>, and you ease in on arrival (tap to skip; obeys your effects toggle). The Atlas keeps your most recent ~120 places.</p>'},
+  '<p>Your personal map of the infinite. On any survey card:</p><ul><li><b>+ Add to Star Atlas</b> bookmarks the place.</li><li><b>☆ Favorite</b> marks your best finds (and auto-saves them).</li><li><b>⌂ Home</b> marks one place as home — yours to change anytime.</li></ul><p>Open the <b>Star Atlas</b> (right rail) and tap any entry to ride the <b>hyperlane</b> there — the camera dives out, the sky stretches into a streak tunnel tinted by your destination’s light, and you ease in on arrival (tap to skip; obeys your effects and Motion settings). The Atlas keeps your most recent ~120 places.</p>'},
+ {id:'colors', t:'The color language', k:'color colors tint meaning legend cyan gold red green ember violet lime chronicle toast tray mud', body:
+  '<p>The expedition speaks in color, old-school MUD style — a tint means the same thing everywhere, and the words always carry the meaning too, so nothing is lost if you read past the color.</p><ul><li>Pop-ups and the <b>🔔 tray</b> tint by event: red for harm and loss, gold for milestones and first contact, green for harvests, samples and mined hauls, calm blue for everything else.</li><li>In <b>the Chronicle</b>, your champion reads cyan and the foe ember on every line; damage is yellow, criticals gold, misses dim, staggers flash, burns glow orange, mending green, lifesteal violet, thorns lime — a felled combatant falls in red, and the verdict wears its outcome: victory gold, defeat red.</li><li>A world&#8217;s long-range glance tints each reading by family — water cyan, life green, signals violet.</li><li>Elsewhere the language holds: the <b>Compendium</b> marks your <b>Field Scout</b> in cyan, the <b>Star Atlas</b> tints its badges, <b>Cosmic Events</b> wear their nature&#8217;s color, and a creature&#8217;s condition runs green → yellow → red as wounds deepen.</li></ul>'},
 ]},
 {icon:'🧬', cat:'Life & the Compendium', blurb:'Kingdoms, discovery, rarity, specimen cards', topics:[
  {id:'discover', t:'Discovering life', k:'discover life scan bioscan species danger wound hp catalogue', body:
-  '<p>Living worlds show <b>Discover Life</b> on their survey card. Scanning is a deliberate act — and on hostile worlds it has teeth: the danger percentage shown is your chance of being <b>wounded by wildlife mid-scan</b> (fiercer apex fauna and furnace worlds are deadlier). The scan always completes — you earned it.</p><ul><li>Every species found lands in your <b>Compendium</b> automatically.</li><li>Or send a beast ahead: press <b>Scout</b> on any of your fauna&#8217;s cards to name it your <b>Field Scout</b> — it takes the hit in your place, wounds and all, mended the usual way with ♥ loved flora. A scout with nothing left is <b>lost forever</b>.</li><li>A fresh scan can spark a spontaneous <b>auto-hybrid</b> with your existing collection.</li><li><b>Conquered worlds scan safely</b> — see <span data-gt="conquest">Conquest</span>.</li></ul>'},
+  '<p>Living worlds show <b>Discover Life</b> on their survey card. Scanning is a deliberate act — and on hostile worlds it has teeth: the danger percentage shown is your chance of being wounded by wildlife mid-scan (fiercer apex fauna and furnace worlds are deadlier). The scan always completes — you earned it.</p><ul><li>Every species found lands in your <b>Compendium</b> automatically.</li><li>Or send a beast ahead: press <b>Scout</b> on any of your fauna&#8217;s cards to name it your <b>Field Scout</b> — it takes the hit in your place, wounds and all, mended the usual way with ♥ loved flora. A scout with nothing left is lost forever.</li><li>A fresh scan can spark a spontaneous <b>auto-hybrid</b> with your existing collection.</li><li>Conquered worlds scan safely — see <span data-gt="conquest">Conquest</span>.</li></ul>'},
  {id:'kingdoms', t:'The four kingdoms', k:'kingdom microbe flora fauna fungi realm biome classification', body:
-  '<p>All life belongs to one of four kingdoms — <b>🦠 Microbe, 🌿 Flora, 🍄 Fungi, 🐾 Fauna</b> — and is shelved in the Compendium by realm (Land Fauna, Aquatic Fauna, Colonial Life…). Kingdom decides what a creature can do:</p><ul><li><b>Fauna</b> fight duels, defend worlds, and can be fed.</li><li><b>Flora</b> are medicine and meals — eaten by you or fed to beasts.</li><li>All kingdoms can <b>breed</b> within their own kind.</li></ul>'},
+  '<p>All life belongs to one of four kingdoms — <b>🦠 Microbe, 🌿 Flora, 🍄 Fungi, 🐾 Fauna</b> — and is shelved in the Compendium by realm (Land Fauna, Aquatic Fauna, Colonial Life…). Kingdom decides what a creature can do:</p><ul><li><b>Fauna</b> fight duels, defend worlds, and can be fed.</li><li><b>Flora</b> are medicine and meals — eaten by you or fed to beasts.</li><li>All kingdoms can breed within their own kind.</li></ul>'},
  {id:'rarity', t:'Rarity & grades', k:'rarity grade tier common uncommon notable rare exotic legendary anomalous unique mythic celestial primordial transcendent empyrean eternal omnipotent deep spectrum summit color', body:
-  '<p>Every species rolls one of <b>15 grades</b>. The first eight — Common, Uncommon, Notable, Rare, Exotic, <b>Legendary, Anomalous, Unique</b> — cover all most expeditions will ever see. Beyond them lies the <b>deep spectrum</b>: <b>Mythic, Celestial, Primordial</b> and <b>Transcendent</b> — a literal one-in-a-million roll. Past even that wait the three <b>summit grades</b> — <b>Empyrean, Eternal, Omnipotent</b> — all but unrollable, belonging to master bloodlines and to <span data-gt="guardians">Apex Guardians</span>. Rarity tints the card, pitches the discovery chime, and matters mechanically:</p><ul><li>Rarer flora heal more — and poison more. Rarer pairs are harder to breed but forge stronger bloodlines.</li><li>Finding a <b>Legendary-or-better</b> species pays a ☄ Stardust bonus (first discovery only).</li><li>Stars and worlds carry rarity too — their <em>spectral designation</em> — and rare worlds yield richer conquest spoils.</li><li>Hunting the deep spectrum? Size, glow, wild apex blood and deep hybrid generations all push a creature’s grade upward — a master bloodline can climb far past what nature rolls.</li></ul>'},
+  '<p>Every species rolls one of 15 grades. The first eight — Common, Uncommon, Notable, Rare, Exotic, <b>Legendary, Anomalous, Unique</b> — cover all most expeditions will ever see. Beyond them lies the <b>deep spectrum</b>: <b>Mythic, Celestial, Primordial</b> and <b>Transcendent</b> — a literal one-in-a-million roll. Past even that wait the three <b>summit grades</b> — <b>Empyrean, Eternal, Omnipotent</b> — all but unrollable, belonging to master bloodlines and to <span data-gt="guardians">Apex Guardians</span>. Rarity tints the card, pitches the discovery chime, and matters mechanically:</p><ul><li>Rarer flora heal more — and poison more. Rarer pairs are harder to breed but forge stronger bloodlines.</li><li>Finding a Legendary-or-better species pays a ☄ Stardust bonus (first discovery only).</li><li>Stars and worlds carry rarity too — their <em>spectral designation</em> — and rare worlds yield richer conquest spoils.</li><li>Hunting the deep spectrum? Size, glow, wild apex blood and deep hybrid generations all push a creature’s grade upward — a master bloodline can climb far past what nature rolls.</li></ul>'},
  {id:'specimen', t:'Reading a specimen card', k:'specimen card stats power ability bloodline brood fed gen hybrid tastes', body:
   '<p>Tap any species in the Compendium to open its card:</p><ul><li><b>Five stat bars + Power</b> — its battle strength, rolled deterministically from its genome (see <span data-gt="stats">The five stats</span>).</li><li><b>❤ HP & Condition</b> — its battle pool, and whether it’s Healthy, Bruised, Injured or Critical. Wounds persist and dull every stat — see <span data-gt="injuries">Injuries &amp; recovery</span>.</li><li><b>✧ Ability</b> — its biome-themed combat trick (see <span data-gt="abilities">Abilities</span>).</li><li><b>♥ Favours / ⊘ Dislikes</b> — its feeding tastes (fauna only).</li><li><b>♞ Bloodline</b> — <em>brood</em> (generations bred) and <em>fed</em> (meals taken) both permanently raise its stats.</li><li>Buttons: <b>⇪ Code</b> (share), <b>⚔ Duel</b>, <b>🧬 Breed</b>, <b>🌿 Feed</b>, <b>✎ Rename</b>.</li></ul>'},
  {id:'drift', t:'Passive evolution', k:'drift evolve hybrid automatic epoch cosmic clock', body:
-  '<p>Your Compendium is alive. As the cosmic clock ticks (one epoch ≈ every 4 minutes of play), <b>two of your species quietly drift into a new hybrid</b> on their own — the collection keeps surprising you the more you explore. Drift pauses at 500 species so your save stays healthy.</p>'},
+  '<p>Your Compendium is alive. As the cosmic clock ticks (one epoch ≈ every 4 minutes of play), two of your species quietly drift into a new hybrid on their own — the collection keeps surprising you the more you explore. Drift pauses at 500 species so your save stays healthy.</p>'},
  {id:'sapience', t:'Sapience & civilizations', k:'sapient intelligence civilization advanced eras mind signature', body:
-  '<p>Fauna roll an intelligence tier: <em>Instinctive → Social → Tool-curious → Semi-sapient → <b>Sapient</b></em>. Whole worlds can host civilizations from stone-age to starfaring. A conquered world with a <b>sapient native</b> earns the Mind Signature — see <span data-gt="signatures">The nine Signatures</span>.</p>'},
+  '<p>Fauna roll an intelligence tier: <em>Instinctive → Social → Tool-curious → Semi-sapient → <b>Sapient</b></em>. Whole worlds can host civilizations from stone-age to starfaring. A conquered world with a sapient native earns the Mind Signature — see <span data-gt="signatures">The nine Signatures</span>.</p>'},
 ]},
 {icon:'🌿', cat:'Breeding & Feeding', blurb:'Bloodlines, meals, medicine', topics:[
  {id:'breeding', t:'Breeding', k:'breed pair parents consumed odds hybrid bloodline stardust boost union', body:
-  '<p>Pick a specimen, press <b>🧬 Breed</b>, choose a same-kingdom mate. <b>Both parents are consumed by the union — win or lose.</b></p><ul><li>The odds shown depend on the pair’s rarity — rare pairs are long shots.</li><li>☄ Stardust you’ve earned passively boosts odds (up to +15%) — see <span data-gt="stardust">Stardust</span>.</li><li>Success forges a <b>new bloodline</b>: a hybrid child with boosted stats (+1 brood). Chain generations for monsters.</li><li>Failure loses both parents. Breed your spares, not your champions.</li></ul>'},
+  '<p>Pick a specimen, press <b>Breed</b>, choose a same-kingdom mate. Both parents are consumed by the union — win or lose.</p><ul><li>The odds shown depend on the pair’s rarity — rare pairs are long shots.</li><li>☄ Stardust you’ve earned passively boosts odds (up to +15%) — see <span data-gt="stardust">Stardust</span>.</li><li>Success forges a <b>new bloodline</b>: a hybrid child with boosted stats (+1 brood). Chain generations for monsters.</li><li>Failure loses both parents. Breed your spares, not your champions.</li></ul>'},
  {id:'feeding', t:'Feeding beasts', k:'feed flora meal tastes loved disliked poison toxic dead bloodline fed mend medicine', body:
-  '<p>Fauna can be fed flora from your Compendium (<b>🌿 Feed</b> on their card). The plant is always consumed. Every beast has <b>tastes</b> — two stat-flavours it loves, one it dislikes (shown on its card):</p><ul><li>A loved meal grows its <b>fed bloodline</b> — permanent strength.</li><li>Feeding is also <b>medicine</b>: a welcome meal mends a wounded beast, and loved flavours mend most. A disliked meal that goes badly can <b>wound it further</b> — see <span data-gt="injuries">Injuries &amp; recovery</span>.</li><li>Every meal carries a <b>poison chance</b> (worse for rare flora and disliked tastes) — a toxic roll <b>poisons the beast</b>, biting off a chunk of its condition; <b>rarer flora bites far deeper</b>. Only a beast whose strength is already spent dies of it — at zero, it’s gone. The Iron Gut ability shrugs toxins off.</li></ul>'},
+  '<p>Fauna can be fed flora from your Compendium (<b>Feed</b> on their card). The plant is always consumed. Every beast has <b>tastes</b> — two stat-flavours it loves, one it dislikes (shown on its card):</p><ul><li>A loved meal grows its <b>fed bloodline</b> — permanent strength.</li><li>Feeding is also medicine: a welcome meal mends a wounded beast, and loved flavours mend most. A disliked meal that goes badly can wound it further — see <span data-gt="injuries">Injuries &amp; recovery</span>.</li><li>Every meal carries a <b>poison chance</b> (worse for rare flora and disliked tastes) — a toxic roll poisons the beast, biting off a chunk of its condition; rarer flora bite far deeper. Only a beast whose strength is already spent dies of it — at zero, it’s gone. The Iron Gut ability shrugs toxins off.</li></ul>'},
  {id:'injuries', t:'Injuries & recovery', k:'injury wound hurt condition bruised critical mend recover heal scars medicine', body:
-  '<p>Wounds persist. A creature’s condition — <b style="color:#7fe6a0">Healthy</b> → <b style="color:#ffd96a">Bruised</b> → <b style="color:#ff8a72">Injured</b> → <b style="color:#ff5a4a">Critical</b> — lives on its specimen card, and the wounded fight <b>below their strength</b> (nearly half power at the brink).</p><ul><li><b>How they get hurt:</b> winning a conquest by a thread leaves scars, and a disliked meal that goes badly can wound. Friendly duels are still pure sport — no harm done.</li><li><b>How they heal:</b> feed them. A welcome meal mends, the flavours a beast <b>♥ loves</b> mend most, and rarer flora mend deeper. Wounds never fade on their own — medicine is a deliberate act.</li><li>Injuries don’t travel in CFB codes — a shared creature arrives fresh.</li><li>Newborn hybrids are born unhurt, whatever shape their parents were in.</li></ul>'},
+  '<p>Wounds persist. A creature’s condition — <b style="color:#7fe6a0">Healthy</b> → <b style="color:#ffd96a">Bruised</b> → <b style="color:#ff8a72">Injured</b> → <b style="color:#ff5a4a">Critical</b> — lives on its specimen card, and the wounded fight below their strength (nearly half power at the brink).</p><ul><li><b>How they get hurt:</b> winning a conquest by a thread leaves scars, and a disliked meal that goes badly can wound. Friendly duels are still pure sport — no harm done.</li><li><b>How they heal:</b> feed them. A welcome meal mends, the flavours a beast ♥ loves mend most, and rarer flora mend deeper. Wounds never fade on their own — medicine is a deliberate act.</li><li>Injuries don’t travel in CFB codes — a shared creature arrives fresh.</li><li>Newborn hybrids are born unhurt, whatever shape their parents were in.</li></ul>'},
  {id:'eating', t:'Eating flora (healing)', k:'heal eat flora hp medicine poison stat growth heart nourish', body:
-  '<p>Tap the <b>❤ heart</b> by your HP bar to eat flora yourself. The plant is consumed and two things happen:</p><ul><li><b>You heal.</b> Rarer flora restore more HP — but their poison chance is higher, and a toxic roll wounds you instead. The deadliest medicine heals hardest.</li><li><b>You grow.</b> Each plant nourishes one specific battle stat permanently (shown on its card). Vitality meals also raise your max HP.</li></ul><p>See <span data-gt="stats">The five stats</span>.</p>'},
+  '<p>Tap the <b>❤ heart</b> by your HP bar to eat flora yourself. The plant is consumed and two things happen:</p><ul><li>You heal. Rarer flora restore more HP — but their poison chance is higher, and a toxic roll wounds you instead. The deadliest medicine heals hardest.</li><li>You grow. Each plant nourishes one specific battle stat permanently (shown on its card). Vitality meals also raise your max HP.</li></ul><p>See <span data-gt="stats">The five stats</span>.</p>'},
 ]},
 {icon:'🧑‍🚀', cat:'You, the Explorer', blurb:'Stats, HP, rank, achievements', topics:[
  {id:'stats', t:'The five stats', k:'vitality ferocity resilience agility insight stats grow flora character', body:
   '<p>You fight with five stats, each starting at 50 and grown permanently by eating flora:</p><ul><li><b style="color:#7fe6a0">Vitality</b> — your life pool; sets max HP (×2) and duel toughness.</li><li><b style="color:#ff8a72">Ferocity</b> — attack power.</li><li><b style="color:#9fb4ff">Resilience</b> — blunts incoming damage.</li><li><b style="color:#ffd96a">Agility</b> — initiative; who strikes first.</li><li><b style="color:#d6a0ff">Insight</b> — critical-hit chance.</li></ul><p>Tap your nameplate to open your character sheet and inspect them. Creatures use the same five stats, rolled from their genomes.</p>'},
  {id:'hp', t:'HP, hazards & death', k:'hp health damage wound hazard death die expedition reset brink', body:
-  '<p>The frontier bites. You can be wounded by <b>scanning hostile worlds</b>, by <b>champion duty</b> (losing a conquest you fought yourself), and by <b>toxic flora</b>.</p><ul><li>Your HP bar lives in the top bar; max HP = Vitality × 2.</li><li>Heal by eating flora — tap the ❤ heart (see <span data-gt="eating">Eating flora</span>).</li><li><b>At 0 HP the expedition ends</b> — the universe is unchanged (it’s math), but your record starts over. Don’t scan furnace worlds at 12 HP.</li></ul>'},
+  '<p>The frontier bites. You can be wounded by scanning hostile worlds, by champion duty (losing a conquest you fought yourself), and by toxic flora.</p><ul><li>Your HP bar lives in the top bar; max HP = Vitality × 2.</li><li>Heal by eating flora — tap the ❤ heart (see <span data-gt="eating">Eating flora</span>).</li><li>At 0 HP the expedition ends — the universe is unchanged (it’s math), but your record starts over. Don’t scan furnace worlds at 12 HP.</li></ul>'},
  {id:'rank', t:'Ranks & expedition score', k:'rank score cadet scout pathfinder voyager pioneer cartographer wayfarer sovereign luminary eternal rename name change explorer', body:
   '<p>Everything you do — surveying, cataloguing, breeding, settling, dueling — feeds your <b>expedition score</b>, and score climbs the ten ranks: <em>Cadet → Scout → Pathfinder → Voyager → Pioneer → Star Cartographer → Mythic Wayfarer → Void Sovereign → Cosmic Luminary → Eternal Frontier</em>. Your rank rides on your nameplate and on everything you share.</p><p><b>Nameplate colors:</b> every rank carries its own color, unlocked forever the moment you reach it. Pick any unlocked color from your character sheet (tap your nameplate → Nameplate) — and <b>Eternal Frontier</b> unlocks the iridescent foil.</p><p><b>Renaming yourself:</b> the ✎ rename link atop your character sheet — or <b>Settings → Display → Explorer name</b> — changes your name anytime. Your record stays; only the name on it changes.</p>'},
  {id:'achievements', t:'Achievements', k:'achievements unlock badges trophies curator survivor', body:
@@ -8767,27 +8824,27 @@ const GUIDE=[
 ]},
 {icon:'⚔', cat:'Combat', blurb:'Duels, abilities, conquest', topics:[
  {id:'duels', t:'Duels & the Chronicle', k:'duel fight battle initiative critical rounds deterministic code friend chronicle log share ledger', body:
-  '<p>Duels are round-by-round creature battles. <b>Agility</b> decides who strikes first, <b>Ferocity</b> drives damage, <b>Resilience</b> blunts it, <b>Insight</b> lands criticals, <b>Vitality</b> sets the HP pool — and each side’s ✧ ability and 🛡 class arts bend the rules.</p><ul><li>Every fight is told as <b>the Chronicle</b>: named arts, first strikes, executes, thorn recoils, burn ticks, staggers, a death line — closing with a <b>statistics ledger</b> (hits, crits, biggest blow…).</li><li><b>⇪ Share the battle log</b> at the end of any fight — a plain-text chronicle to paste anywhere, like a screenshot. Fights aren’t saved; legends are retold.</li><li>Duel your own creatures from their cards, or paste a friend’s <b>CFB-</b> code. The same matchup <b>always plays out identically</b>, on every device.</li><li>Friendly duels are sport: nothing is lost — but victories still feed your creature’s <b>XP</b>. Conquest is another story.</li></ul>'},
+  '<p>Duels are round-by-round creature battles. <b>Agility</b> decides who strikes first, <b>Ferocity</b> drives damage, <b>Resilience</b> blunts it, <b>Insight</b> lands criticals, <b>Vitality</b> sets the HP pool — and each side’s ✧ ability and 🛡 class arts bend the rules.</p><ul><li>Every fight is told as <b>the Chronicle</b>: named arts, first strikes, executes, thorn recoils, burn ticks, staggers, a death line — closing with a statistics ledger (hits, crits, biggest blow…).</li><li><b>⇪ Share the battle log</b> at the end of any fight — a plain-text chronicle to paste anywhere, like a screenshot. Fights aren’t saved; legends are retold.</li><li>Duel your own creatures from their cards, or paste a friend’s <b>CFB-</b> code. The same matchup always plays out identically, on every device.</li><li>Friendly duels are sport: nothing is lost — but victories still feed your creature’s <b>XP</b>. Conquest is another story.</li></ul>'},
  {id:'abilities', t:'Abilities & biome themes', k:'ability theme fire frost storm tide stone venom void sand chem psionic wild burn regen crit dodge', body:
-  '<p>Every creature carries one ability from its habitat’s theme — <em>fire, frost, storm, tide, stone, venom, void, sand, chem, psionic, wild</em> (gliders lean storm, swimmers tide, burrowers stone…). Beside each theme’s <b>named classics</b> lives the <b>ability matrix</b>: sixteen archetype verbs — Smite, Aegis, Affliction, Fury, Ambush, Eye, Veil, Mending, Echo, Thirst, <b>Thorns, Rend, Reckoning, Bulwark, Shock, Roulette</b> — at five magnitudes (I–V) that climb with rarity: hundreds of abilities in all (“Fire Reckoning III”). <b>Hybrids usually inherit their other parent’s archetype</b>; sometimes they mutate something new. Apex Guardians fight with <b>Sovereign</b> arts at full magnitude. Every verb is balanced empirically — equal-stat win rates pinned near 50%, with honest counters. The ability is printed on the specimen card.</p>'},
+  '<p>Every creature carries one ability from its habitat’s theme — <em>fire, frost, storm, tide, stone, venom, void, sand, chem, psionic, wild</em> (gliders lean storm, swimmers tide, burrowers stone…). Beside each theme’s named classics lives the <b>ability matrix</b>: sixteen archetype verbs — Smite, Aegis, Affliction, Fury, Ambush, Eye, Veil, Mending, Echo, Thirst, <b>Thorns, Rend, Reckoning, Bulwark, Shock, Roulette</b> — at five magnitudes (I–V) that climb with rarity: hundreds of abilities in all (“Fire Reckoning III”). Hybrids usually inherit their other parent’s archetype; sometimes they mutate something new. Apex Guardians fight with <b>Sovereign</b> arts at full magnitude. Every verb is balanced empirically — equal-stat win rates pinned near 50%, with honest counters. The ability is printed on the specimen card.</p>'},
  {id:'classes', t:'Classes, XP & levels', k:'class level xp experience innate warrior mage berserker paladin assassin fusion wins', body:
-  '<p>Every beast is born to a <b>class</b> — Warrior, Berserker, Necromancer, Assassin, Druid… over a hundred, with the legendary ones (<b>Titan, Worldbreaker, Avatar, Chosen One</b>) reserved for summit-grade creatures. A class grants <b>innate arts</b>: always-on powers that need no roll, printed on the specimen card.</p><ul><li><b>Power is built through wins.</b> Victories feed the XP bar — duels +8, conquests +20, guardians +60 — and levels wake <b>more innate arts</b> (slots at level 3 and 6), never raw stats.</li><li><b>Breeding fuses bloodlines:</b> a hybrid usually inherits a class from its parents’ lineages — a Caster line crossed with a Martial line breeds toward Spellswords and Battlemages.</li><li>Levels are <em>your</em> creature’s story — a shared code arrives at level 1.</li></ul>'},
+  '<p>Every beast is born to a <b>class</b> — Warrior, Berserker, Necromancer, Assassin, Druid… over a hundred, with the legendary ones (<b>Titan, Worldbreaker, Avatar, Chosen One</b>) reserved for summit-grade creatures. A class grants <b>innate arts</b>: always-on powers that need no roll, printed on the specimen card.</p><ul><li>Power is built through wins. Victories feed the XP bar — duels +8, conquests +20, guardians +60 — and levels wake more innate arts (slots at level 3 and 6), never raw stats.</li><li><b>Breeding fuses bloodlines:</b> a hybrid usually inherits a class from its parents’ lineages — a Caster line crossed with a Martial line breeds toward Spellswords and Battlemages.</li><li>Levels are <em>your</em> creature’s story — a shared code arrives at level 1.</li></ul>'},
  {id:'conquest', t:'Conquering worlds', k:'conquer settle apex native champion lose forever flag world battle', body:
-  '<p>Any world with fauna can be conquered. Press <b>⚔ Conquer Planet</b> on its survey card and choose <b>one champion</b> — yourself, or any fauna from your Compendium — to face the world’s <b>apex native</b> (its toughest beast; the picker shows your odds).</p><ul><li><b>Win:</b> the world flies your flag — bioscans are safe forever, ☄ Spoils of Conquest pay out, and the world can be harvested hourly.</li><li><b>Win ugly, pay for it:</b> a champion that barely survives carries <b>wounds</b> home and fights below strength until mended — see <span data-gt="injuries">Injuries &amp; recovery</span>.</li><li><b>Lose with a creature:</b> it is <b>gone forever</b>.</li><li><b>Lose fighting yourself:</b> you take the wound instead.</li><li>Worlds in farther frontier regions field tougher apex defenders.</li></ul><p>Conquest is also how most Signatures are claimed — see <span data-gt="signatures">The nine Signatures</span>.</p>'},
+  '<p>Any world with fauna can be conquered. Press <b>Conquer Planet</b> on its survey card and choose one champion — yourself, or any fauna from your Compendium — to face the world’s <b>apex native</b> (its toughest beast; the picker shows your odds).</p><ul><li><b>Win:</b> the world flies your flag — bioscans are safe forever, ☄ Spoils of Conquest pay out, and the world can be harvested hourly.</li><li><b>Win ugly, pay for it:</b> a champion that barely survives carries wounds home and fights below strength until mended — see <span data-gt="injuries">Injuries &amp; recovery</span>.</li><li><b>Lose with a creature:</b> it is gone forever.</li><li><b>Lose fighting yourself:</b> you take the wound instead.</li><li>Worlds in farther frontier regions field tougher apex defenders.</li></ul><p>Conquest is also how most Signatures are claimed — see <span data-gt="signatures">The nine Signatures</span>.</p>'},
  {id:'binder', t:'The Binder & the Fifty Paragons', k:'binder collection sets slots types paragon fifty silhouette claim stardust', body:
-  '<p>Open the Compendium and switch to the <b>🗂 Binder</b> tab. You cannot collect individuals out of an infinite universe — so the Binder collects <b>types</b>: fixed pages of slots (every grade, every realm, every body plan, every ability theme…) that are <b>the same for every explorer</b>; your universe decides which specimen fills each.</p><ul><li><b>Sets</b> are curated collections that pay a one-time ☄ Stardust bounty — claim them in the Binder when complete.</li><li><b>The Fifty Paragons</b> are named, one-of-a-kind deep-spectrum legends living on fixed worlds — the same fifty worlds for every explorer. Tap a silhouette to plot a course to its last-known galaxy, then land and <b>Discover Life</b> to catalogue it. Share the coordinates — your friend hunts the very same legend.</li></ul>'},
+  '<p>Open the Compendium and switch to the <b>🗂 Binder</b> tab. You cannot collect individuals out of an infinite universe — so the Binder collects types: fixed pages of slots (every grade, every realm, every body plan, every ability theme…) that are the same for every explorer; your universe decides which specimen fills each.</p><ul><li><b>Sets</b> are curated collections that pay a one-time ☄ Stardust bounty — claim them in the Binder when complete.</li><li><b>The Fifty Paragons</b> are named, one-of-a-kind deep-spectrum legends living on fixed worlds — the same fifty worlds for every explorer. Tap a silhouette to plot a course to its last-known world, then land and <b>Discover Life</b> to catalogue it. Share the coordinates — your friend hunts the very same legend.</li></ul>'},
  {id:'guardians', t:'Apex Guardians', k:'guardian apex named ruler challenge summit empyrean eternal singular crown titan', body:
-  '<p>About one fauna-bearing world in forty is ruled by a <b>👑 named Apex Guardian</b> — a one-of-a-kind luminous titan wearing a <b>summit grade</b>: Empyrean, Eternal or Omnipotent, beyond even Transcendent. The same guardian rules the same world for <b>every explorer</b> — share the coordinates and a friend faces the very same beast.</p><ul><li>A guarded world’s survey card names its ruler, grade and Power, and its conquest becomes a <b>guardian challenge</b>.</li><li><b>Defeat it</b> and the world is settled, the spoils pay a ruler’s ransom, and the guardian itself <b>joins your Compendium</b> — the fighter’s road to the summit grades.</li><li><b>Lose</b> and the usual price is paid: a champion creature is lost forever, or you take the wound.</li><li>The breeder’s road also leads up: size, glow, wild blood and deep hybrid generations can push a bloodline to the summit without ever drawing a blade.</li></ul>'},
+  '<p>About one fauna-bearing world in forty is ruled by a <b>👑 named Apex Guardian</b> — a one-of-a-kind luminous titan wearing a <b>summit grade</b>: Empyrean, Eternal or Omnipotent, beyond even Transcendent. The same guardian rules the same world for every explorer — share the coordinates and a friend faces the very same beast.</p><ul><li>A guarded world’s survey card names its ruler, grade and Power, and its conquest becomes a <b>guardian challenge</b>.</li><li>Defeat it and the world is settled, the spoils pay a ruler’s ransom, and the guardian itself joins your Compendium — the fighter’s road to the summit grades.</li><li><b>Lose</b> and the usual price is paid: a champion creature is lost forever, or you take the wound.</li><li>The breeder’s road also leads up: size, glow, wild blood and deep hybrid generations can push a bloodline to the summit without ever drawing a blade.</li></ul>'},
 ]},
 {icon:'☄', cat:'Stardust & Progression', blurb:'Economy, harvests, spoils', topics:[
  {id:'stardust', t:'Stardust', k:'stardust essence currency economy breeding odds boost earn', body:
-  '<p>☄ Stardust is the expedition’s soft currency. Lifetime Stardust earned <b>passively raises your breeding odds</b> (+1% per 50 earned, up to +15%). Three faucets:</p><ul><li><b>⛏ Harvests</b> from settled worlds — see <span data-gt="harvest">Harvesting</span>.</li><li><b>Spoils of Conquest</b> — every world you settle pays out (rarer worlds pay more).</li><li><b>Rare Find Bonus</b> — first discovery of any Legendary+ species.</li></ul>'},
+  '<p>☄ Stardust is the expedition’s soft currency. Lifetime Stardust earned passively raises your breeding odds (+1% per 50 earned, up to +15%). Three faucets:</p><ul><li><b>⛏ Harvests</b> from settled worlds — see <span data-gt="harvest">Harvesting</span>.</li><li><b>Spoils of Conquest</b> — every world you settle pays out (rarer worlds pay more).</li><li><b>Rare Find Bonus</b> — first discovery of any Legendary+ species.</li></ul>'},
  {id:'harvest', t:'Harvesting', k:'harvest hourly cooldown settled world replenish stardust', body:
-  '<p>Every settled world can be <b>harvested for Stardust once per hour</b> (rarer worlds yield more). The button lives on the world’s survey card — “Settled — replenishing” means come back later. An empire of settled worlds is a steady Stardust income; visit your conquests.</p>'},
- {id:'mining', t:'Mining & the Cargo hold', k:'mine mining elements minerals deposits cargo hold dead lifeless world vein iron gold prismatium', body:
-  '<p><b>Dead worlds carry the elements.</b> Every lifeless planet has a deterministic mineral profile by type — iron and titanium in rock, ices and helium-3 on frozen worlds, hydrogen in the gas giants, precious metals in metal worlds — and <b>rarer worlds hide richer veins</b>, up to exotics like Voidglass and Prismatium.</p><ul><li><b>Prospecting takes boots on the ground</b>: zoom all the way into a lifeless world to land — planetfall is a <b>ground survey</b>, and the ⛏ Mine Deposits button opens with it. (🛰 Deep Scanners read the veins from orbit, but the drills still need a surface under them.)</li><li>Mining is hourly per world, like harvests.</li><li>Everything lands in your <b>🧰 Cargo hold</b> (right rail — it appears after your first mine).</li><li>Spend elements + ☄ Stardust at the <b>Research bench</b> inside the Cargo hold — see <span data-gt="research">Research &amp; ships</span>.</li></ul>'},
+  '<p>Every settled world can be harvested for Stardust once per hour (rarer worlds yield more). The button lives on the world’s survey card — “Settled — replenishing” means come back later. An empire of settled worlds is a steady Stardust income; visit your conquests.</p>'},
+ {id:'mining', t:'Mining & the Cargo hold', k:'mine mining elements minerals deposits cargo hold dead lifeless world vein iron gold prismatium samples field landing inventory icons', body:
+  '<p>Dead worlds carry the elements. Every lifeless planet has a deterministic mineral profile by type — iron and titanium in rock, ices and helium-3 on frozen worlds, hydrogen in the gas giants, precious metals in metal worlds — and rarer worlds hide richer veins, up to exotics like Voidglass and Prismatium.</p><ul><li><b>Landing pays.</b> Your first footfall on any world (home aside) collects <b>field samples</b> — a pinch of up to two of its elements and a few ☄ Stardust, richer on rarer worlds. Exploration stocks the hold all by itself.</li><li>Prospecting takes boots on the ground: press a lifeless world&#8217;s <b>Land</b> button (or zoom all the way in) — planetfall is a <b>ground survey</b>, and the Mine Deposits button opens with it. (🛰 Deep Scanners read the veins from orbit, but the drills still need a surface under them.)</li><li>Mining is hourly per world, like harvests.</li><li>Everything lands in your <b>🧰 Cargo hold</b> (right rail — it appears with your first cargo). Its <b>Inventory</b> tab is a grid of item tiles — ingots for metals, shards for ices, flasks for gases, cut gems for the exotics — and the <b>Research Bench</b> tab spends them, with the same icons in every recipe — see <span data-gt="research">Research &amp; ships</span>.</li></ul>'},
  {id:'research', t:'Research & ships', k:'research tech technology bench drive ship hull scanner lab fusion antimatter warp travel distance', body:
-  '<p>The engineer’s track, parallel to the Prime Codex: the Codex is your <b>legend</b>, the bench is your <b>capability</b>. Research costs mined elements + ☄ Stardust:</p><ul><li><b>🛰 Deep Scanners</b> — survey cards reveal mineral veins from orbit.</li><li><b>🛡 Reinforced Hull</b> — hostile bioscans wound you 25% lighter.</li><li><b>🧪 Xenobotany Lab</b> — flora meals nourish one extra stat point.</li><li><b>The drive ladder</b> — 🚀 Fusion → ⚛ Antimatter → 🌀 Warp Fold. Hyperlane travel scales with real distance; each drive cuts it, and Warp Fold makes every jump arrive in a breath. Distance is never a wall — only a wait, and only ever a short one.</li></ul>'},
+  '<p>The engineer’s track, parallel to the Prime Codex: the Prime Codex is your legend, the Research Bench is your capability. Research costs mined elements + ☄ Stardust:</p><ul><li><b>🛰 Deep Scanners</b> — survey cards reveal mineral veins from orbit.</li><li><b>🛡 Reinforced Hull</b> — hostile bioscans wound you 25% lighter.</li><li><b>🧪 Xenobotany Lab</b> — flora meals nourish one extra stat point.</li><li><b>The drive ladder</b> — 🚀 Fusion → ⚛ Antimatter → 🌀 Warp Fold. Hyperlane travel scales with real distance; each drive cuts it, and Warp Fold makes every jump arrive in a breath. Distance is never a wall — only a wait, and only ever a short one.</li></ul>'},
 ]},
 {icon:'✦', cat:'The Prime Codex', blurb:'Signatures, the frontier, endings', topics:[
  {id:'signatures', t:'The nine Signatures', k:'signature prime codex stone ocean flame sky life mind prism star void win', body:
@@ -8795,17 +8852,17 @@ const GUIDE=[
  {id:'regions', t:'Frontier regions', k:'region reach frontier expand charter solar local cluster near deep outer dark travel gate', body:
   '<p>You begin charted for the <b>Solar Reach</b>. Each Signature claimed pushes your charter outward — <em>the Local Cluster, the Near Field, the Deep Field, the Outer Dark</em>, and finally <em>the Frontier</em>. Travel beyond your charter is blocked until you’ve earned it, and farther regions field tougher apex defenders with stranger life.</p>'},
  {id:'endings', t:'Endings & the Celestial Frontier', k:'ending win frontier legacy prismatic complete game finish', body:
-  '<p>Complete all nine Signatures and the <b>Celestial Frontier</b> reveals itself — and asks what kind of Pathfinder you are. Your choice becomes your legacy (some legacies must be earned through deeds beyond the Codex). The universe stays open afterward: you cannot finish the infinite, only master it.</p>'},
+  '<p>Complete all nine Signatures and the <b>Celestial Frontier</b> reveals itself — and asks what kind of Pathfinder you are. Your choice becomes your legacy (some legacies must be earned through deeds beyond the Prime Codex). The universe stays open afterward: you cannot finish the infinite, only master it.</p>'},
 ]},
 {icon:'🌌', cat:'The Living Universe', blurb:'Cosmic events, determinism, one shared cosmos', topics:[
  {id:'events', t:'Cosmic events', k:'events supernova timescale minute hour day week month year decade witness', body:
-  '<p>The universe is alive on every timescale: somewhere a star is always dying, and rarer spectacles cycle by the minute, hour, day, week, month, year and decade. Open <b>Cosmic Events</b> (left rail) to see what’s live and travel to it. Because everything is deterministic, <b>every explorer sees the same event at the same moment</b> — witnessing one is a shared experience. The <b>📜 Witness Log</b> at the top of the panel remembers every sky you saw with your own eyes.</p>'},
+  '<p>The universe is alive on every timescale: somewhere a star is always dying, and rarer spectacles cycle by the minute, hour, day, week, month, year and decade. Open <b>Cosmic Events</b> (left rail) to see what’s live and travel to it. Because everything is deterministic, every explorer sees the same event at the same moment — witnessing one is a shared experience. The <b>📜 Witness Log</b> at the top of the panel remembers every sky you saw with your own eyes.</p>'},
  {id:'determinism', t:'One universe, no server', k:'deterministic seed offline same universe share procedural infinite math', body:
   '<p>There is no server and no download — the entire universe is generated from seeds, on your device, on demand. The same coordinates always hold the same galaxy, the same world, the same creature, for everyone, forever. That’s what makes share codes work, duels fair, and events shared. The universe needs no saving; only <em>your</em> story is saved.</p>'},
 ]},
 {icon:'⚙', cat:'Settings & Saving', blurb:'Toggles, tooltips, your save', topics:[
  {id:'settings', t:'Settings', k:'settings text size sound effects shake notifications tooltips toggle options', body:
-  '<p>The ⚙ panel (bottom right): <b>Text size</b> (A/A+/A++), <b>Text tone</b> (Soft / Bright / Max — brighter tones lift all body text toward white and shift bold emphasis to gold so it still stands out), <b>Font</b> (Grotesk / System / Mono), <b>Sound</b>, <b>Visual effects</b> (particle bursts), <b>Screen shake</b>, <b>Notifications</b> (silences popups; the 🔔 tray still logs everything), and <b>Tooltips</b> (the short hints on long-press or hover — turn them off once you’re fluent). All persist with your save.</p>'},
+  '<p>The ⚙ panel (bottom right) has three tabs.</p><ul><li><b>Display</b>: <b>Text size</b> (A/A+/A++), <b>Text tone</b> (Soft / Bright / Max — brighter tones lift body text toward white and shift bold to gold), <b>Font</b> (Grotesk / System / Mono), <b>Explorer name</b>, and <b>Tooltips</b> (the short hints on hover, keyboard focus, or long-press — turn them off once you’re fluent).</li><li><b>Graphics</b>: <b>Visual effects</b> (particle bursts), <b>Screen shake</b>, and <b>Motion</b> (Auto follows your device’s reduce-motion preference; Reduced stills the travel tunnel, shake, confetti and shimmer).</li><li><b>Audio</b>: <b>Sound</b>, the <b>Volume</b> slider, and <b>Notifications</b> (silences pop-ups; the 🔔 tray still logs everything).</li></ul><p>All persist with your save.</p>'},
  {id:'saving', t:'Your save & reset', k:'save localstorage reset erase wipe browser device local', body:
   '<p>Your expedition saves automatically to this browser on this device — no account, no cloud. Clearing site data clears the expedition, so export your best creatures as CFB codes if you’re attached. <b>↺ Reset Game</b> in Settings erases everything after a confirm — the universe itself is unharmed; it’s math.</p>'},
 ]}];
@@ -9007,17 +9064,25 @@ document.addEventListener('focusout', ()=>{ if(_tipFor) hideTip(); });
    @section release-notes [app] — versioned release notes, update popup + history
    Owns: GAME_VERSION, RELEASES, _rnSeen, openReleaseNotes
    ---------------------------------------------------------------- */
-const GAME_VERSION='1.2.5';
-const BUILD_ID='319e5b9';   /* replaced with the git sha at deploy time */
+const GAME_VERSION='1.2.6';
+const BUILD_ID='a8a045f';   /* replaced with the git sha at deploy time */
 /* newest first; categories appear in the order listed */
 const RELEASES=[
+{v:'1.2.6', title:'Ink & Ember', date:'July 2026', sections:[
+ ['🎨 UI Enhancements', [
+  'Calmer reading everywhere: <b>bold now marks only things you can press or proper names</b> — about a hundred stray emphasis words across cards, battles, training and these very notes have relaxed back into plain text. (In the brighter Text tones, gold now always means “this is a thing,” never decoration.)',
+  '<b>The Chronicle speaks in color</b>, old-school MUD style: your champion reads cyan and the foe ember on every line, damage in yellow and criticals in gold, misses dim, staggers flash, burns glow orange, mending green, lifesteal violet, thorns lime — and a felled combatant falls in red. The verdict wears its outcome too: victory gold, defeat red. Shared battle logs stay plain text.',
+  'The same color language now runs through the whole expedition: <b>pop-ups and the bell tray</b> tint by event — red for harm and loss, gold for milestones and first contact, green for harvests, samples and mined hauls — and a world&#8217;s long-range glance tints each reading by family: water cyan, life green, signals violet. The <b>Compendium</b> marks your Field Scout in cyan, the <b>Star Atlas</b> tints its badges, and <b>Cosmic Events</b> each wear their nature&#8217;s color.',
+  'A full grammar and clarity pass over every word in the game: stale button names corrected, the settings guide caught up with three tabs of reality, one wandering “Codex” sent home to the Prime Codex, and the First Contact <em>achievement</em> renamed First Specimen so the real first contact could keep its name.',
+ ]],
+]},
 {v:'1.2.5', title:'First Contact', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
-  '<b>First contact is an act, not a formality.</b> Landing on an inhabited world attempts contact: most receptions are warm and open the census on the spot — but a wary one <b>wounds you</b> and the census stays sealed. Land again to retry. A named <b>Field Scout</b> takes the hit in your place, and conquest never needs to ask.',
-  '<b>The Cargo hold is a real inventory now</b> — a grid of item tiles, every element with its own icon: ingots for metals, shards for ices, flasks for gases, cut gems for the exotics. The <b>Research Bench</b> lives on its own tab, with the same icons in every recipe.',
+  'First contact is an act, not a formality. Landing on an inhabited world attempts contact: most receptions are warm and open the census on the spot — but a wary one wounds you and the census stays sealed. Land again to retry. A named <b>Field Scout</b> takes the hit in your place, and conquest never needs to ask.',
+  'The Cargo hold is a real inventory now — a grid of item tiles, every element with its own icon: ingots for metals, shards for ices, flasks for gases, cut gems for the exotics. The <b>Research Bench</b> lives on its own tab, with the same icons in every recipe.',
  ]],
  ['🎨 UI Enhancements', [
-  '<b>One Land button, everywhere</b> — every world&#8217;s card simply says <b>Land</b>. Tap to drop out of orbit and stand anywhere, anytime; what happens down there depends on the world. Zooming in by hand still works.',
+  'One Land button, everywhere — every world&#8217;s card simply says <b>Land</b>. Tap to drop out of orbit and stand anywhere, anytime; what happens down there depends on the world. Zooming in by hand still works.',
  ]],
  ['🐞 Bug Fixes', [
   'Expanding a survey card&#8217;s Environment fold could push the card off the bottom of the screen with no way to scroll — the card now resizes and repositions the moment it unfolds.',
@@ -9026,21 +9091,21 @@ const RELEASES=[
 {v:'1.2.1', title:'The Hunt Board', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
   '<b>Expedition Charters</b> — a hunt board joins the left rail. New explorers receive five <b>starter charters</b> that teach the expedition&#8217;s trades in the order they chain — make planetfall, prospect a dead world, discover life, name a Field Scout, conquer a world — each paying ☄ Stardust on the spot. (Veterans: trades you&#8217;ve already proven are quietly marked complete.)',
-  'Once the trades are learned, the board turns weekly: <b>three fresh charters every week, identical for every explorer in the universe</b>. Compare boards with a friend — they match.',
+  'Once the trades are learned, the board turns weekly: three fresh charters every week, identical for every explorer in the universe. Compare boards with a friend — they match.',
  ]],
 ]},
 {v:'1.2', title:'The Discovery Arc', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
-  '<b>Knowing a world now comes in three acts.</b> A <b>glance</b> shows what a telescope sees — color class and long-range reads: atmosphere, water signatures, biosignatures, ⟁ signals (hover, on a computer; on a phone your tap goes straight to the survey). An <b>orbital survey</b> (tap) reads the environment and biosphere. And <b>planetfall</b> completes the picture: land on a world to run its <b>ground survey</b>.',
+  'Knowing a world now comes in three acts. A <b>glance</b> shows what a telescope sees — color class and long-range reads: atmosphere, water signatures, biosignatures, ⟁ signals (hover, on a computer; on a phone your tap goes straight to the survey). An <b>orbital survey</b> (tap) reads the environment and biosphere. And <b>planetfall</b> completes the picture: land on a world to run its <b>ground survey</b>.',
   '<b>Land buttons</b> — unlanded worlds now carry one on their card: <b>Land — make contact</b> on civilized worlds, <b>Land to prospect</b> on dead ones. One press flies you down; zooming in by hand still works.',
-  '<b>Civilizations must be met, not scanned</b> — from orbit an organized world is only ⟁ signals; land to make contact and read its census: tech era, local calendar, population.',
-  '<b>Prospecting takes boots on the ground</b> — a dead world&#8217;s ⛏ Mine Deposits opens once you&#8217;ve landed on it. 🛰 Deep Scanners still read the veins from orbit.',
+  'Civilizations must be met, not scanned — from orbit an organized world is only ⟁ signals; land to make contact and read its census: tech era, local calendar, population.',
+  'Prospecting takes boots on the ground — a dead world&#8217;s ⛏ Mine Deposits opens once you&#8217;ve landed on it. 🛰 Deep Scanners still read the veins from orbit.',
   'Worlds you&#8217;ve stood on wear a <b>Ground-surveyed</b> mark — and every world you charted, settled or mined before this update counts as ground-surveyed already: nothing you knew is re-hidden.',
-  '<b>Landing pays</b> — your first footfall on any world collects field samples: a pinch of its elements and a few ☄ Stardust, richer on rarer worlds. Exploration now stocks the Research bench all by itself.',
+  'Landing pays — your first footfall on any world collects field samples: a pinch of its elements and a few ☄ Stardust, richer on rarer worlds. Exploration now stocks the Research Bench all by itself.',
   '<b>Field Scouts</b> — name one of your fauna the expedition&#8217;s scout (press <b>Scout</b> on its card) and it takes the hit when a bioscan turns hostile, through the same wounds-and-mending life every creature lives. A scout with nothing left is lost forever. Hunt tougher beasts to scan deadlier worlds.',
  ]],
  ['🛠 Under the Hood', [
-  '<b>A cool-down for hot phones</b>: the star field is painted once instead of every frame, survey readouts stop recomputing sixty times a second, the card layout no longer thrashes, and phones render at a tuned resolution. Same universe, cooler hands, longer batteries.',
+  'A cool-down for hot phones: the star field is painted once instead of every frame, survey readouts stop recomputing sixty times a second, the card layout no longer thrashes, and phones render at a tuned resolution. Same universe, cooler hands, longer batteries.',
  ]],
  ['🎨 UI Enhancements', [
   'Survey-card headings dropped their emoji and line up cleanly again; the fold rows now say <b>expand</b> / <b>close</b> instead of a tiny triangle.',
@@ -9051,9 +9116,9 @@ const RELEASES=[
 ]},
 {v:'1.1.2', title:'Clear Signals', date:'July 2026', sections:[
  ['🎨 UI Enhancements', [
-  '<b>Survey cards, condensed</b> — a world&#8217;s card now leads with what matters: its actions up top, then its rarity, life and civilization. The full environmental survey (atmosphere, climate, water, gravity and more) folds behind a 🌍 chevron, and a civilization&#8217;s census (tech era, calendar, population) folds behind its headline. Open either once and cards stay open to your taste — the choice is remembered.',
-  'Card actions (Star Atlas, Conquer, Mine, Share) moved to the <b>top</b> of every survey card — no more scrolling to chart a world.',
-  '<b>Scrollbars you can actually see</b> — every scrolling panel (release notes, survey cards, the Guide, Compendium and more) now shows a visible thumb and a faint track, so it&#8217;s always clear there&#8217;s more below the fold. One explorer got stranded mid-training because the old scrollbar vanished into the void.',
+  'Survey cards, condensed — a world&#8217;s card now leads with what matters: its actions up top, then its rarity, life and civilization. The full environmental survey (atmosphere, climate, water, gravity and more) folds behind a 🌍 chevron, and a civilization&#8217;s census (tech era, calendar, population) folds behind its headline. Open either once and cards stay open to your taste — the choice is remembered.',
+  'Card actions (Star Atlas, Conquer, Mine, Share) moved to the top of every survey card — no more scrolling to chart a world.',
+  'Scrollbars you can actually see — every scrolling panel (release notes, survey cards, the Guide, Compendium and more) now shows a visible thumb and a faint track, so it&#8217;s always clear there&#8217;s more below the fold. One explorer got stranded mid-training because the old scrollbar vanished into the void.',
   'The Settings panel is a touch wider and its option pills can never poke past its right edge again, whatever font you&#8217;ve chosen.',
   'The <b>“What&#8217;s new”</b> bulletin for a patch now carries its whole release line — 1.1.2 shows the 1.1.1 and 1.1 notes beneath it, so nobody lands on a patch note with no context.',
  ]],
@@ -9109,7 +9174,7 @@ const RELEASES=[
  ['🧬 Life & the Compendium', [
   'Catalogue life across <b>four kingdoms and sixteen realms</b>, drawn by a painterly portrait engine that stages every creature <b>in the habitat where you found it</b>.',
   'A <b>15-grade rarity ladder</b> — Common through the deep spectrum to the summit: <b>Empyrean, Eternal, Omnipotent</b>. Foil frames at the top; no creature’s grade ever falls.',
-  '<b>Breed</b> hybrids (both parents consumed!), <b>feed</b> for permanent growth and medicine — and mind the poison: rarer flora bites deeper, and only a spent beast dies of it.',
+  '<b>Breed</b> hybrids (both parents consumed!), <b>feed</b> for permanent growth and medicine — and mind the poison: rarer flora bite deeper, and only a spent beast dies of it.',
   '<b>👑 Apex Guardians</b> — named one-of-a-kind summit titans ruling rare worlds, the same rulers for every explorer. Defeat one in conquest and it joins your Compendium.',
   '<b>🜲 The Fifty Paragons</b> — legendary deep-spectrum creatures on fixed worlds, silhouettes in your Binder until found. Share the coordinates; your friend hunts the same legend.',
   '<b>A living collection</b> — your Compendium interbreeds and evolves on its own as the cosmic clock ticks, and worlds re-roll their rosters as the universe ages. Sapience tiers run from Instinctive to fully Sapient; whole worlds host civilizations from stone-age to starfaring.',
@@ -9119,17 +9184,17 @@ const RELEASES=[
   'An <b>ability matrix</b> of hundreds of arts (“Fire Reckoning III”), every verb balanced across thousands of simulated duels. Hybrids inherit their other parent’s archetype; guardians fight with Sovereign arts.',
   '<b>The Chronicle</b> — duels are narrated blow-by-blow like a tabletop session: initiative, named arts, executes, thorn recoils, burn ticks, death lines — closing with a statistics ledger and a <b>shareable battle log</b>.',
   '<b>Conquest</b> — champion worlds yourself or send a beast; settled worlds fly your flag, scan safely and pay Stardust. World fields make defenders fight in their element.',
-  '<b>Wounds persist</b> — conquest scars and resented meals leave a beast Bruised, Injured or Critical, fighting below its strength until mended. <b>Feeding is medicine</b>: loved flavours mend most, rarer flora mends deeper — and poisons harder. The frontier bites you too: hostile bioscans cost HP, and at zero the expedition ends.',
+  '<b>Wounds persist</b> — conquest scars and resented meals leave a beast Bruised, Injured or Critical, fighting below its strength until mended. <b>Feeding is medicine</b>: loved flavours mend most, rarer flora mend deeper — and poison harder. The frontier bites you too: hostile bioscans cost HP, and at zero the expedition ends.',
  ]],
  ['🛠 Progression', [
   '<b>The Prime Codex</b> — nine Signatures to finish the Pathfinders’ unfinished master survey and reach the Celestial Frontier. Each carries their field notes; the Prism Signature is the discovery they died short of. Multiple endings.',
   '<b>Mining & Research</b> — dead worlds carry the elements: stock your 🧰 Cargo and spend it at the bench — scanners, hull, lab, and the drive ladder (Fusion → Antimatter → Warp Fold).',
-  '<b>The Binder</b> — you cannot collect individuals out of infinity, so collect <b>types</b>: fixed pages identical for every explorer, claimable Sets with Stardust bounties.',
+  '<b>The Binder</b> — you cannot collect individuals out of infinity, so collect types: fixed pages identical for every explorer, claimable Sets with Stardust bounties.',
   'Ten explorer ranks with <b>unlockable nameplate colors</b> (foil at Eternal Frontier), dozens of achievements, the Star Atlas, the Traveler’s Beacon, cosmic events with a 📜 Witness Log, 📸 discovery records, and share codes for worlds and creatures alike.',
  ]],
  ['⚙ The Craft', [
   'One file, offline-capable, mobile-first. Deterministic to the byte — the same universe on every device, verified by a 50-probe fingerprint and a full headless test fleet on every build.',
-  'A proper options screen — <b>Display / Graphics / Audio</b> tabs covering text size, tone, font, tooltips, effects, shake, sound and notifications, all persistent. Tap the version under <b>?</b> for these notes anytime. Your save lives in this browser only; back up favourites as ⇪ creature codes.',
+  'A proper options screen — <b>Display / Graphics / Audio</b> tabs covering text size, tone, font, tooltips, effects, shake, sound and notifications, all persistent. Tap the version under <b>?</b> for these notes anytime. Your save lives in this browser only; back up favorites as ⇪ creature codes.',
  ]],
 ]},
 ];
@@ -9295,10 +9360,10 @@ function openConquestPicker(d, native){
   document.getElementById('pick-title').textContent=(native.guardian?'👑 Challenge ':'⚔ Conquer ')+(d.title||'this world');
   document.getElementById('pick-note').innerHTML='Choose ONE champion to face this world\u2019s apex native, '+
     '<b style="color:'+nS.hex+'">'+native.name+'</b> (Power '+nS.total+'). '+
-    'Win and the world is yours to settle. <b>Lose, and a codex creature is lost forever — or if you fight yourself, you take the wound.</b>';
+    'Win and the world is yours to settle. Lose, and a Compendium creature is lost forever — or if you fight yourself, you take the wound.';
   if(native.guardian) document.getElementById('pick-note').innerHTML=
     'This world is ruled by <b style="color:'+nS.hex+'">'+native.name+'</b> — a one-of-a-kind <b style="color:'+nS.hex+'">'+GRADE_TIERS[nS.tier].name+'</b> Apex Guardian (Power '+nS.total+'). '+
-    'Defeat it and the world is yours, <b>and the guardian itself joins your Compendium</b>. <b>Lose, and a codex creature is lost forever — or if you fight yourself, you take the wound.</b>';
+    'Defeat it and the world is yours, and the guardian itself joins your Compendium. Lose, and a Compendium creature is lost forever — or if you fight yourself, you take the wound.';
   document.getElementById('pick-result').innerHTML='';
   pickList.innerHTML=champs.map(c=>{
     const S=c.stats||battleStats(c.genome);
@@ -9340,7 +9405,7 @@ function runConquestBattle(d, champ, native){
         }
         primeCheckWorld(d);   /* a settled rocky/lava world now yields its Stone/Flame signature */
         for(const e of codex.values()) if(e.where && e.where.pseed===d.planetSeed) primeCheckSpecies(e, false);
-        toast('\ud83c\udff4 '+(d.title||'World')+' Settled', champ.name+' overcame '+native.name+'. The world flies your flag \u2014 bioscans here are safe, and you can \u26cf harvest Stardust anytime.');
+        toast('\ud83c\udff4 '+(d.title||'World')+' Settled', champ.name+' overcame '+native.name+'. The world flies your flag \u2014 bioscans here are safe, and you can \u26cf harvest Stardust every hour.');
         const sd=8+(((d.designation&&d.designation.tier)||1))*5+(native.guardian?40:0);   /* guarded worlds pay a ruler's ransom */
         essence+=sd; stats.essenceEarned=(stats.essenceEarned||0)+sd;
         setTimeout(()=>toast('\u2604 Spoils of Conquest','+'+sd+' Stardust claimed with the world. Total: '+essence+'.'), 1200);
@@ -9550,7 +9615,7 @@ function renderCargo(){
     '<span class="ctab'+(cargoView==='bench'?' on':'')+'" data-ct="bench" role="button" tabindex="0">Research Bench</span></div>';
   if(cargoView==='inv'){
     const rows=[...cargo.entries()].filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]);
-    if(!rows.length) html+='<div class="empty">The hold is empty. <b>Dead worlds carry the elements</b> — land on one and press Mine Deposits.</div>';
+    if(!rows.length) html+='<div class="empty">The hold is empty. Dead worlds carry the elements — land on one and press Mine Deposits.</div>';
     else html+='<div class="inv">'+rows.map(e=>'<span class="slot" data-tip="'+(ELEM_NAME[e[0]]||e[0])+'">'+
       '<img src="'+elemIcon(e[0])+'" alt="'+(ELEM_NAME[e[0]]||e[0])+'"><span class="qty">'+e[1]+'</span></span>').join('')+
       Array.from({length:Math.max(0, 12-rows.length)}, ()=>'<span class="slot empty2"></span>').join('')+'</div>';
@@ -9632,10 +9697,10 @@ let _charterToastT=0;
 function charterBlock(){
   const now=performance.now();
   if(now-_charterToastT>1800){ _charterToastT=now;
-    toast('Beyond Your Charter','That galaxy lies past your reach. Claim more Prime Codex signatures to extend it.'); }
+    toast('Beyond Your Charter','That galaxy lies past your reach. Claim more Prime Codex Signatures to extend it.'); }
 }
 function pathfinderRank(){ const n=primeCount();
-  return n>=9?'Celestial Pathfinder':n>=6?'Pathfinder':n>=4?'Surveyor':n>=2?'Charter':'Wanderer'; }
+  return n>=9?'Celestial Pathfinder':n>=6?'Pathfinder':n>=4?'Surveyor':n>=2?'Chartmaker':'Wanderer'; }
 /* which Signatures a catalogued creature can fill, rarest-first (one creature fills one slot) */
 function speciesSignatures(entry){
   const t=(entry.grade?entry.grade.tier:0)||0, realm=entry.realm||'', out=[];
@@ -9893,7 +9958,7 @@ const CHARTER_POOL=[
  {id:'wk-sp',    ev:'species',  n:5, t:'Grow the Compendium',   d:'Catalogue 5 new species.', sd:25},
  {id:'wk-conq',  ev:'conquest', n:1, t:'Raise a flag',          d:'Conquer a world.', sd:30},
  {id:'wk-feed',  ev:'fed',  filt:x=>x&&x.ok, n:3, t:'Keeper of beasts', d:'Feed your fauna 3 welcome meals.', sd:20},
- {id:'wk-breed', ev:'bred', filt:x=>x&&x.ok, n:1, t:'A new bloodline',  d:'Forge a hybrid at the breeding pool.', sd:30},
+ {id:'wk-breed', ev:'bred', filt:x=>x&&x.ok, n:1, t:'A new bloodline',  d:'Breed any pair into a hybrid.', sd:30},
 ];
 const chDone=new Set();        /* completed starter ids — permanent (save chs) */
 let chWeek=-1;                 /* rotation week (save chw) */
@@ -9933,7 +9998,7 @@ function charterEvent(type, detail){
       stats.charters=(stats.charters||0)+1;
       playRaritySting(2);
       const nxt=CHARTER_STARTERS.find(x=>!chDone.has(x.id));
-      toast('Charter complete', '“'+c.t+'” — +'+c.sd+' ☄ Stardust.'+(c.id[0]==='s'
+      toast('Charter Complete', '“'+c.t+'” — +'+c.sd+' ☄ Stardust.'+(c.id[0]==='s'
         ? (nxt ? ' Next charter: '+nxt.t+'.' : ' The trades are learned — the weekly charter board is open.') : ''));
     }
   }
@@ -9952,7 +10017,7 @@ function renderCharters(){
   if(!starters) h+='<div class="ambient">Three fresh charters every week — the same board for every explorer in the universe.</div>';
   for(const c of list){
     const done=_chDoneOf(c), p=Math.min(chProg[c.id]||0, c.n);
-    h+='<div class="ch'+(done?' done':'')+'"><div class="ct">'+(done?'✓ ':'')+c.t+
+    h+='<div class="ch'+(done?' done':'')+'"><div class="ct">'+(done?'<span class="chk">✓</span> ':'')+c.t+
       (c.n>1?' <span class="cp">'+p+' / '+c.n+'</span>':'')+
       '<span class="cr">+'+c.sd+' ☄</span></div>'+
       (done?'':'<div class="cd">'+c.d+'</div>')+'</div>';
@@ -9971,7 +10036,7 @@ function gameEvent(type, detail){
 
 const TUT_STEPS=[
  {id:'welcome', btn:'Begin Training',
-  text:()=>'Welcome to <b>Sol</b>, '+(explorerName||'Explorer')+' — humanity’s cradle and your first charter. Before the infinite opens, the order asks one thing of every new Pathfinder: <b>field training</b>.<br>Everything ahead is real practice — and nothing you lose in training follows you out.'},
+  text:()=>'Welcome to <b>Sol</b>, '+(explorerName||'Explorer')+' — humanity’s cradle and your first charter. Before the infinite opens, the order asks one thing of every new Pathfinder: <b>Field Training</b>.<br>Everything ahead is real practice — and nothing you lose in training follows you out.'},
  {id:'find-earth', allow:['#cosmos','#panel'],
   text:()=>'First, find home. <b>Drag and zoom to Earth</b> — the blue world, third from the Sun — and <b>tap it</b> to open its survey card.',
   when:(t,d)=>t==='survey'&&d.planetSeed===133},
@@ -9981,7 +10046,7 @@ const TUT_STEPS=[
   text:()=>'Chart it. Tap <b>+ Add to Star Atlas</b> on Earth’s card — the Atlas is how you find your way back across the infinite.',
   when:(t,d)=>t==='atlas-add'&&d.id==='p133'},
  {id:'atlas-open', spot:'#logbtn', allow:['#logbtn','#log'],
-  text:()=>'Earth is charted — your Atlas’ first entry. Open the <b>Star Atlas</b> (right rail). Tapping any entry travels there instantly; ☆ favorites and the ⌂ home mark live there too.',
+  text:()=>'Earth is charted — your Atlas’s first entry. Open the <b>Star Atlas</b> (right rail). Tapping any entry travels there instantly; ☆ favorites and the ⌂ home mark live there too.',
   when:(t,d)=>t==='atlas-open'&&!!d.open},
  {id:'cache', spot:'#codexbtn', allow:['#codexbtn'], enter:()=>_tutGrant(),
   text:()=>'A <b>training cache</b> just arrived: three Earth beasts and three Earth flora, on loan from the order. Open your <b>Compendium</b> to meet them.',
@@ -9992,19 +10057,19 @@ const TUT_STEPS=[
  {id:'card-tour', spot:'#reveal .card', btn:'Got It',
   text:()=>'Read it like a Pathfinder: <b>five stat bars</b> and total Power; its <b>✧ ability</b>; its <b>rarity grade</b> tinting the card. Rarer life fights harder, breeds stronger, heals — or poisons — more. Beasts also list flora flavours they <b>♥ love</b> and <b>⊘ dislike</b>.'},
  {id:'feed', allow:['#codex','#codexbtn'], enter:()=>{ _tutRig={feed:0.62}; },
-  text:()=>'Time for a meal. Open a <b>🐾 beast</b> in the Compendium, tap <b>🌿 Feed</b>, and pick a plant. The plant is always consumed — a welcome meal grows the beast’s bloodline <b>permanently</b>.',
+  text:()=>'Time for a meal. Open a 🐾 beast in the Compendium, tap <b>Feed</b>, and pick a plant. The plant is always consumed — a welcome meal grows the beast’s bloodline permanently.',
   when:(t)=>t==='fed'},
  {id:'breed', allow:['#codex','#codexbtn'], enter:()=>{ _tutRig={breed:0.001}; },
-  text:()=>'Now forge a bloodline. Open a <b>🐾 beast</b>, tap <b>🧬 Breed</b>, and choose a mate. <b>Both parents are always consumed by the union</b> — but tonight, the stars favor you.',
+  text:()=>'Now forge a bloodline. Open a 🐾 beast, tap <b>Breed</b>, and choose a mate. Both parents are always consumed by the union — but tonight, the stars favor you.',
   when:(t)=>t==='bred'},
  {id:'duel', btn:'⚔ Begin Training Duel', stay:true,
-  text:()=>'A new creature, born of two! Let’s see it fight. Duels run round by round on the five stats and abilities — and the same matchup plays out <b>identically on every device</b>. Press the button when ready.',
+  text:()=>'A new creature, born of two! Let’s see it fight. Duels run round by round on the five stats and abilities — and the same matchup plays out identically on every device. Press the button when ready.',
   when:(t)=>t==='duel-done'},
  {id:'hazard', spot:'#hpbar', btn:'Ouch — Got It',
   enter:()=>{ setTimeout(()=>{ try{ if(hp>20) damageExplorer(Math.min(15, hp-5), 'Your training rival got a parting nip in.'); }catch(_){} }, 400); },
-  text:()=>'…and your rival got a <b>parting nip</b> in. That bar up top is <b>your HP</b>. The frontier bites: hostile bioscans, toxic meals and championing your own conquests all wound you — and at 0 HP, the expedition ends.'},
+  text:()=>'…and your rival got a parting nip in. That bar up top is your HP. The frontier bites: hostile bioscans, toxic meals and championing your own conquests all wound you — and at 0 HP, the expedition ends.'},
  {id:'heal', spot:'#hpheart', allow:['#hpwrap'], enter:()=>{ _tutRig={heal:0.95}; },
-  text:()=>'Heal up. Tap the <b>❤ heart</b> by your HP bar and eat a flora. Medicine restores HP <b>and permanently grows one of your five battle stats</b> — the deadliest medicine heals hardest.',
+  text:()=>'Heal up. Tap the <b>❤ heart</b> by your HP bar and eat a flora. Medicine restores HP and permanently grows one of your five battle stats — the deadliest medicine heals hardest.',
   when:(t,d)=>t==='healed'&&d.ok},
  {id:'tray', spot:'#bell', allow:['#bell','#tray'],
   text:()=>'Everything that happens is remembered. Open the <b>🔔 notification tray</b> — your expedition’s running story, even when popups are silenced.',
@@ -10016,9 +10081,9 @@ const TUT_STEPS=[
   text:()=>'One last thing: <b>tap your nameplate</b> to open your character sheet — your five stats, rank, expedition statistics and achievements.',
   when:(t,d)=>t==='stats-open'&&!!d.open},
  {id:'horizon', spot:'#pcdxbtn', btn:'Got It',
-  text:()=>'You’re ready. Out there wait <b>living worlds</b> to scan (mind the danger %), worlds to <b>⚔ conquer</b> — <b>fight as yourself, or send one of your beasts as champion</b> — hourly ☄ <b>Stardust harvests</b> — and the nine <b>✦ Signatures</b> of the Prime Codex, the road to the Celestial Frontier. The <b>? Guide</b> (bottom right) explains every system, any time.'},
+  text:()=>'You’re ready. Out there wait living worlds to scan (mind the danger %), worlds to <b>⚔ conquer</b> — fight as yourself, or send one of your beasts as champion — hourly ☄ <b>Stardust harvests</b> — and the nine <b>✦ Signatures</b> of the Prime Codex, the road to the Celestial Frontier. The <b>? Guide</b> (bottom right) explains every system, any time.'},
  {id:'finale', btn:'✦ Begin the Expedition', enter:()=>_tutCleanup(),
-  text:()=>'Field training complete, <b>'+(explorerName||'Explorer')+'</b>. The cache returns to the order — your Compendium stands empty, your wounds are mended, and <b>Earth shines in your Star Atlas</b>. Everything from here on is real.<br><br><em>Master the infinite.</em>'},
+  text:()=>'Field training complete, <b>'+(explorerName||'Explorer')+'</b>. The cache returns to the order — your Compendium stands empty, your wounds are mended, and Earth shines in your Star Atlas. Everything from here on is real.<br><br><em>Master the infinite.</em>'},
 ];
 
 const tutEl=document.createElement('div'); tutEl.id='tutbox'; document.body.appendChild(tutEl);
@@ -10393,15 +10458,17 @@ document.getElementById('hpheart').addEventListener('click', ()=>openPicker('hea
    @section events [app] — Cosmic Events — timed rare-event feed
    Owns: EVENT_DEFS, _evWhereCache, eventWhere, fmtRemain, eventsBtn, eventsEl, eventsOpen, _evTimer, LIVE_WINDOW, renderEvents, …
    ---------------------------------------------------------------- */
+/* col: the MUD event language — each sky-event wears its nature's color
+   in the panel (presentation only; the schedule stays pure math) */
 const EVENT_DEFS=[
-  {id:'flare',  per:60,        ic:'☀️', title:'Stellar Flare',      desc:'A flare star erupts — gone in a minute', planet:false},
-  {id:'nova',   per:3600,      ic:'💥', title:'Supernova',          desc:'A massive star detonates this hour', planet:false},
-  {id:'aurora', per:86400,     ic:'✨', title:'Aurora Storm',       desc:'Charged particles set a world\u2019s skies alight today', planet:true},
-  {id:'merger', per:604800,    ic:'🌌', title:'Galactic Collision', desc:'This week\u2019s spotlight: two galaxies grinding into one', planet:false},
-  {id:'quasarup',per:2592000,  ic:'🔆', title:'Quasar Ignition',    desc:'A supermassive black hole flares to life this month', planet:false},
-  {id:'conj',   per:31557600,  ic:'🪐', title:'Great Conjunction',  desc:'The year\u2019s rarest alignment over one chosen world', planet:true},
-  {id:'wander', per:63115200,  ic:'🌠', title:'Rogue Star Flyby',   desc:'A starless wanderer crosses the void — once every two years', planet:false},
-  {id:'prism',  per:315576000, ic:'✦',  title:'The Prismatic Wanderer', desc:'A once-a-decade visitor no one fully understands', planet:true},
+  {id:'flare',  per:60,        ic:'☀️', col:'#ffd96a', title:'Stellar Flare',      desc:'A flare star erupts — gone in a minute', planet:false},
+  {id:'nova',   per:3600,      ic:'💥', col:'#ff8a72', title:'Supernova',          desc:'A massive star detonates this hour', planet:false},
+  {id:'aurora', per:86400,     ic:'✨', col:'#7fe6a0', title:'Aurora Storm',       desc:'Charged particles set a world\u2019s skies alight today', planet:true},
+  {id:'merger', per:604800,    ic:'🌌', col:'#9fb4ff', title:'Galactic Collision', desc:'This week\u2019s spotlight: two galaxies grinding into one', planet:false},
+  {id:'quasarup',per:2592000,  ic:'🔆', col:'#ff9a5a', title:'Quasar Ignition',    desc:'A supermassive black hole flares to life this month', planet:false},
+  {id:'conj',   per:31557600,  ic:'🪐', col:'#e8d27f', title:'Great Conjunction',  desc:'The year\u2019s rarest alignment over one chosen world', planet:true},
+  {id:'wander', per:63115200,  ic:'🌠', col:'#6fd3ff', title:'Rogue Star Flyby',   desc:'A starless wanderer crosses the void — once every two years', planet:false},
+  {id:'prism',  per:315576000, ic:'✦',  col:'#d6a0ff', title:'The Prismatic Wanderer', desc:'A once-a-decade visitor no one fully understands', planet:true},
 ];
 const _evWhereCache=new Map();
 function eventWhere(def){
@@ -10460,7 +10527,7 @@ function renderEvents(){
     (stats.events>0
       ? 'You have been there for <b>'+stats.events+'</b> cosmic event'+(stats.events===1?'':'s')+'. Witnessed: '+
         (EVENT_DEFS.filter(d=>[...eventKeysSeen].some(k=>String(k).indexOf(d.id)>=0)).map(d=>d.title).join(' · ')||'the record keeps their secret')+'.'
-      : 'Nothing witnessed yet. When a once-a-week supernova or a once-a-year alignment goes <b>LIVE</b>, be looking — every explorer alive shares that same sky.')+'</div>';
+      : 'Nothing witnessed yet. When a once-a-week galactic collision or a once-a-year alignment goes <b>LIVE</b>, be looking — every explorer alive shares that same sky.')+'</div>';
   for(const def of EVENT_DEFS){
     const bucket=Math.floor(now/1000/def.per);
     const elapsed=now/1000 - bucket*def.per;
@@ -10472,7 +10539,7 @@ function renderEvents(){
       ? '<span style="color:#ff8a72">● LIVE — '+fmtRemain((LIVE_WINDOW-elapsed)*1000)+' left to witness</span>'
       : 'next in '+fmtRemain(remain);
     html+='<div class="ev"><span class="ic">'+def.ic+'</span>'+
-      '<div class="m"><div class="tt">'+def.title+(isLong?' <span style="color:#ff8a72;font-size:9px">RARE</span>':'')+'</div><div class="ds">'+def.desc+'</div>'+
+      '<div class="m"><div class="tt"'+(def.col?' style="color:'+def.col+'"':'')+'>'+def.title+(isLong?' <span style="color:#ff8a72;font-size:9px">RARE</span>':'')+'</div><div class="ds">'+def.desc+'</div>'+
       '<div class="tm">'+tm+'</div></div>'+
       '<button class="go" data-ev="'+def.id+'">Go</button></div>';
   }
