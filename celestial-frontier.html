@@ -573,8 +573,14 @@
   #panel .ghead:hover .k{color:var(--ink)}
   #panel .ghead .gdig{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   #panel .grp.open .ghead .gdig{white-space:normal;overflow:visible}
-  #panel .ghead .chev{flex:none;align-self:center;font-size:9px;color:var(--faint);transition:transform .18s}
-  #panel .grp.open .chev{transform:rotate(90deg)}
+  /* the affordance is a WORD, not an icon — a bare triangle read as decoration
+     (Dakk's screenshot); the label swaps to "close" via CSS so the in-place
+     toggle needs no rebuild */
+  #panel .ghead .chev{flex:none;align-self:center;font:600 8.5px var(--ui);letter-spacing:.08em;text-transform:uppercase;
+    color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:2px 8px;white-space:nowrap}
+  #panel .ghead:hover .chev{color:var(--ink);border-color:var(--glass-brd)}
+  #panel .ghead .chev::after{content:'expand'}
+  #panel .grp.open .ghead .chev::after{content:'close'}
   #panel .gbody{display:none;padding-left:7px;border-left:1px solid var(--line);margin:2px 0 8px 2px}
   #panel .grp.open .gbody{display:block}
   #panel .tag{display:inline-block;font-size:9px;letter-spacing:.14em;text-transform:uppercase;
@@ -1382,6 +1388,11 @@ const cv = document.getElementById('cosmos');
 const ctx = cv.getContext('2d');
 const trailEl = document.getElementById('trail');
 const ctxEl = document.getElementById('context');
+/* the context line is rewritten by every draw call — skip the DOM write
+   when the text hasn't changed (v1.2 heat pass: per-frame textContent
+   assignments dirty layout even when identical) */
+let _ctxTxt=null;
+function setCtxText(t){ if(t!==_ctxTxt){ _ctxTxt=t; ctxEl.textContent=t; } }
 const panelEl = document.getElementById('panel');
 const hintEl = document.getElementById('hint');
 const logEl = document.getElementById('log');
@@ -1439,7 +1450,11 @@ let locked=null;                   // click-locked object: {data, sx, sy} — pa
    ---------------------------------------------------------------- */
 let W, H, DPR, minWH;
 function resize(){
-  DPR = Math.min(window.devicePixelRatio||1, 3);
+  /* phones cap at DPR 2 (v1.2 heat pass): iPhones report DPR 3 — 2.25× the
+     pixels of DPR 2 for barely-visible extra sharpness, and the single
+     biggest GPU/heat cost in the game. Desktop keeps 3. The surface tile
+     LOD has capped at 2 since 1.0 (same precedent). */
+  DPR = Math.min(window.devicePixelRatio||1, TOUCH?2:3);
   W = window.innerWidth; H = window.innerHeight;
   minWH = Math.min(W,H);
   cv.width = W*DPR; cv.height = H*DPR;
@@ -4309,6 +4324,7 @@ function checkTransitions(){
           st.pfbm=makeNoise(pl.P.seed);
           st.pcam={x:0,y:0,z:1};
           st.mode='surface'; st.fade=1;
+          noteLanding(pl.P.seed);          /* planetfall = ground survey (v1.2) */
           playWhoosh();                    /* planetfall */
           return;
         }
@@ -4355,13 +4371,26 @@ function perfTime(){ return (performance.now()-t0)*0.001; }
 const bgStars=[];
 { const r=mulberry32(5); for(let i=0;i<900;i++) bgStars.push({x:r(),y:r(),s:r()*1.1+0.2,o:r()*0.5+0.15}); }
 
+const _grainPos=new Map();   /* universe-view galaxy grains: seed → 6 cached position pairs */
+/* the backdrop is static per viewport — pre-rendered once per resize
+   (v1.2 heat pass: it used to rebuild a full-screen gradient + 900 star
+   fills EVERY frame in every non-surface mode). Pixel-identical. */
+let _bgCv=null, _bgKey='';
 function drawBackdrop(){
-  const bg=ctx.createRadialGradient(W/2,H/2,0,W/2,H/2,Math.max(W,H)*0.75);
-  bg.addColorStop(0,'#0a0a1e'); bg.addColorStop(0.6,'#05050f'); bg.addColorStop(1,'#020208');
-  ctx.fillStyle=bg; ctx.fillRect(0,0,W,H);
-  ctx.fillStyle='#aab4e0';
-  for(const s of bgStars){ ctx.globalAlpha=s.o*0.5; ctx.fillRect(s.x*W,s.y*H,s.s,s.s); }
-  ctx.globalAlpha=1;
+  const k=W+'|'+H+'|'+DPR;
+  if(_bgKey!==k){
+    _bgKey=k;
+    _bgCv=document.createElement('canvas');
+    _bgCv.width=Math.max(1,Math.round(W*DPR)); _bgCv.height=Math.max(1,Math.round(H*DPR));
+    const g=_bgCv.getContext('2d'); g.scale(DPR,DPR);
+    const bg=g.createRadialGradient(W/2,H/2,0,W/2,H/2,Math.max(W,H)*0.75);
+    bg.addColorStop(0,'#0a0a1e'); bg.addColorStop(0.6,'#05050f'); bg.addColorStop(1,'#020208');
+    g.fillStyle=bg; g.fillRect(0,0,W,H);
+    g.fillStyle='#aab4e0';
+    for(const s of bgStars){ g.globalAlpha=s.o*0.5; g.fillRect(s.x*W,s.y*H,s.s,s.s); }
+    g.globalAlpha=1;
+  }
+  ctx.drawImage(_bgCv,0,0,W,H);
 }
 
 /* a single soft glow sprite — stamped wherever the cosmic web shines, so edges never show */
@@ -4427,13 +4456,22 @@ function drawUniverse(time){
         }
         ctx.globalAlpha=1;
       }
-      /* grains: individual galaxies, too distant to resolve */
+      /* grains: individual galaxies, too distant to resolve. Positions are
+         deterministic per supercell — cached so the universe view stops
+         allocating ~2k PRNG closures per frame (v1.2 heat pass; identical
+         pixels: the cache holds the same first six mulberry32 pairs). */
       const h=hashInt(977,scx,scy);
-      const gr2=mulberry32(h);
       const gn=Math.min(6, Math.floor(web*4 + (h%3)));
+      let gp=_grainPos.get(h);
+      if(!gp){
+        const gr2=mulberry32(h); gp=new Float32Array(12);
+        for(let i=0;i<12;i++) gp[i]=gr2();
+        if(_grainPos.size>4000) _grainPos.clear();
+        _grainPos.set(h, gp);
+      }
       ctx.fillStyle=`rgba(228,224,250,${((0.18+web*0.5)*webA).toFixed(3)})`;
       const ps=Math.max(1.0/c.z, SC*0.008);
-      for(let i=0;i<gn;i++) ctx.fillRect(scx*SC+gr2()*SC, scy*SC+gr2()*SC, ps, ps);
+      for(let i=0;i<gn;i++) ctx.fillRect(scx*SC+gp[i*2]*SC, scy*SC+gp[i*2+1]*SC, ps, ps);
     }
   }
   const showWeb = c.z>zCut;
@@ -4569,11 +4607,11 @@ function drawUniverse(time){
   ctx.restore();
   const dist=Math.hypot(c.x,c.y);
   setTrail(['Intergalactic space']); setHint('universe');
-  ctxEl.textContent = c.z<zCut*0.8
+  setCtxText(c.z<zCut*0.8
     ? 'each grain of light is an entire galaxy — filaments and voids weave the cosmic web, on and on without end'
     : (dist>OBS_R
     ? 'beyond the observable universe — hypothetical space no telescope can ever see'
-    : 'galaxies cluster along the cosmic web, leaving vast dark voids — the orange ring is the edge of the observable universe');
+    : 'galaxies cluster along the cosmic web, leaving vast dark voids — the orange ring is the edge of the observable universe'));
 }
 
 function drawGalaxy(time){
@@ -4822,7 +4860,7 @@ function drawGalaxy(time){
   ctx.restore();
   setTrail(['Cosmos', galaxyName(st.gal.seed)]); setHint('galaxy');
   const gs2=galaxyStats(st.gal);
-  ctxEl.textContent='every dot is one of ~'+fmtBig(gs2.stars)+' stars sharing ~'+fmtBig(gs2.planets)+' worlds — zoom deeper and more keep resolving';
+  setCtxText('every dot is one of ~'+fmtBig(gs2.stars)+' stars sharing ~'+fmtBig(gs2.planets)+' worlds — zoom deeper and more keep resolving');
 }
 
 function drawSystem(time){
@@ -5072,7 +5110,7 @@ function drawSystem(time){
   setTrail([gname, starName(st.star.seed)]); setHint('system');
   const desc=KIND_DESC[sys.kind]||'';
   const extra=sys.binary?' · a binary pair — two suns share this sky':'';
-  ctxEl.textContent= (sys.planets.length
+  setCtxText(sys.planets.length
     ? sys.planets.length+' worlds orbit '+desc+extra+' — zoom into one to land'
     : desc+extra+' — no planets here; zoom out and try another star');
 }
@@ -5253,7 +5291,7 @@ function drawSurface(time){
   if(season) parts.push(season);
   parts.push(env.wx ? WX_NAME[effWx] : 'airless — no weather');
   if(auroraOn) parts.push('auroras overhead');
-  ctxEl.textContent=(TYPE_DESC[P.type]||'')+' · '+parts.join(' · ');
+  setCtxText((TYPE_DESC[P.type]||'')+' · '+parts.join(' · '));
 }
 return Object.freeze({perfTime, t0, drawUniverse, drawGalaxy, drawSystem, drawSurface});
 })();
@@ -5270,9 +5308,88 @@ let _lastDesc=null, _panelKey=null, panelRect=null, stickyPick=null, _spExpanded
    Civilization census open. Remembered across cards AND sessions (save
    field cx, absent-default 0 = collapsed) — set it once, keep your view. */
 let cardExpand=0;
+/* v1.2 heat pass: renderPanel runs every frame — the descriptor memo and
+   the deferred panel measurements keep that loop allocation- and
+   reflow-free while a card is visible */
+const _descMemo={sig:'', t:0, d:null};
+let _panelDirty=true, _panelVP='', _panelTopMin=64, _panelW=300, _panelH=200, _panelAX=null, _panelAY=null;
+/* v1.2 discovery arc: the worlds you've stood on. Planetfall turns an
+   orbital survey into a GROUND survey — the census and mineral veins are
+   read from the ground, never from orbit. Earth (133) is home: always
+   known, and landing there never announces itself. Save field `land`;
+   pre-1.2 saves are grandfathered in loadSave (a veteran's charted
+   universe must never re-hide). */
+const landed=new Set();
+/* systems intertwining (v1.2): the first landing on a world PAYS — a small
+   deterministic element + stardust trace (field samples), granted when the
+   card next renders (that's where the descriptor's type/tier live). The
+   chosen field scout (scoutId, a Compendium fauna) takes hostile-bioscan
+   hits in the explorer's place, through the same injury/mend language as
+   poison meals. */
+let _pendingSample=null, scoutId=null;
+function noteLanding(seed){
+  if(seed==null || landed.has(seed)) return;
+  /* training landings don't count (except home): the sandbox promise is
+     "nothing in training follows you out" — marking a world here would
+     silently forfeit its field samples forever (review catch) */
+  if(!tutDone && seed!==133) return;
+  landed.add(seed);
+  _panelKey=null;                      /* an open card upgrades in place */
+  gameEvent('landfall', {planetSeed:seed});
+  if(seed!==133){
+    if(tutDone) _pendingSample=seed;   /* samples arrive with the card render */
+    else toast('⛳ Ground survey', 'Boots on the ground — this world’s census and mineral veins are yours to read.');
+  }
+  queueSave();
+}
+/* the LAND button's engine: place the system camera on the planet at
+   landing zoom — the very next frame of the zoom handler performs the real
+   planetfall (whoosh, noteLanding, surface). On phones the locked card
+   covers the planet, so pinch-to-land needed a button (review catch). */
+function flyDown(pseed){
+  if(st.mode!=='system' || !st.star || pseed==null) return false;
+  const sys = st.sys || (st.sys=systemFor(st.star.seed));
+  const pl = sys.planets.find(x=>x.P && x.P.seed===pseed);
+  if(!pl) return false;
+  const tNow=perfTime();
+  const ang = pl.orb*0.13 + tNow*0.05/(pl.orb*0.012);
+  st.scam.x=Math.cos(ang)*pl.orb;
+  st.scam.y=Math.sin(ang)*pl.orb;
+  st.scam.z=(0.41*minWH)/(6*(pl.P.sizeMul||1));
+  return true;
+}
+function grantFieldSamples(d){
+  /* same deterministic vein recipe as mining, a pinch of it — landing
+     everywhere stays worth doing, dead worlds keep the real yield */
+  const tier=(d.designation?d.designation.tier:0);
+  const deps=depositsFor(d.planetSeed, d.ptype||'rocky', tier).slice(0,2);
+  const got=[];
+  for(const sym of deps){ cargo.set(sym, (cargo.get(sym)||0)+1); got.push('1× '+(ELEM_NAME[sym]||sym)); }
+  const sd=3+tier*2;
+  essence+=sd; stats.essenceEarned=(stats.essenceEarned||0)+sd;
+  stats.landings=(stats.landings||0)+1;
+  playRaritySting(1);
+  toast('⛳ Ground survey', 'Boots on the ground — field samples: '+got.join(' · ')+' · +'+sd+' ☄ Stardust. This world’s census and veins are yours to read.');
+  showCargoBtn(); if(cargoOpen) renderCargo();
+  checkAch(); renderRank(); queueSave();
+}
 function renderPanel(p, isLocked){
   if(!p){ panelEl.style.display='none'; panelEl.classList.remove('locked'); _lastDesc=null; _panelKey=null; panelRect=null; _frozenFor=null; return; }
-  const d=describePick(p);
+  /* descriptors are expensive (species, civilization, spectral class) and
+     this runs per frame — memoize by pick identity with a short TTL. Every
+     existing _panelKey=null invalidation (rename, landing, conquest,
+     mining, scans) also forces a fresh descriptor. */
+  const _dd=p.data;
+  const _sig=p.kind+'|'+(_dd?(_dd.P?_dd.P.seed:(_dd.pl?_dd.pl.P.seed+':'+_dd.m:(_dd.seed!=null?_dd.seed:(_dd.ci!=null?_dd.ci:(_dd.dw!=null?_dd.dw:''))))):'')+
+    '|'+st.mode+'|'+(st.star?st.star.seed:0)+'|'+(st.gal?st.gal.seed:0);
+  const _nowP=performance.now();
+  let d;
+  if(_panelKey!==null && _descMemo.d && _descMemo.sig===_sig && _nowP-_descMemo.t<400){
+    d=_descMemo.d;
+  } else {
+    d=describePick(p);
+    _descMemo.sig=_sig; _descMemo.t=_nowP; _descMemo.d=d;
+  }
   if(!d){ panelEl.style.display='none'; panelEl.classList.remove('locked'); _lastDesc=null; _panelKey=null; panelRect=null; _frozenFor=null; return; }
   _lastDesc=d;
   /* life is NOT catalogued on sight — you must click the Life forms row to scan.
@@ -5287,6 +5404,7 @@ function renderPanel(p, isLocked){
   const _cq=d.planetSeed!=null?conquered.get(d.planetSeed):null;
   const key=d.logId+'|'+st.mode+'|'+(inLog?1:0)+'|'+(isLocked?'L':'')+'|'+codexStamp+'|'+(lifeOpen?'X':'')+
     '|'+(_cq?('C'+(Date.now()-_cq.t>=HARVEST_CD?'R':'W')):'')+'|'+(d._nameKey?(customNames.get(d._nameKey)||''):'')+'|'+(_favOn?'F':'')+(_homeOn?'H':'')+
+    '|'+(d.planetSeed!=null&&(d.planetSeed===133||landed.has(d.planetSeed)||conquered.has(d.planetSeed))?'G':'')+   /* ground-surveyed (v1.2) */
     '|cx'+cardExpand;   /* keep cx LAST — the toggle handler patches it in place */
   panelEl.classList.toggle('locked', !!isLocked);
   if(key!==_panelKey){               /* rebuild content only when it actually changes */
@@ -5298,6 +5416,11 @@ function renderPanel(p, isLocked){
       noteSurvey(d);
       primeCheckWorld(d);
       gameEvent('survey', {logId:d.logId, planetSeed:d.planetSeed});
+      /* standing on it counts as landing, whatever road led here (covers a
+         save restored directly onto a surface) */
+      if(st.mode==='surface' && d.planetSeed!=null) noteLanding(d.planetSeed);
+      /* first-landing field samples ride the next render of this card */
+      if(_pendingSample!=null && _pendingSample===d.planetSeed){ _pendingSample=null; grantFieldSamples(d); }
     }
     const thumb = d.thumb ? '<img class="thumb'+(d.thumbSq?' sq':'')+'" src="'+d.thumb+'" alt="">' : '';
     let rows='';
@@ -5313,8 +5436,17 @@ function renderPanel(p, isLocked){
        remembered toggles. The ⟁ Signal row never folds: it's a discovery
        hook. Grouping is label-driven UI only; planetDescriptor (domain,
        fingerprinted) is untouched. */
-    let civHtml='';
+    let civHtml='', glance=false, grounded=false, landBtn='';
     if(d.planetSeed!=null){
+      /* v1.2 discovery arc — three tiers of knowing a world:
+         GLANCE (hover) → ORBITAL SURVEY (tap/lock) → GROUND SURVEY (land).
+         grounded gates the census and prospecting; Earth is home, always known. */
+      /* conquered counts as grounded: you rule the world and harvest it —
+         its census was never going to hide from you (matches the veteran
+         grandfather rule; review catch) */
+      grounded = d.planetSeed===133 || landed.has(d.planetSeed) || conquered.has(d.planetSeed) ||
+        (st.mode==='surface' && st.planet && st.planet.P && st.planet.P.seed===d.planetSeed);
+      glance = !isLocked && st.mode!=='surface';
       const ENV_K={'Made of':1,'Atmosphere':1,'Climate':1,'Water':1,'Gravity':1,'Magnetism':1,'Weather':1,'Seasons':1};
       const CIV_K={'Tech era':1,'Local year':1,'Population':1};
       const envRows=[], civDet=[]; let civHead=null, sigRow=null;
@@ -5324,36 +5456,58 @@ function renderPanel(p, isLocked){
         else if(CIV_K[row[0]]) civDet.push(row);
         else if(row[0]==='Civilization') civHead=row;
         else if(row[0]==='⟁ Signal') sigRow=row;
-        else rows+=rowHtml(row);                         /* Spectral class, Life, Earth's Flora/Fauna */
+        else if(!glance) rows+=rowHtml(row);             /* Spectral class, Life, Earth's Flora/Fauna */
+        else if(row[2]==='grade') rows+=rowHtml(row);    /* the glance still shows the color language */
       }
-      if(envRows.length){
-        /* the collapsed header still gives the world character: first clause
-           of the climate + the gravity line, ellipsis-clamped to one line */
-        const _cl=((envRows.find(r=>r[0]==='Climate')||['',''])[1]||'').split(/[,—]/)[0].trim();
-        const _gv=(envRows.find(r=>r[0]==='Gravity')||['',''])[1]||'';
-        const _eo=!!(cardExpand&1);
-        rows+='<div class="grp'+(_eo?' open':'')+'"><div class="row ghead" data-gtoggle="1" role="button" tabindex="0" '+
-          'data-tip="The full environmental survey — atmosphere, water, weather and more">'+
-          '<span class="k">🌍 Environment</span><span class="v gdig">'+[_cl,_gv].filter(Boolean).join(' · ')+'</span>'+
-          '<span class="chev">▸</span></div><div class="gbody">'+envRows.map(rowHtml).join('')+'</div></div>';
+      if(glance){
+        /* tier 0: what a telescope sees — coarse reads, no census, no roster */
+        const _val=n=>((d.rows.find(r=>r[0]===n)||['',''])[1]||'');
+        const reads=[];
+        /* prefixes must match the ACTUAL descriptor strings: airless worlds
+           say "None — effectively airless", lifeless ones "No known life"
+           (v1.2 review catch — Mercury glanced as having both) */
+        if(_val('Atmosphere') && !/^None/i.test(_val('Atmosphere'))) reads.push('atmosphere');
+        if(/liquid|ocean|river/i.test(_val('Water'))) reads.push('liquid-water signature');
+        if(_val('Life') && !/^No known life/i.test(_val('Life'))) reads.push('biosignatures');
+        if((civHead && !/^None/.test(civHead[1])) || sigRow) reads.push('⟁ structured signals');
+        rows+='<div class="row"><span class="k">Long-range</span><span class="v">'+
+          (reads.length?reads.join(' · '):'a quiet, dark world')+'</span></div>';
+        rows+='<div class="row"><span class="v" style="color:var(--faint)">'+(TOUCH?'Tap':'Click')+' to run an orbital survey.</span></div>';
+      } else {
+        if(envRows.length){
+          /* the collapsed header still gives the world character: first clause
+             of the climate + the gravity line, ellipsis-clamped to one line */
+          const _cl=((envRows.find(r=>r[0]==='Climate')||['',''])[1]||'').split(/[,—]/)[0].trim();
+          const _gv=(envRows.find(r=>r[0]==='Gravity')||['',''])[1]||'';
+          const _eo=!!(cardExpand&1);
+          rows+='<div class="grp'+(_eo?' open':'')+'"><div class="row ghead" data-gtoggle="1" role="button" tabindex="0" '+
+            'data-tip="The full environmental survey — atmosphere, water, weather and more">'+
+            '<span class="k">Environment</span><span class="v gdig">'+[_cl,_gv].filter(Boolean).join(' · ')+'</span>'+
+            '<span class="chev"></span></div><div class="gbody">'+envRows.map(rowHtml).join('')+'</div></div>';
+        }
+        if(civHead){
+          if(!grounded && !/^None/.test(civHead[1])){
+            /* orbit knows SOMEONE is down there — the census takes boots on the ground */
+            civHtml='<div class="row civ"><span class="k">'+civHead[0]+'</span>'+
+              '<span class="v">Signals from an organized world — <b>land to make contact</b></span></div>';
+            landBtn='<button class="act" data-act="landcta" data-guide="survey" data-tip="Planetfall turns your orbital survey into a ground survey — meet whoever is down there.">Land — make contact</button>';
+          } else if(civDet.length){
+            const _co=!!(cardExpand&2);
+            civHtml='<div class="grp'+(_co?' open':'')+'"><div class="row civ ghead" data-gtoggle="2" role="button" tabindex="0" '+
+              'data-tip="The census — tech era, local calendar and population">'+
+              '<span class="k">'+civHead[0]+'</span><span class="v gdig">'+civHead[1]+'</span>'+
+              '<span class="chev"></span></div><div class="gbody">'+civDet.map(rowHtml).join('')+'</div></div>';
+          } else civHtml=rowHtml(civHead);               /* wilderness — one line, nothing to expand */
+        }
+        if(sigRow) civHtml+=rowHtml(sigRow);
       }
-      if(civHead){
-        if(civDet.length){
-          const _co=!!(cardExpand&2);
-          civHtml='<div class="grp'+(_co?' open':'')+'"><div class="row civ ghead" data-gtoggle="2" role="button" tabindex="0" '+
-            'data-tip="The census — tech era, local calendar and population">'+
-            '<span class="k">'+civHead[0]+'</span><span class="v gdig">'+civHead[1]+'</span>'+
-            '<span class="chev">▸</span></div><div class="gbody">'+civDet.map(rowHtml).join('')+'</div></div>';
-        } else civHtml=rowHtml(civHead);                 /* wilderness — one line, nothing to expand */
-      }
-      if(sigRow) civHtml+=rowHtml(sigRow);
     } else {
       for(const row of d.rows){
         if(row[3]&&row[3].startsWith('sp:')) continue;   /* species handled as a group below */
         rows+=rowHtml(row);
       }
     }
-    if(spRows.length && !lifeOpen){
+    if(!glance && spRows.length && !lifeOpen){
       /* collapsed: life is detected, not yet catalogued — scanning is a deliberate act */
       const dz=dangerOf(d);
       const dzTxt=dz.pct<=0 ? '' : ' · <b style="color:'+(dz.pct<0.18?'#ffd96a':'#ff8a72')+'">⚠ '+Math.round(dz.pct*100)+'% danger</b>';
@@ -5361,8 +5515,8 @@ function renderPanel(p, isLocked){
         ? 'Hostile wildlife may wound you for '+dz.dmg+' HP — conquer the world first to discover life safely'
         : 'Discover &amp; catalogue this world\u2019s species')+'">'+
         '<span class="thumbmini" style="background:rgba(127,230,160,0.14)"></span>'+
-        '<span class="spk">🔬</span><span class="v"><b>🔬 Discover Life</b> — '+spRows.length+' life forms detected'+dzTxt+'</span></div>';
-    } else if(spRows.length){
+        '<span class="spk"></span><span class="v"><b>Discover Life</b> — '+spRows.length+' life forms detected'+dzTxt+'</span></div>';
+    } else if(!glance && spRows.length){
       /* preview the most notable few inline; the full roster lives in the Codex */
       const ranked=spRows.map(row=>{
         const spId=row[3].slice(3);
@@ -5391,33 +5545,40 @@ function renderPanel(p, isLocked){
     }
     rows+=civHtml;   /* civilization (+ ⟁ Signal) reads below the life roster */
     let conqBtn='';
-    if(d.planetSeed!=null && d.species && d.species.some(g=>g.kingdom==='fauna')){
+    if(!glance && d.planetSeed!=null && d.species && d.species.some(g=>g.kingdom==='fauna')){
       const c=conquered.get(d.planetSeed);
       const _gd=c?null:guardianFor(d.planetSeed);   /* fallen guardians stay fallen — settled worlds show none */
       if(_gd){
         const _gS=battleStats(_gd.genome), _gT=GRADE_TIERS[_gS.tier];
-        rows+='<div class="splabel"><span class="k">👑 Apex Guardian</span>'+
+        rows+='<div class="splabel"><span class="k">Apex Guardian</span>'+
           '<span class="v" style="color:'+_gT.hex+'">'+_gd.name+' — '+_gT.name+' · Power '+_gS.total+'</span></div>';
-        conqBtn='<button class="act" data-act="conq" data-guide="guardians" data-tip="A named, one-of-a-kind summit-grade apex rules this world — defeat it in conquest and it joins your Compendium">👑 Challenge '+_gd.name+'</button>';
+        conqBtn='<button class="act" data-act="conq" data-guide="guardians" data-tip="A named, one-of-a-kind summit-grade apex rules this world — defeat it in conquest and it joins your Compendium">Challenge '+_gd.name+'</button>';
       } else if(!c){
-        conqBtn='<button class="act" data-act="conq" data-guide="conquest" data-tip="Choose a champion — you or a codex creature — and battle this world\u2019s apex native">⚔ Conquer Planet</button>';
+        conqBtn='<button class="act" data-act="conq" data-guide="conquest" data-tip="Choose a champion — you or a codex creature — and battle this world\u2019s apex native">Conquer Planet</button>';
       } else {
         const ready=Date.now()-c.t>=HARVEST_CD;
         conqBtn='<button class="act'+(ready?'':' in')+'" data-act="harv" data-guide="harvest" data-tip="Settled worlds yield ☄ Stardust once an hour — and their bioscans are always safe.">'+
-          (ready?'⛏ Harvest ☄ Stardust — ready':'🏴 Settled — replenishing')+'</button>';
+          (ready?'Harvest Stardust — ready':'Settled — replenishing')+'</button>';
       }
     }
-    /* lifeless worlds carry the elements — the dead-world loop */
+    /* lifeless worlds carry the elements — the dead-world loop. Prospecting
+       takes boots on the ground (v1.2); the deep scanner (scan1) reads the
+       veins from orbit, but the drills still need a surface under them. */
     let mineBtn='';
-    if(d.planetSeed!=null && (!d.species || !d.species.length) && d.ptype){
+    /* seed 133 excluded: Earth's card hardcodes its flora/fauna rows without
+       populating d.species, so the lifeless test misfired and home wore a
+       Mine button no other living world gets (Dakk's screenshot, v1.2) */
+    if(!glance && d.planetSeed!=null && d.planetSeed!==133 && (!d.species || !d.species.length) && d.ptype){
       const _mt=mined.get(d.planetSeed);
       const _mReady=!_mt || (Date.now()-_mt>=MINE_CD);
-      if(techOwned.has('scan1')){
+      if(techOwned.has('scan1') || grounded){
         const _dp=depositsFor(d.planetSeed, d.ptype, d.designation?d.designation.tier:0);
-        rows+='<div class="splabel"><span class="k">⛏ Mineral veins</span><span class="v">'+_dp.map(s=>ELEM_NAME[s]||s).join(' · ')+'</span></div>';
+        rows+='<div class="splabel"><span class="k">Mineral veins</span><span class="v">'+_dp.map(s=>ELEM_NAME[s]||s).join(' · ')+'</span></div>';
       }
-      mineBtn='<button class="act'+(_mReady?'':' in')+'" data-act="mine" data-guide="mining" data-tip="Dead worlds carry the elements — mine them hourly to stock your 🧰 Cargo for research.">'+
-        (_mReady?'⛏ Mine Deposits':'⛏ Mined — veins settling')+'</button>';
+      mineBtn = grounded
+        ? '<button class="act'+(_mReady?'':' in')+'" data-act="mine" data-guide="mining" data-tip="Dead worlds carry the elements — mine them hourly to stock your 🧰 Cargo for research.">'+
+          (_mReady?'Mine Deposits':'Mined — veins settling')+'</button>'
+        : '<button class="act" data-act="landcta" data-guide="mining" data-tip="Dead worlds carry the elements — but prospecting takes boots on the ground.">Land to prospect</button>';
     }
     const atlasRow =
       '<div class="atlasrow">'+
@@ -5426,15 +5587,15 @@ function renderPanel(p, isLocked){
         '<button class="aico lfav'+(_favOn?' on':'')+'" data-act="fav" data-guide="atlas" data-tip="'+(_favOn?'Remove favorite':'Favorite \u2014 also saves to your Star Atlas')+'">'+(_favOn?'\u2605':'\u2606')+'</button>'+
         '<button class="aico lhome'+(_homeOn?' on':'')+'" data-act="home" data-guide="atlas" data-tip="'+(_homeOn?'Clear home':'Set as home \u2014 also saves to your Star Atlas')+'">\u2302</button>'+
       '</div>';
-    const btn = atlasRow + conqBtn + mineBtn +
+    const btn = glance ? '' : atlasRow + conqBtn + landBtn + mineBtn +
       (d.where ? '<button class="act" data-act="share" data-guide="codes" data-tip="Copy a code — friends land on this exact world">⇪ Share this discovery</button>' : '');
     /* actions live at the TOP of the body (1.1.2): on phones the old
        bottom placement put "+ Add to Star Atlas" below the fold — a
        playtester got stranded at training step 4 because of it */
     panelEl.innerHTML =
       '<div class="head">'+thumb+'<div class="htxt"><h3>'+d.title+'</h3><div class="sub">'+d.sub+'</div></div></div>'+
-      '<div class="body">'+btn+'<div class="bdiv"></div>'+rows+
-      '<span class="tag">'+(st.mode==='surface'?'You are here':'Procedural survey')+'</span></div>';
+      '<div class="body">'+(btn?btn+'<div class="bdiv"></div>':'')+rows+
+      '<span class="tag">'+(st.mode==='surface'?'You are here':(glance?'Long-range glance':(d.planetSeed!=null&&landed.has(d.planetSeed)?'Ground-surveyed':'Procedural survey')))+'</span></div>';
     /* the rarity color language: tint the whole card border by spectral designation */
     const gr=d.designation||d.grade;
     if(gr){
@@ -5446,11 +5607,20 @@ function renderPanel(p, isLocked){
       panelEl.style.boxShadow='';
     }
     panelEl.style.display='block';
+    _panelDirty=true;
   }
-  const _tb=document.getElementById('topbar');
-  const _topMin=(W<=700)?(((_tb&&_tb.offsetHeight)||118)+8):64;
-  panelEl.style.maxHeight=Math.max(200, H - _topMin - 14)+'px';
-  const pw=panelEl.offsetWidth, ph=panelEl.offsetHeight;
+  /* measure only when content or viewport changed — the old per-frame
+     maxHeight write + offsetWidth/Height reads forced a synchronous
+     layout every frame a card was visible (v1.2 heat pass) */
+  const _vp=W+'|'+H+'|'+document.body.className;
+  if(_panelDirty || _panelVP!==_vp){
+    _panelDirty=false; _panelVP=_vp;
+    const _tb=document.getElementById('topbar');
+    _panelTopMin=(W<=700)?(((_tb&&_tb.offsetHeight)||118)+8):64;
+    panelEl.style.maxHeight=Math.max(200, H - _panelTopMin - 14)+'px';
+    _panelW=panelEl.offsetWidth; _panelH=panelEl.offsetHeight;
+  }
+  const _topMin=_panelTopMin, pw=_panelW, ph=_panelH;
   let ax, ay;
   if(st.mode==='surface'){ ax=16; ay=_topMin; }
   else if(isLocked && _frozenFor===d.logId && _frozenPos){
@@ -5464,8 +5634,12 @@ function renderPanel(p, isLocked){
     if(isLocked){ _frozenFor=d.logId; _frozenPos={x:ax, y:ay}; }
     else { _frozenFor=null; }
   }
-  panelEl.style.left=ax+'px'; panelEl.style.top=ay+'px';
-  panelRect={x:ax, y:ay, w:pw, h:ph};
+  if(ax!==_panelAX || ay!==_panelAY){
+    _panelAX=ax; _panelAY=ay;
+    panelEl.style.left=ax+'px'; panelEl.style.top=ay+'px';
+  }
+  if(!panelRect) panelRect={x:0,y:0,w:0,h:0};
+  panelRect.x=ax; panelRect.y=ay; panelRect.w=pw; panelRect.h=ph;
 }
 /* add / remove via the panel button */
 panelEl.addEventListener('click', e=>{
@@ -5488,9 +5662,30 @@ panelEl.addEventListener('click', e=>{
     if(dz.pct>0 && Math.random()<dz.pct){
       stats.scanhits=(stats.scanhits||0)+1;
       const _dmg=techOwned.has('hull1')?Math.max(1,Math.round(dz.dmg*0.75)):dz.dmg;   /* reinforced hull bites back */
-      const dead=damageExplorer(_dmg, hazardFlavor(_lastDesc, null));
-      unlock('survivor'); checkAch();
-      if(dead) return;                 /* the scan still completes — you earned it */
+      const _sc=scoutId?codex.get(scoutId):null;
+      if(_sc && _sc.genome && _sc.kind==='Fauna'){
+        /* the field scout takes the strike meant for you — same injury
+           language as poison meals: wounds accrue, welcome meals mend,
+           and a scout with nothing left is lost forever */
+        const _w=clamp(_dmg/80, 0.12, 0.6);
+        const _h0=(+_sc.genome.hurt)||0;
+        if(_h0+_w>=1){
+          const _nm=_sc.name;
+          scoutId=null;               /* before removal — one toast, not two */
+          removeFromCodex(_sc.id);
+          if(codexOpen) renderCodex();
+          toast('☠ Scout lost', _nm+' took the strike meant for you — and had nothing left. It is gone.');
+        } else {
+          _sc.genome.hurt=Math.min(0.95, _h0+_w);
+          const _cc=creatureCondition(_sc.genome);
+          toast('🐾 Scout wounded', _sc.name+' took the strike meant for you — now '+_cc.label+' ('+Math.round(_cc.h*100)+'% hurt). Feed it flora it loves to mend.');
+        }
+        playFailTone(); checkAch(); queueSave();
+      } else {
+        const dead=damageExplorer(_dmg, hazardFlavor(_lastDesc, null));
+        unlock('survivor'); checkAch();
+        if(dead) return;               /* the scan still completes — you earned it */
+      }
     }
     _spExpanded=_lastDesc.logId;       /* the click IS the discovery moment */
     autoScanWorld(_lastDesc);
@@ -5507,6 +5702,13 @@ panelEl.addEventListener('click', e=>{
   }
   const b=e.target.closest('[data-act]');
   if(!b || !_lastDesc) return;
+  if(b.dataset.act==='landcta'){
+    /* the button LANDS — the toast is only the fallback when the planet
+       isn't in the current system view (e.g. a card left locked mid-travel) */
+    if(_lastDesc.planetSeed!=null && flyDown(_lastDesc.planetSeed)) return;
+    toast('Landing','Zoom all the way into this world — planetfall turns your orbital survey into a ground survey.');
+    return;
+  }
   if(b.dataset.act==='share'){ shareWhere(_lastDesc); return; }
   if(b.dataset.act==='conq'){ conquerPlanet(_lastDesc); return; }
   if(b.dataset.act==='harv'){ doHarvest(_lastDesc); return; }
@@ -5838,13 +6040,13 @@ function showReveal(entry, isHybrid){
       '<div class="sb"><span class="k" style="color:'+(gr?gr.hex:'')+'">Power</span><div class="bar"><i style="width:'+
       Math.min(100,Math.round(S.total/420*100))+'%;background:'+(gr?gr.hex:'#9fb6d6')+'"></i></div><span class="n">'+S.total+'</span></div>'+
       (function(){ const cc=creatureCondition(entry.genome);
-        return '<div class="abil">❤ <b>'+(S.vit*3)+' HP</b> in battle · Condition: <b style="color:'+cc.col+'">'+cc.label+'</b> — '+
+        return '<div class="abil"><b>'+(S.vit*3)+' HP</b> in battle · Condition: <b style="color:'+cc.col+'">'+cc.label+'</b> — '+
           (cc.h>0
             ? 'wounded ('+Math.round(cc.h*100)+'% hurt) and fighting below its strength. <b>Feed it flora it ♥ loves to mend.</b>'
             : 'friendly duels are sport, but conquest leaves scars and a fallen champion is <b>lost forever</b>.')+'</div>'; })();
     if(entry.kind==='Flora'){
       const _fs=floraStat(entry.genome), _m=STAT_META[_fs]||{name:'a stat',col:'#7fe6a0'};
-      stEl.innerHTML+='<div class="abil"><span style="color:'+_m.col+'">🌿 Nourishes <b>'+_m.name+'</b></span> — eat it, or feed it to a beast that loves it, to grow that stat'+(entry.grade?' (+'+(1+entry.grade.tier)+')':'')+'.'+((entry.genome.brood)?'<br>♞ Bred line: gen '+(entry.genome.gen||0):'')+'</div>';
+      stEl.innerHTML+='<div class="abil"><span style="color:'+_m.col+'">Nourishes <b>'+_m.name+'</b></span> — eat it, or feed it to a beast that loves it, to grow that stat'+(entry.grade?' (+'+(1+entry.grade.tier)+')':'')+'.'+((entry.genome.brood)?'<br>♞ Bred line: gen '+(entry.genome.gen||0):'')+'</div>';
     } else {
       stEl.innerHTML+='<div class="abil"><span style="color:'+(S.ab.col||'#ffd96a')+'">✧ '+(S.ab.themeLabel?'<span style="opacity:.8">['+S.ab.themeLabel+']</span> ':'')+'<b>'+S.ab.n+'</b></span> — '+S.ab.d+
         ((entry.genome.brood||entry.genome.fed)?'<br>♞ Bloodline: brood '+(entry.genome.brood||0)+' · fed '+(entry.genome.fed||0):'')+'</div>';
@@ -5852,7 +6054,7 @@ function showReveal(entry, isHybrid){
         const _xp=(+entry.genome.xp)||0, _lv=S.lvl;
         const _lo=12*_lv*_lv, _hi=12*(_lv+1)*(_lv+1);
         const _pct=_lv>=9?100:Math.round((_xp-_lo)/Math.max(1,_hi-_lo)*100);
-        stEl.innerHTML+='<div class="abil">🛡 <b>'+S.cls+'</b> · Level '+_lv+(_lv>=9?' · MAX':'')+
+        stEl.innerHTML+='<div class="abil"><b>'+S.cls+'</b> · Level '+_lv+(_lv>=9?' · MAX':'')+
           ' — innate arts, always on ('+(1+(_lv>=3?1:0)+(_lv>=6?1:0))+' of 3 awake)'+
           '<div class="xpbar"><i style="width:'+Math.max(2,Math.min(100,_pct))+'%"></i></div>'+
           '<span style="font-size:9px;color:var(--faint)">XP '+_xp+' — victories feed it: duels +8 · conquests +20 · guardians +60</span></div>';
@@ -5865,11 +6067,12 @@ function showReveal(entry, isHybrid){
     if(acts){
       acts.style.display='flex';
       acts.innerHTML='<button id="rev-share" type="button" data-guide="codes" data-tip="Copy a CFB code — the identical creature, stats and all, on any device.">⇪ Code</button>'+
-        '<button id="rev-duel" type="button" data-guide="duels" data-tip="A friendly duel — sport only, nothing is lost.">⚔ Duel</button>'+
-        (codex.has(entry.id) ? '<button id="rev-breed" type="button" data-guide="breeding" data-tip="Forge a new bloodline — both parents are consumed, win or lose.">🧬 Breed</button>' : '')+
-        (entry.kind==='Fauna' && codex.has(entry.id) ? '<button id="rev-feed" type="button" data-guide="feeding" data-tip="A welcome meal grows its bloodline and mends its wounds — a toxic one poisons, and can finish a beast with nothing left.">🌿 Feed</button>' : '')+
+        '<button id="rev-duel" type="button" data-guide="duels" data-tip="A friendly duel — sport only, nothing is lost.">Duel</button>'+
+        (codex.has(entry.id) ? '<button id="rev-breed" type="button" data-guide="breeding" data-tip="Forge a new bloodline — both parents are consumed, win or lose.">Breed</button>' : '')+
+        (entry.kind==='Fauna' && codex.has(entry.id) ? '<button id="rev-feed" type="button" data-guide="feeding" data-tip="A welcome meal grows its bloodline and mends its wounds — a toxic one poisons, and can finish a beast with nothing left.">Feed</button>' : '')+
+        (entry.kind==='Fauna' && codex.has(entry.id) ? '<button id="rev-scout" type="button"'+(scoutId===entry.id?' class="on"':'')+' data-guide="discover" data-tip="Your field scout takes the hit when a bioscan turns hostile — wounds and all. A scout with nothing left is lost forever.">'+(scoutId===entry.id?'Scouting ✓':'Scout')+'</button>' : '')+
         (codex.has(entry.id) ? '<button id="rev-rename" type="button" data-tip="Your name rides inside its creature code too.">✎ Rename</button>' : '')+
-        (entry.grade && entry.grade.tier>=5 ? '<button id="rev-record" type="button" data-tip="Copy a keepsake record of this find — flavor, stats and its creature code.">📸 Record</button>' : '');
+        (entry.grade && entry.grade.tier>=5 ? '<button id="rev-record" type="button" data-tip="Copy a keepsake record of this find — flavor, stats and its creature code.">Record</button>' : '');
     }
   } else {
     if(stEl) stEl.innerHTML='';
@@ -5885,6 +6088,14 @@ revealEl.addEventListener('click', (e)=>{
   if(e.target && e.target.id==='rev-duel' && _revEntry){ startDuelWithCode(_revEntry); return; }
   if(e.target && e.target.id==='rev-breed' && _revEntry){ openPicker('breed', _revEntry); return; }
   if(e.target && e.target.id==='rev-feed' && _revEntry){ openPicker('feed', _revEntry); return; }
+  if(e.target && e.target.id==='rev-scout' && _revEntry){
+    scoutId = (scoutId===_revEntry.id) ? null : _revEntry.id;
+    toast('🐾 Field scout', scoutId
+      ? _revEntry.name+' now walks point — it takes the hit when a bioscan turns hostile.'
+      : _revEntry.name+' stands down. Hostile scans risk your own HP again.');
+    showReveal(_revEntry, _revEntry.hybrid);           /* refresh the button state */
+    queueSave(); return;
+  }
   if(e.target && e.target.id==='rev-rename' && _revEntry){ askRenameSpecies(_revEntry); return; }
   if(e.target && e.target.id==='rev-record' && _revEntry){ recordCreature(_revEntry); return; }
   if(e.target && e.target.id==='rev-x' && pendingReveals.length){
@@ -6781,6 +6992,14 @@ function doSave(){
       view:whereOfView(),
       hp:hp, pstats:pstats, fs:fsMode, tone:toneMode, font:fontMode, snd:sndOn?1:0, fx:fxOn?1:0, shake:shakeOn?1:0, notif:notifOn?1:0, tips:tipsOn?1:0,
       vol:Math.round(sfxVol*100), rm:motionMode, cx:cardExpand,
+      land:(()=>{ /* union in settled/mined worlds so cap eviction can never
+        re-hide a census you demonstrably hold (review catch); insertion
+        order keeps oldest-first eviction */
+        const _l=new Set(landed);
+        for(const k of conquered.keys()) _l.add(k);
+        for(const k of mined.keys()) _l.add(k);
+        return [..._l].slice(-4000); })(),
+      scout:scoutId, landings:stats.landings||0,
       notifs:notifications.slice(0,50),
       me:explorerName,
       essence:essence,
@@ -6881,8 +7100,25 @@ function loadSave(){
     for(const s of (data.evann||[])) _evAnnounced.add(s);
     for(const a of (data.ach||[])) unlocked.add(a);
     for(const e of (data.codex||[])){ if(e && e.g) _storeSpecies(e.g, e.f, e.w||null); }
+    /* the field scout must still exist in the Compendium (it may have been
+       bred away, fed away, or lost) — a stale id silently stands down */
+    scoutId=(typeof data.scout==='string' && codex.has(data.scout)) ? data.scout : null;
+    stats.landings=num(data.landings);
     for(const it of (data.log||[])){ if(it && it.id){ it.star=''; logMap.set(it.id, it); } }
     homeId=(data.home && logMap.has(data.home))?data.home:null;
+    /* v1.2 discovery arc. land absent (pre-1.2 save) ⇒ grandfather: every
+       world the veteran has charted, settled or mined counts as ground-
+       surveyed — the arc must never re-hide a known universe. */
+    if(data.land){
+      for(const s of (data.land||[])){ const n=+s; if(Number.isFinite(n)) landed.add(n); }
+    } else {
+      for(const id of logMap.keys()){ if(typeof id==='string' && id[0]==='p'){ const n=+id.slice(1); if(Number.isFinite(n)) landed.add(n); } }
+      for(const k of conquered.keys()) landed.add(k);
+      for(const k of mined.keys()) landed.add(k);
+      /* bioscanned worlds too — the saved Atlas is capped at 120, but
+         surveyedSet is the veteran's real footprint (review catch) */
+      for(const s of surveyedSet) landed.add(s);
+    }
     if(data.prime && typeof data.prime==='object'){ for(const k in data.prime) if(SIG_IDS.includes(k)) primeFill[k]=data.prime[k]; }
     frontierUnlocked=!!data.frontier; frontierEnding=data.ending||null;
     seenGuide=!!data.guide;
@@ -6902,13 +7138,14 @@ function resetMemoryState(){
   /* belt-and-suspenders: wipe every in-memory container so the game is fresh
      even if the browser soft-navigates instead of doing a hard reload */
   try{
-    codex.clear(); logMap.clear(); conquered.clear();
+    codex.clear(); logMap.clear(); conquered.clear(); landed.clear();
     surveyedSet.clear(); galSeen.clear(); surfSeen.clear();
     starKindsSeen.clear(); ptypesSeen.clear(); eventKeysSeen.clear();
     _evAnnounced.clear(); unlocked.clear(); customNames.clear();
     if(typeof notifications!=='undefined' && notifications.length) notifications.length=0;
     for(const k in primeFill) delete primeFill[k];
     homeId=null; frontierUnlocked=false; frontierEnding=null; seenGuide=false; tutDone=false; _rnSeen=GAME_VERSION;
+    scoutId=null; _pendingSample=null;
     _lastRankName=null; _lastRankFloor=-1;   /* a fresh Cadet is a beginning, not a promotion */
     explorerName=''; essence=0; pstats={vit:50,fer:50,res:50,agi:50,ins:50}; HP_MAX=hpMaxFromVit(); hp=HP_MAX;
     for(const k in stats) if(typeof stats[k]==='number') stats[k]=0;
@@ -8006,6 +8243,15 @@ function _cineNext(){
    ---------------------------------------------------------------- */
 function removeFromCodex(id){
   codex.delete(id);
+  /* if the departed was the field scout, say so — a stale "Scouting ✓"
+     while hostile scans quietly hit the player again is a trap (review
+     catch: breeding, fatal meals, lost conquests and training cleanup all
+     pass through here) */
+  if(scoutId===id){
+    scoutId=null;
+    toast('Scout stands down','Your field scout is gone from the Compendium — hostile bioscans risk your own HP again.');
+    queueSave();
+  }
   codexCountEl.textContent=codex.size;
   if(codexOpen) renderCodex();
 }
@@ -8358,7 +8604,7 @@ const GUIDE=[
  {id:'zoom', t:'Flying the universe', k:'zoom pan pinch scroll drag modes universe galaxy system surface navigate controls', body:
   '<p>The whole cosmos is one continuous view. <b>Pinch or scroll to zoom, drag to pan.</b> Zooming dives through four scales: <em>universe → galaxy → star system → planet surface</em> — and zooming out climbs back up. Everything you can see, you can visit.</p><ul><li>Tap any object to open its <b>survey card</b>; tap it again (or tap elsewhere) to release.</li><li>On a surface, you walk the world itself — the survey card stays pinned.</li><li>Travel beyond your charted frontier is gated — see <span data-gt="regions">Frontier regions</span>.</li></ul>'},
  {id:'survey', t:'Survey cards', k:'survey card panel tap inspect atmosphere climate water gravity descriptor lock pin', body:
-  '<p>Tap anything — galaxy, star, planet, moon, comet, even the void between — and its survey card opens: classification, atmosphere, climate, water, gravity, seasons, hazards, life. Every line is generated from the object’s seed, so <b>your survey matches every other explorer’s</b>.</p><ul><li>Tapping <b>locks</b> the card in place so you can press its buttons while the object drifts.</li><li>A planet&#8217;s card leads with its actions and headlines; the <b>🌍 Environment</b> chevron unfolds the full readings, and a civilization&#8217;s headline unfolds its census. Cards remember whether you like them open or folded.</li><li>Worlds with a biosphere show <b>🔬 Discover Life</b> — see <span data-gt="discover">Discovering life</span>.</li><li>The bookmark row saves the place — see <span data-gt="atlas">The Star Atlas</span>.</li></ul>'},
+  '<p>Knowing a world comes in three acts. <b>Glance</b>: on a computer, hovering shows the long-range reads — color class, atmosphere, water signatures, whispers of life (on a phone your tap goes straight to the survey). <b>Orbital survey</b>: tap to lock the card and the instruments speak — environment, biosphere, signals. <b>Ground survey</b>: <b>land</b> — press the card&#8217;s Land button or zoom all the way in; planetfall opens the census of any civilization and the mineral veins of dead worlds. Every line is generated from the object’s seed, so <b>your survey matches every other explorer’s</b>.</p><ul><li>Tapping <b>locks</b> the card in place so you can press its buttons while the object drifts.</li><li>A planet&#8217;s card leads with its actions and headlines; the <b>Environment</b> row&#8217;s <b>expand</b> pill unfolds the full readings, and a civilization&#8217;s headline unfolds its census. Cards remember whether you like them open or folded.</li><li>An organized world announces itself from orbit as <b>⟁ signals</b> — but you must land to make contact.</li><li>Worlds with a biosphere show <b>Discover Life</b> — see <span data-gt="discover">Discovering life</span>.</li><li>The bookmark row saves the place — see <span data-gt="atlas">The Star Atlas</span>.</li></ul>'},
  {id:'search', t:'Search', k:'search box find discoveries paste code lookup', body:
   '<p>The search box (top bar) hunts across <b>everything you’ve already discovered</b>: Atlas places, Compendium species, even cosmic events you’ve witnessed. It also accepts pasted codes:</p><ul><li><b>CF1-…</b> world codes — jump straight to a friend’s discovery.</li><li><b>CFB-…</b> creature codes — load a friend’s creature for a duel.</li></ul><p>See <span data-gt="codes">Share codes</span>.</p>'},
  {id:'codes', t:'Share codes (CF1 / CFB)', k:'share code link friend cf1 cfb copy multiplayer social', body:
@@ -8370,7 +8616,7 @@ const GUIDE=[
 ]},
 {icon:'🧬', cat:'Life & the Compendium', blurb:'Kingdoms, discovery, rarity, specimen cards', topics:[
  {id:'discover', t:'Discovering life', k:'discover life scan bioscan species danger wound hp catalogue', body:
-  '<p>Living worlds show <b>🔬 Discover Life</b> on their survey card. Scanning is a deliberate act — and on hostile worlds it has teeth: the danger percentage shown is your chance of being <b>wounded by wildlife mid-scan</b> (fiercer apex fauna and furnace worlds are deadlier). The scan always completes — you earned it.</p><ul><li>Every species found lands in your <b>Compendium</b> automatically.</li><li>A fresh scan can spark a spontaneous <b>auto-hybrid</b> with your existing collection.</li><li><b>Conquered worlds scan safely</b> — see <span data-gt="conquest">Conquest</span>.</li></ul>'},
+  '<p>Living worlds show <b>Discover Life</b> on their survey card. Scanning is a deliberate act — and on hostile worlds it has teeth: the danger percentage shown is your chance of being <b>wounded by wildlife mid-scan</b> (fiercer apex fauna and furnace worlds are deadlier). The scan always completes — you earned it.</p><ul><li>Every species found lands in your <b>Compendium</b> automatically.</li><li>Or send a beast ahead: press <b>Scout</b> on any of your fauna&#8217;s cards to name it your <b>Field Scout</b> — it takes the hit in your place, wounds and all, mended the usual way with ♥ loved flora. A scout with nothing left is <b>lost forever</b>.</li><li>A fresh scan can spark a spontaneous <b>auto-hybrid</b> with your existing collection.</li><li><b>Conquered worlds scan safely</b> — see <span data-gt="conquest">Conquest</span>.</li></ul>'},
  {id:'kingdoms', t:'The four kingdoms', k:'kingdom microbe flora fauna fungi realm biome classification', body:
   '<p>All life belongs to one of four kingdoms — <b>🦠 Microbe, 🌿 Flora, 🍄 Fungi, 🐾 Fauna</b> — and is shelved in the Compendium by realm (Land Fauna, Aquatic Fauna, Colonial Life…). Kingdom decides what a creature can do:</p><ul><li><b>Fauna</b> fight duels, defend worlds, and can be fed.</li><li><b>Flora</b> are medicine and meals — eaten by you or fed to beasts.</li><li>All kingdoms can <b>breed</b> within their own kind.</li></ul>'},
  {id:'rarity', t:'Rarity & grades', k:'rarity grade tier common uncommon notable rare exotic legendary anomalous unique mythic celestial primordial transcendent empyrean eternal omnipotent deep spectrum summit color', body:
@@ -8420,9 +8666,9 @@ const GUIDE=[
  {id:'stardust', t:'Stardust', k:'stardust essence currency economy breeding odds boost earn', body:
   '<p>☄ Stardust is the expedition’s soft currency. Lifetime Stardust earned <b>passively raises your breeding odds</b> (+1% per 50 earned, up to +15%). Three faucets:</p><ul><li><b>⛏ Harvests</b> from settled worlds — see <span data-gt="harvest">Harvesting</span>.</li><li><b>Spoils of Conquest</b> — every world you settle pays out (rarer worlds pay more).</li><li><b>Rare Find Bonus</b> — first discovery of any Legendary+ species.</li></ul>'},
  {id:'harvest', t:'Harvesting', k:'harvest hourly cooldown settled world replenish stardust', body:
-  '<p>Every settled world can be <b>⛏ harvested for Stardust once per hour</b> (rarer worlds yield more). The button lives on the world’s survey card — “🏴 Settled — replenishing” means come back later. An empire of settled worlds is a steady Stardust income; visit your conquests.</p>'},
+  '<p>Every settled world can be <b>harvested for Stardust once per hour</b> (rarer worlds yield more). The button lives on the world’s survey card — “Settled — replenishing” means come back later. An empire of settled worlds is a steady Stardust income; visit your conquests.</p>'},
  {id:'mining', t:'Mining & the Cargo hold', k:'mine mining elements minerals deposits cargo hold dead lifeless world vein iron gold prismatium', body:
-  '<p><b>Dead worlds carry the elements.</b> Every lifeless planet has a deterministic mineral profile by type — iron and titanium in rock, ices and helium-3 on frozen worlds, hydrogen in the gas giants, precious metals in metal worlds — and <b>rarer worlds hide richer veins</b>, up to exotics like Voidglass and Prismatium.</p><ul><li>Open any lifeless world’s survey and <b>⛏ Mine Deposits</b> — hourly per world, like harvests.</li><li>Everything lands in your <b>🧰 Cargo hold</b> (right rail — it appears after your first mine).</li><li>Spend elements + ☄ Stardust at the <b>Research bench</b> inside the Cargo hold — see <span data-gt="research">Research &amp; ships</span>.</li></ul>'},
+  '<p><b>Dead worlds carry the elements.</b> Every lifeless planet has a deterministic mineral profile by type — iron and titanium in rock, ices and helium-3 on frozen worlds, hydrogen in the gas giants, precious metals in metal worlds — and <b>rarer worlds hide richer veins</b>, up to exotics like Voidglass and Prismatium.</p><ul><li><b>Prospecting takes boots on the ground</b>: zoom all the way into a lifeless world to land — planetfall is a <b>ground survey</b>, and the ⛏ Mine Deposits button opens with it. (🛰 Deep Scanners read the veins from orbit, but the drills still need a surface under them.)</li><li>Mining is hourly per world, like harvests.</li><li>Everything lands in your <b>🧰 Cargo hold</b> (right rail — it appears after your first mine).</li><li>Spend elements + ☄ Stardust at the <b>Research bench</b> inside the Cargo hold — see <span data-gt="research">Research &amp; ships</span>.</li></ul>'},
  {id:'research', t:'Research & ships', k:'research tech technology bench drive ship hull scanner lab fusion antimatter warp travel distance', body:
   '<p>The engineer’s track, parallel to the Prime Codex: the Codex is your <b>legend</b>, the bench is your <b>capability</b>. Research costs mined elements + ☄ Stardust:</p><ul><li><b>🛰 Deep Scanners</b> — survey cards reveal mineral veins from orbit.</li><li><b>🛡 Reinforced Hull</b> — hostile bioscans wound you 25% lighter.</li><li><b>🧪 Xenobotany Lab</b> — flora meals nourish one extra stat point.</li><li><b>The drive ladder</b> — 🚀 Fusion → ⚛ Antimatter → 🌀 Warp Fold. Hyperlane travel scales with real distance; each drive cuts it, and Warp Fold makes every jump arrive in a breath. Distance is never a wall — only a wait, and only ever a short one.</li></ul>'},
 ]},
@@ -8644,10 +8890,30 @@ document.addEventListener('focusout', ()=>{ if(_tipFor) hideTip(); });
    @section release-notes [app] — versioned release notes, update popup + history
    Owns: GAME_VERSION, RELEASES, _rnSeen, openReleaseNotes
    ---------------------------------------------------------------- */
-const GAME_VERSION='1.1.2';
-const BUILD_ID='876e2d2';   /* replaced with the git sha at deploy time */
+const GAME_VERSION='1.2';
+const BUILD_ID='d459228';   /* replaced with the git sha at deploy time */
 /* newest first; categories appear in the order listed */
 const RELEASES=[
+{v:'1.2', title:'The Discovery Arc', date:'July 2026', sections:[
+ ['✨ New Features & Systems', [
+  '<b>Knowing a world now comes in three acts.</b> A <b>glance</b> shows what a telescope sees — color class and long-range reads: atmosphere, water signatures, biosignatures, ⟁ signals (hover, on a computer; on a phone your tap goes straight to the survey). An <b>orbital survey</b> (tap) reads the environment and biosphere. And <b>planetfall</b> completes the picture: land on a world to run its <b>ground survey</b>.',
+  '<b>Land buttons</b> — unlanded worlds now carry one on their card: <b>Land — make contact</b> on civilized worlds, <b>Land to prospect</b> on dead ones. One press flies you down; zooming in by hand still works.',
+  '<b>Civilizations must be met, not scanned</b> — from orbit an organized world is only ⟁ signals; land to make contact and read its census: tech era, local calendar, population.',
+  '<b>Prospecting takes boots on the ground</b> — a dead world&#8217;s ⛏ Mine Deposits opens once you&#8217;ve landed on it. 🛰 Deep Scanners still read the veins from orbit.',
+  'Worlds you&#8217;ve stood on wear a <b>Ground-surveyed</b> mark — and every world you charted, settled or mined before this update counts as ground-surveyed already: nothing you knew is re-hidden.',
+  '<b>Landing pays</b> — your first footfall on any world collects field samples: a pinch of its elements and a few ☄ Stardust, richer on rarer worlds. Exploration now stocks the Research bench all by itself.',
+  '<b>Field Scouts</b> — name one of your fauna the expedition&#8217;s scout (press <b>Scout</b> on its card) and it takes the hit when a bioscan turns hostile, through the same wounds-and-mending life every creature lives. A scout with nothing left is lost forever. Hunt tougher beasts to scan deadlier worlds.',
+ ]],
+ ['🛠 Under the Hood', [
+  '<b>A cool-down for hot phones</b>: the star field is painted once instead of every frame, survey readouts stop recomputing sixty times a second, the card layout no longer thrashes, and phones render at a tuned resolution. Same universe, cooler hands, longer batteries.',
+ ]],
+ ['🎨 UI Enhancements', [
+  'Survey-card headings dropped their emoji and line up cleanly again; the fold rows now say <b>expand</b> / <b>close</b> instead of a tiny triangle.',
+ ]],
+ ['🐞 Bug Fixes', [
+  'Earth no longer offers <b>⛏ Mine Deposits</b> — it was the only living world in the universe you could strip-mine (a quirk of how home&#8217;s card is built). Dead worlds carry the elements; the home of humanity never did.',
+ ]],
+]},
 {v:'1.1.2', title:'Clear Signals', date:'July 2026', sections:[
  ['🎨 UI Enhancements', [
   '<b>Survey cards, condensed</b> — a world&#8217;s card now leads with what matters: its actions up top, then its rarity, life and civilization. The full environmental survey (atmosphere, climate, water, gravity and more) folds behind a 🌍 chevron, and a civilization&#8217;s census (tech era, calendar, population) folds behind its headline. Open either once and cards stay open to your taste — the choice is remembered.',
@@ -9429,7 +9695,7 @@ const TUT_STEPS=[
   text:()=>'First, find home. <b>Drag and zoom to Earth</b> — the blue world, third from the Sun — and <b>tap it</b> to open its survey card.',
   when:(t,d)=>t==='survey'&&d.planetSeed===133},
  {id:'survey-tour', spot:'#panel', btn:'Got It', allow:['#panel'],
-  text:()=>'This is a <b>survey card</b> — every world, star and galaxy has one, generated from pure math: atmosphere, climate, life, hazards. Every explorer in existence reads exactly this card at Earth.'},
+  text:()=>'This is a <b>survey card</b> — every world, star and galaxy has one, generated from pure math: atmosphere, climate, life, hazards. Every explorer in existence reads exactly this card at Earth. And a card is only the view from orbit — <b>zoom all the way into a world to land on it</b>, and its ground survey opens the rest.'},
  {id:'atlas-add', spot:'#panel [data-act="add"]', allow:['#panel'],
   text:()=>'Chart it. Tap <b>+ Add to Star Atlas</b> on Earth’s card — the Atlas is how you find your way back across the infinite.',
   when:(t,d)=>t==='atlas-add'&&d.id==='p133'},
@@ -10016,13 +10282,13 @@ function renderStats(){
     '<div class="srow"><span class="k">Bioscan close calls</span><span>'+(stats.scanhits||0)+'</span></div>'+
     '<div class="srow"><span class="k">Beacon pilgrimages</span><span>'+stats.anomalies+'</span></div>'+
     '<div class="srow"><span class="k">Cosmic events witnessed</span><span>'+stats.events+'</span></div>'+
-    '<div class="srow"><span class="k">\u2604 Stardust (breed odds +'+Math.round(stardustBonus()*100)+'%)</span><span>'+essence+'</span></div>'+
+    '<div class="srow"><span class="k">Stardust (breed odds +'+Math.round(stardustBonus()*100)+'%)</span><span>'+essence+'</span></div>'+
     '<div class="srow"><span class="k">Stardust harvested</span><span>'+(stats.harvests||0)+'</span></div>'+
     '<div class="srow"><span class="k">Codes shared / followed</span><span>'+stats.shares+' / '+stats.jumps+'</span></div>'+
     (rarest?'<div class="srow"><span class="k">Rarest find</span><span style="color:'+rarest.grade.hex+'">'+rarest.grade.name+' '+(rarest.grade.star||'')+' '+rarest.name+'</span></div>':'')+
     /* the summit is chased, not checklisted: the top of the ladder is a statistic, not an achievement */
     (stats.best>0?'<div class="srow"><span class="k">Highest grade ever reached</span><span class="gbadge'+(stats.best>=12?' irid':'')+'" style="color:'+GRADE_TIERS[Math.min(stats.best,TIER_MAX)].hex+'">'+GRADE_TIERS[Math.min(stats.best,TIER_MAX)].name+'</span></div>':'')+
-    '<div class="srow"><span class="k">👑 Apex Guardians felled</span><span>'+(stats.guardians||0)+'</span></div>';
+    '<div class="srow"><span class="k">Apex Guardians felled</span><span>'+(stats.guardians||0)+'</span></div>';
   html+='<div class="agrp'+(_agOpen.has('__stats')?' open':'')+'" data-ag="__stats">'+
     '<div class="aghead"><span><span class="arr">\u25B8</span>Statistics</span><span class="cnt"></span></div>'+
     '<div class="agbody">'+_statBody+'</div></div>';
