@@ -825,7 +825,7 @@
   #codexbtn .dot.bio{width:6px;height:6px;border-radius:50%;background:#7fe6a0;box-shadow:0 0 8px #7fe6a0}
   #codexbtn .n{color:#7fe6a0}
   /* ---- Cargo hold (1.0): appears after your first mine of a dead world ---- */
-  #cargobtn{position:fixed;top:calc(var(--row1-h,58px) + 130px);right:18px;z-index:8;pointer-events:auto;cursor:pointer;
+  #cargobtn{position:fixed;top:calc(var(--row1-h,58px) + 170px);right:18px;z-index:8;pointer-events:auto;cursor:pointer;
     display:flex;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;
     font-family:var(--ui);font-size:11px;letter-spacing:.06em;color:var(--dim);
     background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
@@ -1245,13 +1245,16 @@
   .fabgrp .fgbody{display:none;padding:4px 6px 6px}
   .fabgrp.open > .fgbody{display:block}
   /* ---- v1.5.2 THE RECORDS BOARD: trophies out of the mirror ---- */
-  #recbtn{position:fixed;top:calc(var(--row1-h,58px) + 170px);right:18px;z-index:8;pointer-events:auto;cursor:pointer;
+  /* v1.5.2c (Dakk): Records rides UP into the standing rail — it matters
+     from minute one; the Shipyard (appears with first cargo) takes the
+     lower slot when it arrives */
+  #recbtn{position:fixed;top:calc(var(--row1-h,58px) + 130px);right:18px;z-index:8;pointer-events:auto;cursor:pointer;
     font-family:var(--ui);font-size:11px;letter-spacing:.08em;color:var(--dim);
     background:var(--glass);border:1px solid var(--glass-brd);border-radius:999px;padding:7px 14px;
     backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;gap:7px;
     transition:color .2s,border-color .2s}
   #recbtn:hover{color:var(--ink);border-color:rgba(255,217,106,0.55)}
-  #records{position:fixed;top:calc(var(--row1-h,58px) + 210px);right:18px;z-index:22;width:318px;max-height:min(62vh,540px);overflow-y:auto;display:none;
+  #records{position:fixed;top:calc(var(--row1-h,58px) + 170px);right:18px;z-index:22;width:318px;max-height:min(62vh,540px);overflow-y:auto;display:none;
     background:var(--glass);border:1px solid var(--glass-brd);border-radius:15px;padding:11px;
     backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 18px 50px rgba(0,0,0,0.55)}
   #records h4{font:600 10px var(--ui);letter-spacing:.13em;text-transform:uppercase;color:var(--plasma);margin:8px 0 6px}
@@ -7232,7 +7235,7 @@ function hdVista(opts){
       const frozen=opts.pal==='snow'||water==='frozen';
       const RIV=frozen?['#dfe9f2','#b9cede','#8fa9c0']
         :({night:['#3a4a66','#22344c','#101d30'],twilight:['#e8a06a','#7a5674','#2a1c40']}
-          [opts.pal]||['#cfe0ea','#7fa2c4','#37587c']);
+          [opts.pal]||['#b9d3e4','#7fa2c4','#37587c']);   /* day top de-glared — water, not a light smear (art review) */
       const rg2=g.createLinearGradient(0,hz+30,0,H);
       rg2.addColorStop(0,RIV[0]);rg2.addColorStop(0.4,RIV[1]);rg2.addColorStop(1,RIV[2]);
       g.fillStyle=rg2;g.fill();
@@ -8419,7 +8422,10 @@ function openLandingVista(pl){
   const floraOk=!lifeRow||!/^(No known life|Microbial|Subsurface|Airborne|Extremophile)/.test(lifeRow[1]);
   const waterRow=d.rows&&d.rows.find(rr=>rr[0]==='Water');
   const waterTxt=waterRow?String(waterRow[1]):'';
-  const waterV=/Liquid|rivers|ocean/i.test(waterTxt)?'liquid':(/Frozen/i.test(waterTxt)?'frozen':(waterRow?'none':'liquid'));
+  /* art review (Dakk's light-on-land report): 'Molten; glowing rivers of
+     rock' matched the 'rivers' test and drew a WATER river with sun
+     glints across lava worlds — molten is never water */
+  const waterV=/Molten/i.test(waterTxt)?'none':(/Liquid|rivers|ocean/i.test(waterTxt)?'liquid':(/Frozen/i.test(waterTxt)?'frozen':(waterRow?'none':'liquid')));
   const _tit=roster.some(gg=>(gg.size||0)>=5) && (mulberry32((P.seed^0x717B)>>>0)()<0.30);
   showVistaBox(P, tod, (env.wx&&wxNow)?effWx:null, era, genes, env.hasField,
     floraOk, env.wx&&effWx==='snow', waterV,
@@ -13053,315 +13059,317 @@ document.addEventListener('focusout', ()=>{ if(_tipFor) hideTip(); });
    Owns: GAME_VERSION, RELEASES, _rnSeen, openReleaseNotes
    ---------------------------------------------------------------- */
 const GAME_VERSION='1.5.2';
-const BUILD_ID='0caabe7';   /* replaced with the git sha at deploy time */
+const BUILD_ID='62c8930';   /* replaced with the git sha at deploy time */
 /* newest first; categories appear in the order listed */
 const RELEASES=[
 {v:'1.5.2', title:'The Shipyard', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
-  '🛠 THE SHIPYARD — your ship earned her own screen: the Shipyard button on the right rail opens the workshop — her portrait gaining every system you build, with the Fabricator and Research Bench beneath, recipes folded by category. The character screen keeps only what is <b>yours</b>: the figure, your stats, and the hold.',
-  '🏆 THE RECORDS BOARD — the rarity ladder and every achievement shelf moved out of the character sheet into their own right-rail panel. The mirror is for you; the trophy room is next door.',
-  '🛬 TRAINING LEARNS TO LAND — Field Training gained a landing lesson: press Land on Earth&#8217;s card (home never waves you off) and Planetside opens as the payoff. Twenty lessons now, every system in the loop: chart, land, catalogue, feed, breed, duel, heal, forge.',
-  '⛏ THE DRILLS RUN THEMSELVES — press Mine once and the rig keeps pulling on its own; press again to stop, or let the vein run dry. No more finger-drumming a planet to death.',
-  '🗺 THE SOL TOUR — five new starter charters walk you around home like a proper first zone: first footfall on Mercury, the red neighbor, the wells of the giants, the cold frontier, a working component. Each pays on the spot; the weekly board opens when the tour is walked.',
-  '🎒 THE PACK ON YOUR BACK — the Module socket is worn gear now (the ship lives at the Shipyard): slot a pack module and your hold visibly grows a row of bags per tier.'],
+  '🛠 THE SHIPYARD — new right-rail screen for the ship: ship portrait that gains each built system, with the Fabricator and Research Bench beneath, recipes grouped by category. The character screen now holds only the explorer: figure, stats, and cargo hold.',
+  '🏆 THE RECORDS BOARD — rarity ladder and all achievement shelves moved from the character sheet into their own right-rail panel.',
+  '🛬 TRAINING LEARNS TO LAND — new Field Training lesson: press Land on Earth&#8217;s card (Earth never waves off) to open Planetside. Training is now 20 lessons covering chart, land, catalogue, feed, breed, duel, heal, and forge.',
+  '⛏ THE DRILLS RUN THEMSELVES — Mine is a toggle: one press starts continuous mining; press again to stop, or mining ends when the vein runs dry.',
+  '🗺 THE SOL TOUR — five new starter charters covering the home system: first landings on Mercury, Mars, the gas giants, and the outer system, plus crafting a working component. Each pays on completion; finishing the tour opens the weekly board.',
+  '🎒 THE PACK ON YOUR BACK — the Module socket is now worn gear (ship systems live at the Shipyard); slotting a pack module adds a visible row of cargo slots per tier.'],
  ],
  ['🖱 UI Enhancements', [
-  '🎒 THE HOLD IS A BAG — the inventory is a proper Diablo-style slot grid under your portrait, empty boxes and all, so the space your ore will fill is always visible.',
-  '📊 STAT BARS ON THE SHEET — your five battle stats wear the same bars as every specimen card. One language, every card.',
-  '⬆ Gated foreign-galaxy stars now name the right build (the Intergalactic Drive) on their charter row, whatever ring you stand on.',
-  '🎽 The equip picker opens <b>below</b> its socket (the socket stays visible and tappable) and wears a ✕ — an empty socket&#8217;s hint is no longer a dead end.',
-  '🔤 ONE FOLD LANGUAGE — every collapsible header in the game wears the world card&#8217;s expand/close pill instead of a tiny arrow; the Compendium always lays its first occupied shelf open; battle stats read as plain bars (the Guide holds the definitions); Mega Fauna matches its shelf-mates; specimen-card verbs sit in a tidy grid.',
-  '🔭 NAMES ARE NAMES — map labels lost their parentheses and glyphs: Pluto is Pluto, comets and moons wear just their names. What a thing <b>is</b> lives on its card. Ring systems no longer clip square at the sprite&#8217;s edge on wide-band worlds.',
-  '✕ EVERY PANEL&#8217;S CLOSE now rides the top corner even while the list under it scrolls.'],
+  '🎒 THE HOLD IS A BAG — inventory is a Diablo-style slot grid under the portrait, empty slots included, so remaining capacity is always visible.',
+  '📊 STAT BARS ON THE SHEET — the explorer&#8217;s five battle stats use the same bar rendering as specimen cards.',
+  '⬆ GATED STAR CHARTERS — foreign-galaxy stars beyond your ring now name the required build (the Intergalactic Drive) on their charter row, from any ring.',
+  '🎽 EQUIP PICKER — opens <b>below</b> its socket (socket stays visible and tappable) and carries a ✕; an empty socket&#8217;s hint is no longer a dead end.',
+  '🔤 ONE FOLD LANGUAGE — every collapsible header uses the world card&#8217;s expand/close pill (replacing arrow glyphs); the Compendium opens with its first occupied shelf expanded; battle stats render as plain bars (definitions live in the Guide); Mega Fauna matches its shelf-mates; specimen-card verbs sit in a grid.',
+  '🔭 NAMES ARE NAMES — map labels drop parentheses and glyphs: Pluto, comets, and moons show bare names; type details live on the card. Ring systems no longer clip square at the sprite edge on wide-band worlds.',
+  '✕ EVERY PANEL&#8217;S CLOSE — stays pinned to the top corner while the list beneath it scrolls.'],
  ],
  ['⚖ Balancing', [
-  '🩸 MERCY, SHARPENED — crawling home is for bloodlines <b>you bred</b> (wild-born crossbreeds pay the wild price), and it happens once per mend: a champion fielded while still Critical does not crawl home twice. The same rule closes a reroll seam the audit found — every retry past the first now demands real mending.',
-  '🤝 A wary first contact joins the wave-off family — it can beat you to the brink, never into the grave. It fires on its own when you land; automatic damage should never be a death sentence. The deep rings still make it sting.'],
+  '🩸 MERCY, SHARPENED — the crawl-home mercy now applies only to bloodlines <b>you bred</b> (wild-born crossbreeds die on defeat), and fires once per mend: a champion fielded while still Critical does not crawl home twice. The same rule closes a reroll seam found in the audit — every retry past the first requires real mending.',
+  '🤝 WARY FIRST CONTACT — now follows the wave-off law: its automatic landing damage can take you to the brink but never kill. Deep-ring receptions still hit hard.'],
  ],
 ]},
 {v:'1.5.1', title:'The Mirror Polish', date:'July 2026', sections:[
  ['🖱 UI Enhancements', [
-  '🧍 THE PORTRAIT, REPAINTED — your explorer is a person now: true proportions, a neck, jointed arms, calved legs, a face catching the lamp light behind the visor — standing on a lit landing pad under a ringed world. Same gold, better human.',
-  '🎽 THE PICKER COMES TO YOUR THUMB — tap a socket and the gear list opens right beside it, not half a screen below the figure.',
-  '🗂 ONE CARD GRAMMAR EVERYWHERE — actions on top, the critical numbers next, everything collectible folded: the specimen card&#8217;s verbs moved above its stats (the world-card law), and the character sheet&#8217;s long tail — nameplate colors, the rarity ladder, all the achievement shelves — folded into Collection and Achievements groups. The left column is four lines and three folds now.',
-  '📱 PHONES BREATHE — the character screen stacks paperdoll → cargo → stats, so &#8220;the Fabricator below&#8221; is one flick away, exactly where the empty sockets promise it.',
-  '⬆ THE CHARTER SPEAKS ON THE CARD — a star or galaxy beyond your ring now says so right on its survey card (&#8220;a view for now — the ⚡ Jump Drive opens this sky&#8221;), naming the build that opens it. You learn the rule where you read, not at the bounced zoom. Looking stays free, everywhere, always.'],
+  '🧍 THE PORTRAIT, REPAINTED — explorer figure redrawn with true proportions, jointed limbs, and a lit face behind the visor, staged on a landing pad under a ringed world.',
+  '🎽 THE PICKER COMES TO YOUR THUMB — tapping a socket opens the gear list beside it instead of below the figure.',
+  '🗂 ONE CARD GRAMMAR EVERYWHERE — specimen-card verbs moved above the stats (matching world cards); the character sheet&#8217;s nameplate colors, rarity ladder, and achievement shelves folded into Collection and Achievements groups. The left column is now four lines and three folds.',
+  '📱 PHONES BREATHE — the character screen stacks paperdoll, cargo, then stats on phones, putting the Fabricator directly below the sockets.',
+  '⬆ THE CHARTER SPEAKS ON THE CARD — out-of-ring stars and galaxies state the gate and the required build on their survey card (&#8220;a view for now — the ⚡ Jump Drive opens this sky&#8221;). Viewing remains free everywhere.'],
  ],
  ['✨ New Features & Systems', [
-  '🛠 TRAINING LEARNS THE FORGE — Field Training gained a nineteenth lesson: the order loans a pinch of ore, you open your 🧰 hold, and craft your first Iron Plate at the real Fabricator (and learn where ore comes from). Like everything in training it&#8217;s a sandbox — the ore and the plate go back to the order on your way out.',
-  '⚔ THE QUEST SYSTEM — the mainline is called <b>CHAPTERS</b> now, and the charter board beneath it went progressive: charters arrive in <b>chains</b> — the five trades and the Sol tour — each revealing one link at a time. A revealed charter waits for your <b>ACCEPT</b> before it tracks (three ride at once); a deed the frontier has already seen you do completes on the spot, already proven. The weekly board opens when the five trades are learned.',
-  '🎒 CHARTERS PAY GEAR — five early links pay a crafted piece on completion (a headlamp, mag-boots, a meteorite pendant, field leggings, a comms earpiece), worn straight into an empty socket. The early game outfits you through quests; the Fabricator stays the upgrade path.',
-  '🧭 NUDGES LEAD SOMEWHERE — the next-step nudge speaks the chain (your accepted charter first, else the link awaiting its Accept), and tapping a guiding toast (marked ›) opens the Charters board itself.',
-  '🧭 ARRIVAL PAYS — the first time you reach a system no expedition record precedes you in, the record says so: a First Arrival line and +2 ☄ Stardust. Eighteen thousand jumps deserved more than eighteen payoffs.'],
+  '🛠 TRAINING LEARNS THE FORGE — nineteenth Field Training lesson: craft an Iron Plate at the real Fabricator using loaned ore from the 🧰 hold. Fully sandboxed — ore and plate return to the order on exit.',
+  '⚔ THE QUEST SYSTEM — the mainline is renamed <b>Chapters</b>; the charter board beneath it is now progressive.',
+  '⚔ CHARTER CHAINS — charters arrive in chains (the five trades and the Sol tour), revealing one link at a time.',
+  '⚔ ACCEPT TO ACTIVATE — a revealed charter tracks only after <b>Accept</b> (three active at once); a deed already done completes on the spot. The weekly board opens once the five trades are learned.',
+  '🎒 CHARTERS PAY GEAR — five early links award a crafted piece on completion (headlamp, mag-boots, meteorite pendant, field leggings, comms earpiece), equipped straight into an empty socket. The Fabricator remains the upgrade path.',
+  '🧭 NUDGES LEAD SOMEWHERE — the next-step nudge names the current chain link (accepted charter first, else the link awaiting Accept); tapping a guiding toast (marked ›) opens the Charters board.',
+  '🧭 ARRIVAL PAYS — first arrival in a system with no prior expedition record logs a First Arrival line and pays +2 ☄ Stardust.'],
  ],
  ['⚖ Balancing', [
-  '⛏ THE MINING BURST — one press buys a burst of up to ten pulls (~16 seconds), then the drills stand down and want another press. A card parked open can no longer drain a world&#8217;s finite reserve while you sleep; recipes that extend the burst are on the road ahead.',
-  '⬆ CHAPTER GOALS COUNT DEEDS — mining goals in the Chapters count drill RUNS now, not loads (one press = one deed), so the burst makes you richer without fast-forwarding the campaign. Your hold and the charters still count every real load.',
-  '👑 GUARDIANS HONOR THE DISTANCE — Apex Guardians now ride the same region law as every apex defender (+14% power per region out). The ordinary natives have fought harder farther out since v1.4; the named guardians no longer sit that law out.',
-  '🛡 LEGENDS GROW WHERE THE WORLDS ARE RARER — conquest XP now scales with the conquered world&#8217;s tier, and every genuinely new species catalogued teaches your standing Field Scout (+2 XP): the collector&#8217;s road finally levels a companion of its own.',
-  '🩸 THE MERCY LAW REACHES CONQUEST — a fallen BRED champion crawls home Critical instead of dying (your bloodline is broken, not erased); champion duty can beat you to the brink but never kill you; and below a quarter health you cannot lead a conquest yourself — send a beast, or mend first. The 5,000-player synthetic panel died 344 times re-queuing that exact fight; that door is closed. Wild-caught champions still pay the old price — a keeper&#8217;s bond is earned by breeding.',
-  '🌡 THE DEPTH TAX — field wounds now scale with distance: bioscans and wary receptions in the home galaxy bite softer than before, and each universe region beyond adds its tax, up to more than double at the Frontier. The shown danger %% never lied; now the PRICE is graded too. Near home, a naked explorer&#8217;s survival is close to certain; the deep rings are where scouts, hulls and suits earn their keep.'],
+  '⛏ THE MINING BURST — one press runs up to 10 pulls (~16s), then mining stops until pressed again. Prevents AFK reserve drain; burst-extending recipes are planned.',
+  '⬆ CHAPTER GOALS COUNT DEEDS — Chapter mining goals now count drill runs (one press = one deed) instead of loads; the hold and the charters still count every load.',
+  '👑 GUARDIANS HONOR THE DISTANCE — Apex Guardians now use the standard region scaling (+14% power per region out), matching ordinary apex defenders (in force since v1.4).',
+  '🛡 LEGENDS GROW WHERE THE WORLDS ARE RARER — conquest XP now scales with the conquered world&#8217;s tier; each genuinely new species catalogued grants the standing Field Scout +2 XP.',
+  '🩸 THE MERCY LAW REACHES CONQUEST — a fallen bred champion returns Critical instead of dying; champion duty can reduce you to the brink but never kill; below quarter health you cannot lead a conquest yourself (send a beast or mend first). Closes a death loop the 5,000-player synthetic panel hit 344 times. Wild-caught champions still die on defeat.',
+  '🌡 THE DEPTH TAX — field damage (bioscans, wary receptions) now scales with distance: softer than before in the home galaxy, plus a tax per universe region out, exceeding 2x at the Frontier. Displayed danger % is unchanged; only the damage is graded. Near home an ungeared explorer is near-safe; deep rings are where scouts, hulls, and suits matter.'],
  ],
 ]},
 {v:'1.5', title:'Fresh Start', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
-  '🌅 A FRESH START FOR EVERYBODY — v1.5 begins the frontier anew: every expedition, veteran and newcomer alike, starts from the same first morning in Sol. Nothing is grandfathered, nothing is carried — the Ascent is now every explorer&#8217;s canon opening. Your old expedition is honored on its way out: a farewell card sends it off, rarest find and all. The universe itself is untouched — same seeds, same worlds, same share codes; only the record starts over.',
-  '🧍 THE CHARACTER SCREEN — one centered home for the whole explorer, Diablo-style: your full-length painterly explorer stands center with all nine gear sockets pinned to the body (Helmet at the head, Earpiece at the ear, Necklace below the chin, Suit on the chest, Gloves and Tool at the hands, Leggings, Boots — and the ship Module docked beside the figure). Stats fill the left column; your whole Cargo hold, Fabricator and Research Bench ride underneath. The 🧰 button is a shortcut straight to the inventory. On phones it stacks: paperdoll first, stats, then the hold.',
-  '✦ THE PATHFINDERS&#8217; TRAIL — the Prime Codex is the endgame arc now, beginning where the Ascent ends. Each Signature tells one lost beacon&#8217;s story, names how far its trail reaches, and its claim recovers a RELIC BLUEPRINT: nine unique signature-tier pieces of gear, one per socket, that only a Signature-holder&#8217;s Fabricator can forge. Walk the whole Trail and the Legacy — a prestige layer — is coming in a future update.',
-  '🧭 QUEST NOTIFICATIONS — the frontier now names your next step: a gentle nudge on login and when the session goes quiet points at your current chapter goal or charter. Never twice for the same goal, never over another conversation, and the 🔔 tray remembers.'],
+  '🌅 A FRESH START FOR EVERYBODY — all expeditions reset with v1.5; every explorer starts from the same Sol opening (the Ascent is now the canon start). Nothing is grandfathered or carried over; a farewell card records the retired expedition and its rarest find. The universe is untouched: same seeds, worlds, and share codes.',
+  '🧍 THE CHARACTER SCREEN — one centered, Diablo-style home: full-length painterly explorer with nine gear sockets pinned to the body (Helmet, Earpiece, Necklace, Suit, Gloves, Tool, Leggings, Boots, plus the ship Module beside the figure); stats in the left column; Cargo hold, Fabricator, and Research Bench beneath. The 🧰 button shortcuts to inventory. Phones stack paperdoll, stats, then hold.',
+  '✦ THE PATHFINDERS&#8217; TRAIL — the Prime Codex is now the endgame arc, starting where the Ascent ends. Each Signature names its trail reach; claiming it recovers a relic blueprint — nine unique signature-tier gear pieces, one per socket, forgeable only at a Signature-holder&#8217;s Fabricator. A Legacy prestige layer for completing the Trail is planned.',
+  '🧭 QUEST NOTIFICATIONS — a nudge on login and on idle points at the current chapter goal or charter; fires once per goal, never over another conversation; the 🔔 tray keeps a record.'],
  ],
  ['🖱 UI Enhancements', [
-  '⚔ CHARTERS TAKE THE PRIME SLOT — the hunt board and the Ascent are the daily drive now, so they wear the gold pill top right where the Prime Codex used to sit; the Codex (endgame) moved to the left rail.',
-  '🐾 SPECIMEN CARDS CONDENSED — the world-card pattern comes to creatures: identity and battle stats up top, the field-notes wall folded behind a remembered expand group with a one-line digest. Extremophile finds keep their ⟁ headline — a discovery story never hides. Compendium shelf rows clamp to a glance; the card holds the prose.',
-  '🌙 QUIET SKIES FOR NOW — Cosmic Events and the Traveler&#8217;s Beacon are tucked away while they&#8217;re reworked into something worthier; their achievements shelve with them. They&#8217;ll return.'],
+  '⚔ CHARTERS TAKE THE PRIME SLOT — Charters and the Ascent move to the gold pill (top right); the Prime Codex (endgame) moves to the left rail.',
+  '🐾 SPECIMEN CARDS CONDENSED — identity and battle stats on top; the field-notes wall folds behind a remembered expand group with a one-line digest. Extremophile ⟁ headlines stay visible. Compendium shelf rows clamp to one line; the card holds the prose.',
+  '🌙 QUIET SKIES FOR NOW — Cosmic Events and the Traveler&#8217;s Beacon are disabled pending rework; their achievements are shelved with them. They will return.'],
  ],
  ['⚖ Balancing', [
-  '🛡 LEVELS YOU CAN ACTUALLY REACH — a 240-session synthetic panel found the class system was fiction past level 1: only 3% of sessions ever woke the second innate art, and nobody reached the third. Level thresholds are now half as steep: level 3 lands around seven victories, level 6 is a real multi-session arc, and level 9 is the long chase. XP awards are unchanged — duels +8, conquests +20, guardians +60, exactly as the card says.'],
+  '🛡 LEVELS YOU CAN ACTUALLY REACH — class level thresholds cut in half: level 3 at ~7 victories, level 6 a multi-session arc, level 9 the long chase. XP awards unchanged (duels +8, conquests +20, guardians +60). A 240-session synthetic panel found only 3% of sessions reached the second innate art on the old curve, and none reached the third.'],
  ],
  ['🐛 Bug Fixes', [
-  'The notification tray no longer sits over the search box during Field Training — every lesson closes the panels the next lesson doesn&#8217;t need.',
-  'Groundfall and Trailblazer count again — the worlds-landed-on tally froze in v1.3.8 when landings stopped leaving space; it now ticks with the landing rite itself.'],
+  'NOTIFICATION TRAY — no longer overlaps the search box during Field Training; each lesson closes the panels the next lesson does not need.',
+  'LANDING TALLIES — Groundfall and Trailblazer count again. The worlds-landed tally froze in v1.3.8 when landings stopped leaving space; it now ticks on the landing rite.'],
  ],
 ]},
 {v:'1.4', title:'The Ascent', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
-  '⬆ THE ASCENT — a mainline of three chapters, pinned atop the Charters board. New expeditions start locked to Sol and mine → craft → build their way to the stars: the ⚡ Jump Drive opens the Neighborhood, the 📡 Long-Range Array opens the whole galaxy, the 🌌 Intergalactic Drive opens the dark between. The whole sky stays visible from day one — looking is free, moving is earned. Veteran saves already hold everything and lose nothing.',
-  '🧰 THE FABRICATOR — a full crafting spine in the Cargo hold: T1 basic parts → T2 components → T3 ship systems and explorer gear, ~30 space-made recipes with painterly icons, no wait-timers ever.',
-  '🎽 EQUIPMENT — your character sheet grew nine gear sockets (Helmet · Earpiece · Necklace · Suit · Gloves · Leggings · Boots · Tool · Module). Mining rigs and grip gloves multiply hauls, hazard suits open molten/crushing/frozen worlds, the Gravitic Anchor ends wave-offs forever, the Diplomat&#8217;s Beacon wins first contacts, and the grail pieces are forged from biome-gated exotics. Risk is the frontier — gear is how you tame it.',
-  '📡 THE SHIPYARD — your character sheet shows your ship: a bare hull on chemical thrusters that visibly gains every system you build — Jump Drive engines, the Array dish, the Auto-Extractor pod, the Intergalactic outriggers.',
-  '🗺 THE BEACON, RETUNED — the Traveler&#8217;s Beacon now always lights somewhere inside YOUR charter: it walks Sol while Sol is your world, then the Neighborhood, then the galaxy, then the wider cosmos.',
-  '💎 BIOME-GATED VEINS — four showpiece biomes are the living sources of the four exotics: Geode worlds bleed Neodymium, Carbon worlds Promethium, Glass deserts Voidglass, and magma seas guard Prismatium. The vein shows on the card with a ✦, and every rich strike there hits it.',
-  '⛏ MINING REBUILT — no more hourly timer: every press pulls a varying haul, rich strikes hit rare pockets, and reserves are FINITE — the card counts the pulls left, and a world can be mined to nothing (it takes hundreds of pulls; there are always more worlds). The 🤖 Auto-Extractor keeps working every mined world while you&#8217;re away.',
-  '🏅 Nine new Engineering achievements, two new Guide chapters (The Fabricator & gear · The Ascent).'],
+  '⬆ THE ASCENT — three-chapter mainline pinned atop the Charters board. New expeditions start locked to Sol and mine → craft → build outward: the ⚡ Jump Drive opens the Neighborhood, the 📡 Long-Range Array opens the whole galaxy, the 🌌 Intergalactic Drive opens intergalactic space. The full sky stays visible from day one — looking is free, moving is earned. Veteran saves keep everything.',
+  '🧰 THE FABRICATOR — crafting spine in the Cargo hold: T1 basic parts → T2 components → T3 ship systems and explorer gear; ~30 space-made recipes with painterly icons; no wait timers.',
+  '🎽 EQUIPMENT — nine gear sockets on the character sheet (Helmet · Earpiece · Necklace · Suit · Gloves · Leggings · Boots · Tool · Module). Mining rigs and grip gloves multiply hauls; hazard suits open molten/crushing/frozen worlds; the Gravitic Anchor removes wave-offs; the Diplomat&#8217;s Beacon wins first contacts; grail pieces require biome-gated exotics.',
+  '📡 THE SHIPYARD — the character sheet shows the ship: a bare hull on chemical thrusters that visibly gains each built system (Jump Drive engines, Array dish, Auto-Extractor pod, Intergalactic outriggers).',
+  '🗺 THE BEACON, RETUNED — the Traveler&#8217;s Beacon now always targets inside your current charter: Sol, then the Neighborhood, then the galaxy, then the wider cosmos.',
+  '💎 BIOME-GATED VEINS — the four exotics each have a source biome: Geode worlds carry Neodymium, Carbon worlds Promethium, Glass deserts Voidglass, magma seas Prismatium. The vein shows on the card with a ✦; every rich strike there hits it.',
+  '⛏ MINING REBUILT — hourly timer removed. Each press pulls a variable haul; rich strikes hit rare pockets; reserves are finite — the card counts remaining pulls, and a world can be mined out (hundreds of pulls). The 🤖 Auto-Extractor keeps working every mined world while away.',
+  '🏅 ACHIEVEMENTS & GUIDE — nine new Engineering achievements; two new Guide chapters (The Fabricator & gear · The Ascent).'],
  ],
  ['⚖ Balancing', [
-  '🌈 THE RING SPECTRUM — rarity now expands with the rings: finds near home catalogue up to Legendary, the home galaxy up to Mythic, and each region beyond opens one more band until the Deep Field frees the summit grades. Distance is rarity, the same law as danger. Your bred bloodlines, guardians and Paragons are beyond the cap — and nothing you already catalogued ever downgrades.',
-  '🌈 Worlds and stars obey the same ladder on NEW expeditions — spectral designations near home top out where the ring does, and with them the spoils, veins and reserves that scale on a world&#8217;s tier. The riches, like the legends, live outward. Existing expeditions keep every designation their cards ever showed.',
-  '💚 MEDICINE NEVER KILLS — the wave-off law reaches the dinner plate: a toxic meal can gut you to 1 HP, but eating flora can no longer end the expedition. (Your beasts can still die of a bad meal — a beast has a keeper; you are the keeper.) The 700-player synthetic panel found the heal button was the #1 cause of death; that contradiction is gone.',
-  '🛠 Grail recipes now name their exotic&#8217;s source biome right in the cost line — Neodymium reads &#8220;Geode worlds&#8221;, Prismatium &#8220;Magma seas&#8221;. The ladder is only climbable if the map to the next rung is readable.'],
+  '🌈 THE RING SPECTRUM — find rarity caps expand with the rings: up to Legendary near home, Mythic in the home galaxy, one more band per region out, summit grades in the Deep Field. Bred bloodlines, guardians, and Paragons are exempt; existing catalogue entries never downgrade.',
+  '🌈 WORLDS & STARS — the same ladder applies to worlds and stars on new expeditions: spectral designations cap by ring, along with the spoils, veins, and reserves that scale on world tier. Existing expeditions keep every shown designation.',
+  '💚 MEDICINE NEVER KILLS — eating flora can reduce the explorer to 1 HP but can no longer end the expedition (beasts can still die of a bad meal — they have a keeper; you are the keeper). The 700-player synthetic panel found the heal button was the top cause of death.',
+  '🛠 GRAIL RECIPE SOURCES — grail recipes name their exotic&#8217;s source biome in the cost line (Neodymium reads &#8220;Geode worlds&#8221;, Prismatium &#8220;Magma seas&#8221;).'],
  ],
  ['🖱 UI Enhancements', [
-  'The landing view is called <b>Planetside</b> now, and it&#8217;s a pop-up card floating over the game with its ✕ on the frame — it no longer reads as a separate full screen.',
-  'Duels grew a ⏭ Skip button — let the chronicle play, or jump straight to the outcome.',
-  'Compendium shelves speak one language now — Land · Aerial · Aquatic · Amphibious · Cave · Extremophile Fauna (gas-giant floaters shelve under Aerial; each card still names its precise realm).',
-  'Survey cards stay beside their world — pan, zoom or let the orbit drift, the card rides along instead of stranding across the screen.'],
+  'PLANETSIDE — the landing view is renamed <b>Planetside</b> and is now a pop-up card over the game with its ✕ on the frame, not a separate full screen.',
+  'DUEL SKIP — duels gain a ⏭ Skip button to jump straight to the outcome.',
+  'COMPENDIUM SHELVES — unified naming: Land · Aerial · Aquatic · Amphibious · Cave · Extremophile Fauna (gas-giant floaters shelve under Aerial; each card names its precise realm).',
+  'SURVEY CARD ANCHORING — cards stay beside their world through pan, zoom, and orbit drift.'],
  ],
  ['🐛 Bug Fixes', [
-  'Asteroids are actual rocks now — the belt and the outer icy ring draw shaded, irregular lumps instead of squares, in close-up and in the card thumb alike.',
-  'Tapping empty space closes the ? popover, like every other panel.',
-  'Field Training is a safe room again: every practice roll — feeding included, on any step — succeeds. A rig bug had the training meal poisoning the loaned beast every single time.'],
+  'ASTEROID SPRITES — belt and outer-ring asteroids draw as shaded irregular lumps instead of squares, in close-up and card thumbnails.',
+  'HELP POPOVER — tapping empty space closes the ? popover, matching every other panel.',
+  'TRAINING ROLLS — every practice roll succeeds, feeding included, on any step; a rig bug poisoned the loaned beast on every training meal.'],
  ],
 ]},
 {v:'1.3.10', title:'Kingdom Shelves', date:'July 2026', sections:[
  ['🖱 UI Enhancements', [
-  'The Compendium stopped blurring plants into animals. Filter chips — All · 🐾 Fauna · 🌿 Flora · 🍄 Fungi · 🦠 Microbes — sit above the shelves, and picking one lays that kingdom&#8217;s shelves open on their own. Every shelf header now wears its kingdom&#8217;s color, so the list reads at a glance even unfiltered.'],
+  'KINGDOM FILTERS — Compendium filter chips (All · 🐾 Fauna · 🌿 Flora · 🍄 Fungi · 🦠 Microbes) above the shelves; selecting one expands that kingdom&#8217;s shelves. Shelf headers are colored by kingdom for at-a-glance reading, filtered or not.'],
  ],
 ]},
 {v:'1.3.9', title:'Eyes on the Lesson', date:'July 2026', sections:[
  ['🐛 Bug Fixes', [
-  'During Field Training, tapping a world that isn&#8217;t part of the lesson now does nothing — before, a stray tap in the find-Earth step could lock another planet&#8217;s card and carry it through the rest of training. Stray taps also no longer dismiss the lesson&#8217;s own card.'],
+  'TRAINING TAP GUARD — during Field Training, tapping a world outside the lesson does nothing. Previously a stray tap in the find-Earth step could lock another planet&#8217;s card through the rest of training; stray taps also dismissed the lesson&#8217;s own card.'],
  ],
 ]},
 {v:'1.3.8', title:'The View Holds', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
-  'Landing never leaves space now. The camera holds at approach framing — the planet hanging in the black — while the landing view tells the ground&#8217;s story. The old flat close-up is gone from the game entirely: mining, the census, samples and first contact all work right from orbit, exactly as before.',
-  'The Landing vista button now works on any world you&#8217;ve stood on, even after a reload — it rebuilds the view fresh if this session hasn&#8217;t seen it yet.'],
+  'ORBITAL LANDING — landing no longer leaves space: the camera holds at approach framing while the landing view opens. The flat ground close-up is removed entirely; mining, census, samples, and first contact all work from orbit as before.',
+  'VISTA REBUILD — the Landing vista button works on any previously visited world, including after a reload; the view is rebuilt if the session has not drawn it yet.'],
  ],
  ['🖱 UI Enhancements', [
-  'The landing view&#8217;s ✕ shows everywhere now, training included, and the ? popover follows the one-panel rule — no more settings peeking out from underneath it.'],
+  'LANDING VIEW CLOSE — the ✕ shows everywhere, training included; the ? popover follows the one-panel rule (no more settings visible beneath it).'],
  ],
 ]},
 {v:'1.3.7', title:'One Lesson at a Time', date:'July 2026', sections:[
  ['🐛 Bug Fixes', [
-  'Field Training now only answers the lesson. The survey card&#8217;s other buttons — Land included — went quiet during lessons that aren&#8217;t about them, and the specimen card&#8217;s verbs follow the same rule (the feeding lesson can&#8217;t wander into a live breeding roll). Folding rows and closing cards stay free.',
-  'The landing view floats in dark space now — the extreme ground close-up no longer shows through behind it.'],
+  'LESSON INPUT SCOPE — Field Training answers only the active lesson: unrelated survey-card buttons (Land included) and specimen-card verbs are disabled (the feeding lesson cannot trigger a live breeding roll); folding rows and closing cards stay enabled.',
+  'LANDING VIEW BACKDROP — the landing view floats over dark space; the extreme ground close-up no longer renders behind it.'],
  ],
 ]},
 {v:'1.3.6', title:'Quiet Skies', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
-  'A Star charts setting joins Graphics — orbit paths, the habitable zone and chart labels in system view. It ships off, so the sky reads as a universe instead of a diagram; flip it on when you want the astronomy.'],
+  'STAR CHARTS SETTING — new Graphics toggle for orbit paths, the habitable zone, and chart labels in system view. Ships off; enable it for the astronomy overlay.'],
  ],
  ['🖱 UI Enhancements', [
-  'Field Training keeps one voice now: while a lesson is up, sweeping the cursor around no longer pops survey glances over the guidance — only the card the lesson is about (finding Earth still lets Earth glance).',
-  'Hover cards now live only at system scale, where hovering means inspecting — sweeping the cursor across a galaxy no longer strobes every star&#8217;s card. Tapping still opens anything, anywhere.',
-  'Zooming into a landed world stops before the ground smears into stripes — there was nothing to see closer anyway.'],
+  'TRAINING HOVER QUIET — while a lesson is up, cursor sweeps no longer pop survey glances over the guidance; only the lesson&#8217;s target card shows (Earth still glances in find-Earth).',
+  'HOVER SCOPE — hover cards appear only at system scale; sweeping across a galaxy no longer strobes star cards. Tap still opens anything, anywhere.',
+  'ZOOM CLAMP — zoom into a landed world stops before the ground texture smears into stripes.'],
  ],
  ['🐛 Bug Fixes', [
-  'Training rolls cannot fail anymore. A training breed could lose the roll, eat both parents and strand the lesson — every rigged roll now beats any odds.',
-  'Earth no longer introduces itself as a savanna world. Home keeps its true card.'],
+  'RIGGED ROLLS — training rolls can no longer fail; a training breed could lose the roll, consume both parents, and strand the lesson. Rigged rolls now beat any odds.',
+  'EARTH BIOME — Earth no longer introduces itself as a savanna world; home keeps its true card.'],
  ],
 ]},
 {v:'1.3.5', title:'Soft Landings', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
-  'Every world now wears a biome. Swamp worlds, coral shallows, glass deserts, magma seas, carbon worlds, storm-eye giants — around thirty-five kinds in all, written on the survey card and painted into the landing view. The rare ones announce themselves in violet.',
-  'Landing is a real decision now. Every world sits on a success ladder — a meadow world is a formality, a magma sea is a one-in-ten dive — and the odds are shown before you commit. A failed descent bounces you back to orbit with a scrape, never worse, and every attempt teaches the approach: your next try on that world is better. Worlds you&#8217;ve stood on are yours forever — return landings never ask.',
-  'Diving into an unvisited world by hand now stops at approach altitude and asks before you commit. The Land button on a survey card skips the question — pressing it is the answer.',
-  'Gas giants finally have somewhere to land: the high cloud deck. Storm bands to the horizon, the great spot if the card carries one, your ring overhead, lightning in the deeps, and drifting aerial life where the card grants it.',
-  'The weather got teeth. Tornadoes on the horizon, hurricane walls at sea, sand walls rolling over the dunes, ice storms, erupting cryogeysers, acid rain that dies mid-air over Venus-likes, volcanic lightning, fire whirls, iron rain on ember giants — all called out on the surface readout, in the landing view, and on the descent ask, so you can see the storm from orbit and dare it anyway.',
-  'Life turned up where it has no business being. A thin slice of hostile worlds — molten, frozen, crushing, airless-adjacent — carries actual creatures now, not just microbes. The orbital glance hints at them in violet: impossible biosignatures. The hardest landings hide the strangest finds.',
-  'Some worlds keep leviathans. When a world&#8217;s own roster carries a titanic creature, you may catch it breaking the horizon at full scale. The card always said titanic; now the ground shakes like it.',
-  'Abyssal ocean worlds take the landing view beneath the waves — dying shafts of light, glowing plankton, vent fire far below, and deep-sea hunters with lures where the card grants them.',
-  'The sea grows things now. Ocean worlds gained kelp towers, seagrass meadows, reef-builders and sargassum rafts; aerial-life worlds gained drifting veils. Extremophile creatures come with their own ways of living — vent-clingers, magma-swimmers, storm-riders, winged hunters.'],
+  'BIOMES — every world now carries a biome (~35 kinds: swamp worlds, coral shallows, glass deserts, magma seas, carbon worlds, storm-eye giants, more), written on the survey card and painted into the landing view. Rare biomes are flagged in violet.',
+  'LANDING ODDS — every world sits on a success ladder shown before commit (a meadow world near-certain, a magma sea ~1 in 10). A failed descent bounces to orbit with a scrape, never worse; each attempt improves the next try on that world. Visited worlds are permanent — return landings never ask.',
+  'DESCENT CONFIRM — manual dives into an unvisited world stop at approach altitude and ask first; the survey card&#8217;s Land button skips the ask.',
+  'GAS GIANT LANDINGS — landing site is the high cloud deck: storm bands, the great spot when the card carries one, rings overhead, deep lightning, and drifting aerial life where the card grants it.',
+  'WEATHER EVENTS — tornadoes, hurricane walls at sea, sand walls, ice storms, erupting cryogeysers, acid rain that evaporates mid-air over Venus-likes, volcanic lightning, fire whirls, iron rain on ember giants. Shown on the surface readout, in the landing view, and on the descent ask.',
+  'EXTREMOPHILE LIFE — a thin slice of hostile worlds (molten, frozen, crushing, airless-adjacent) carries real creatures beyond microbes; the orbital glance flags them in violet as impossible biosignatures.',
+  'LEVIATHAN SIGHTINGS — worlds whose roster includes a titanic creature can render it at full scale on the landing-view horizon.',
+  'ABYSSAL LANDINGS — abyssal ocean worlds render underwater: light shafts, glowing plankton, distant vent fire, and lure-bearing deep hunters where the card grants them.',
+  'MARINE & EXTREMOPHILE FLORA — ocean worlds gain kelp towers, seagrass meadows, reef-builders, and sargassum rafts; aerial-life worlds gain drifting veils; extremophile creatures get habitat behaviors (vent-clingers, magma-swimmers, storm-riders, winged hunters).'],
  ],
  ['🖱 UI Enhancements', [
-  'One panel at a time. Opening the Atlas closes the Compendium, opening Charters closes the Atlas — on phone and desktop alike — and every panel wears a corner ✕. Tapping empty space closes whatever&#8217;s open. Duels, reveals and dialogs are safe: a stray tap never eats a fight.',
-  'The landing view has a ✕ too, and a quick tap right after reopening it can no longer strand it open.',
-  'Orbit matches the ground now: carbon worlds look graphite-dark from space, obsidian worlds near-black, magma seas glow warm, blue-ice worlds run cold, ember giants burn sullen red.'],
+  'ONE PANEL RULE — opening a panel closes the previous one, on phone and desktop alike; every panel carries a corner ✕; tapping empty space closes the open panel. Duels, reveals, and dialogs are exempt from stray-tap close.',
+  'LANDING VIEW CLOSE — the landing view carries a ✕; a quick tap right after reopening can no longer strand it open.',
+  'ORBIT COLOR MATCH — orbital art matches the biome: carbon worlds graphite-dark, obsidian worlds near-black, magma seas glowing warm, blue-ice worlds cold, ember giants red.'],
  ],
  ['⚖ Balancing', [
-  'An active storm makes any landing a little harder — five points, never enough to trouble a friendly world.',
-  'A new weekly charter, Down the hard way, pays 35 ☄ for landing on a gas giant, a hothouse or a molten world. Adding it reshuffles the weekly board once at the next rollover.'],
+  'STORM MODIFIER — an active storm adds 5 points of landing difficulty; never enough to trouble a friendly world.',
+  'NEW WEEKLY CHARTER — Down the hard way pays 35 ☄ for landing on a gas giant, hothouse, or molten world; adding it reshuffles the weekly board once at the next rollover.'],
  ],
  ['🐛 Bug Fixes', [
-  'The little dashes around supernova remnants and the drawn circles around cosmic deaths are gone — everything that dies in space dies as a cloud now.',
-  'Gas giant surfaces no longer claim to be airless with no weather. They have rather a lot of both.'],
+  'REMNANT RENDERING — dashes around supernova remnants and drawn circles around cosmic deaths removed; everything that dies in space renders as a cloud.',
+  'GAS GIANT READOUT — gas giant surfaces no longer report airless with no weather.'],
  ],
  ['🔧 Under the Hood', [
-  'The galaxy view stopped allocating gradients every frame for remnants and mergers — they&#8217;re baked once now, which is kinder to phone batteries.',
-  'Wave-off progress on hard worlds is saved with the expedition, so a reload never steals a climb.'],
+  'GALAXY RENDER — remnant and merger gradients are baked once instead of allocated every frame; lower battery draw on phones.',
+  'WAVE-OFF PERSISTENCE — wave-off progress on hard worlds saves with the expedition; a reload keeps the climb.'],
  ],
 ]},
 {v:'1.3', title:'The HD Frontier', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
-  'Landing on a world now opens a painted view of where you&#8217;re standing. Everything in it comes from the survey card: the terrain, the weather, the time of day, who lives there, and what&#8217;s grazing nearby. Tap the card&#8217;s Landing vista button any time to look again.',
-  'Worlds look different from each other now. The horizon, the sun, the rivers and the plants are all rolled per world, and plant life isn&#8217;t always green — you&#8217;ll run into golden, copper and violet forests if you travel enough. Some landings are stranger still: rings across the sky, a huge low moon, shores that glow in the dark.',
-  'New creature portraits. Compendium art now matches what the card says — a tentacled creature has tentacles, an armored one has plates, an eyeless one has no eyes. Apex Guardians get a molten-gold aura and Paragons a silver-teal one.',
-  'Weather moves on. Rain showers pass and dust storms blow through instead of running forever; between spells the readout says clear skies. Snow stays on the ground in cold country either way.',
+  'LANDING VISTAS — landing opens a painted surface view derived from the survey card: terrain, weather, time of day, inhabitants, and nearby fauna. The card&#8217;s Landing vista button reopens it anytime.',
+  'PER-WORLD VARIATION — horizon, sun, rivers, and plants roll per world; plant palettes include golden, copper, and violet forests. Rare features: sky-spanning rings, a huge low moon, glowing shores.',
+  'CREATURE PORTRAITS — Compendium art now matches card traits: tentacled creatures have tentacles, armored ones plates, eyeless ones no eyes. Apex Guardians get a molten-gold aura; Paragons a silver-teal one.',
+  'WEATHER CYCLES — rain showers and dust storms pass instead of running forever; the readout reports clear skies between spells. Snow persists in cold country.',
  ]],
  ['🎨 UI Enhancements', [
-  'Stars in the galaxy view now glow in their real class colors, with halos, spikes on the giants and a faint twinkle on the brightest. Nebulae, dark clouds and supernova remnants got proper texture instead of flat circles.',
-  'Planet art matches the survey card now. Hot worlds show dried seas and salt flats, frozen worlds show ice, civilized worlds light up at night by era, ringed worlds show their rings on the card, moons get their true colors, and each system&#8217;s planets are lit by their own star.',
-  'Big finds celebrate properly. The reveal cinematic used to stop scaling at Mythic; it now goes all the way up. Summit-grade creatures show their foil in the Compendium list, and a caught Paragon&#8217;s Binder slot uses its real grade color. Silicon also finally got its own icon color.',
-  'Survey cards are easier to handle: a locked card has an <b>✕</b> to close it (tapping empty space still works), and you can <b>drag any open card by its header</b> — mouse or finger — to get it out of the way.',
+  'STAR RENDERING — galaxy-view stars glow in real class colors with halos, spikes on giants, and twinkle on the brightest; nebulae, dark clouds, and supernova remnants get texture instead of flat circles.',
+  'PLANET ART — art matches the survey card: dried seas and salt flats on hot worlds, ice on frozen worlds, era-based night lights on civilized worlds, rings on card thumbnails, true moon colors, per-star lighting in each system.',
+  'REVEAL SCALING — the reveal cinematic now scales past Mythic to the summit; summit creatures show foil in the Compendium list; a caught Paragon&#8217;s Binder slot uses its real grade color; Silicon gets its own icon color.',
+  'CARD HANDLING — locked cards carry an <b>✕</b> (tapping empty space still closes); <b>any open card drags by its header</b>, mouse or finger.',
  ]],
 ]},
 {v:'1.2.6', title:'Ink & Ember', date:'July 2026', sections:[
  ['🎨 UI Enhancements', [
-  'Calmer reading everywhere: bold now marks only things you can press or proper names — about a hundred stray emphasis words across cards, battles, training and these very notes have relaxed back into plain text. (In the brighter Text tones, gold marks interactive things.)',
-  'Battle text is color-coded, old-school MUD style. Your champion reads cyan, the foe ember. Damage is yellow, crits gold, misses dim, burns orange, mending green, lifesteal violet, thorns lime; a felled combatant falls in red. Victory prints gold, defeat red. Shared battle logs stay plain text.',
-  'Pop-ups and the bell tray use the same colors: red for harm, gold for milestones, green for gains. A world&#8217;s long-range glance tints its readings too (water cyan, life green, signals violet), the <b>Compendium</b> marks your Field Scout in cyan, and the <b>Star Atlas</b> and <b>Cosmic Events</b> follow suit.',
-  'A full grammar and clarity pass over every word in the game: stale button names corrected, the settings guide caught up with three tabs of reality, one wandering “Codex” sent home to the Prime Codex, and the First Contact <em>achievement</em> renamed First Specimen so the real first contact could keep its name.',
+  'EMPHASIS PASS — bold now marks only pressable items and proper names; ~100 stray emphasis words across cards, battles, training, and these notes reverted to plain text. In the brighter Text tones, gold marks interactive items.',
+  'BATTLE LOG COLORS — MUD-style coding: champion cyan, foe ember, damage yellow, crits gold, misses dim, burns orange, mending green, lifesteal violet, thorns lime, deaths red; victory prints gold, defeat red. Shared battle logs stay plain text.',
+  'SYSTEM COLOR LANGUAGE — pop-ups and the bell tray use red for harm, gold for milestones, green for gains; long-range glances tint readings (water cyan, life green, signals violet); the <b>Compendium</b> marks the Field Scout cyan; <b>Star Atlas</b> and <b>Cosmic Events</b> follow suit.',
+  'COPY PASS — full grammar and clarity pass: stale button names corrected, the settings guide updated to its three tabs, one stray “Codex” label returned to the Prime Codex, and the First Contact <em>achievement</em> renamed First Specimen (the real first contact keeps its name).',
  ]],
 ]},
 {v:'1.2.5', title:'First Contact', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
-  'Landing on an inhabited world now attempts first contact. Most receptions are warm and open the census on the spot; a wary one wounds you and keeps the census sealed until you land again. A named Field Scout takes the hit in your place. Conquered worlds skip all of this.',
-  'The Cargo hold is a real inventory now — a grid of item tiles, every element with its own icon: ingots for metals, shards for ices, flasks for gases, cut gems for the exotics. The <b>Research Bench</b> lives on its own tab, with the same icons in every recipe.',
+  'FIRST CONTACT — landing on an inhabited world attempts contact: warm receptions open the census on the spot; a wary one wounds you and seals the census until the next landing; a named Field Scout takes the hit instead. Conquered worlds skip contact.',
+  'CARGO GRID — the Cargo hold is a real inventory grid with per-element icons: ingots for metals, shards for ices, flasks for gases, cut gems for exotics. The <b>Research Bench</b> moves to its own tab with the same icons in every recipe.',
  ]],
  ['🎨 UI Enhancements', [
-  'One Land button, everywhere — every world&#8217;s card simply says <b>Land</b>. Tap to drop out of orbit and stand anywhere, anytime; what happens down there depends on the world. Zooming in by hand still works.',
+  'ONE LAND BUTTON — every world&#8217;s card shows a single <b>Land</b> button; the outcome depends on the world. Manual zoom-in still works.',
  ]],
  ['🐞 Bug Fixes', [
-  'Expanding a survey card&#8217;s Environment fold could push the card off the bottom of the screen with no way to scroll — the card now resizes and repositions the moment it unfolds.',
+  'CARD OVERFLOW — expanding a survey card&#8217;s Environment fold could push it off-screen with no scroll; the card now resizes and repositions on unfold.',
  ]],
 ]},
 {v:'1.2.1', title:'The Hunt Board', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
-  'Expedition Charters — a hunt board joins the left rail. New explorers receive five starter charters that teach the expedition&#8217;s trades in the order they chain — make planetfall, prospect a dead world, discover life, name a Field Scout, conquer a world — each paying ☄ Stardust on the spot. (Veterans: trades you&#8217;ve already proven are quietly marked complete.)',
-  'Once the trades are learned, the board turns weekly: three fresh charters every week, identical for every explorer in the universe. Compare boards with a friend — they match.',
+  'EXPEDITION CHARTERS — hunt board added to the left rail. New explorers receive five starter charters chaining the core trades in order — make planetfall, prospect a dead world, discover life, name a Field Scout, conquer a world — each paying ☄ Stardust on completion. Veterans&#8217; already-proven trades are marked complete.',
+  'WEEKLY BOARD — once the trades are learned, three fresh charters per week, identical for every explorer in the universe.',
  ]],
 ]},
 {v:'1.2', title:'The Discovery Arc', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
-  'You learn a world in three steps. A glance shows what a telescope sees — color class and long-range reads: atmosphere, water signatures, biosignatures, ⟁ signals (hover, on a computer; on a phone your tap goes straight to the survey). An orbital survey (tap) reads the environment and biosphere. And planetfall completes the picture: land on a world to run its ground survey.',
-  '<b>Land buttons</b> — unlanded worlds now carry one on their card: <b>Land — make contact</b> on civilized worlds, <b>Land to prospect</b> on dead ones. One press flies you down; zooming in by hand still works.',
-  'You can&#8217;t read a civilization from orbit — all you get is ⟁ signals. Land and make contact to see its tech era, calendar and population.',
-  'Prospecting takes boots on the ground — a dead world&#8217;s ⛏ Mine Deposits opens once you&#8217;ve landed on it. 🛰 Deep Scanners still read the veins from orbit.',
-  'Worlds you&#8217;ve stood on wear a Ground-surveyed mark — and every world you charted, settled or mined before this update counts as ground-surveyed already: nothing you knew is re-hidden.',
-  'Landing pays — your first footfall on any world collects field samples: a pinch of its elements and a few ☄ Stardust, richer on rarer worlds. Exploration now stocks the Research Bench all by itself.',
-  'Field Scouts — name one of your fauna the expedition&#8217;s scout (press <b>Scout</b> on its card) and it takes the hit when a bioscan turns hostile, through the same wounds-and-mending life every creature lives. A scout with nothing left is lost forever. Hunt tougher beasts to scan deadlier worlds.',
+  'THREE-STEP DISCOVERY — glance shows telescope reads (color class, atmosphere, water signatures, biosignatures, ⟁ signals; hover on desktop, tap goes straight to survey on phone); orbital survey (tap) reads environment and biosphere; planetfall runs the ground survey.',
+  'LAND BUTTONS — unlanded worlds carry one on their card: <b>Land — make contact</b> on civilized worlds, <b>Land to prospect</b> on dead ones. One press flies down; manual zoom-in still works.',
+  'CIVILIZATION READS — civilizations cannot be read from orbit (⟁ signals only); land and make contact to see tech era, calendar, and population.',
+  'PROSPECTING GATE — a dead world&#8217;s ⛏ Mine Deposits opens only after landing on it; 🛰 Deep Scanners still read veins from orbit.',
+  'GROUND-SURVEYED MARK — visited worlds carry a Ground-surveyed mark; every world charted, settled, or mined before this update counts as ground-surveyed (nothing known is re-hidden).',
+  'FIELD SAMPLES — first footfall on any world collects samples: a pinch of its elements plus a few ☄ Stardust, richer on rarer worlds.',
+  'FIELD SCOUTS — press <b>Scout</b> on a fauna card to name the expedition&#8217;s scout; it absorbs hostile bioscan hits through the standard wounds-and-mending system and is lost forever at zero. Tougher scouts enable deadlier worlds.',
  ]],
  ['🛠 Under the Hood', [
-  'A cool-down for hot phones: the star field is painted once instead of every frame, survey readouts stop recomputing sixty times a second, the card layout no longer thrashes, and phones render at a tuned resolution.',
+  'PHONE PERFORMANCE — star field painted once instead of every frame; survey readouts stop recomputing sixty times a second; card layout no longer thrashes; phones render at a tuned resolution.',
  ]],
  ['🎨 UI Enhancements', [
-  'Survey-card headings dropped their emoji and line up cleanly again; the fold rows now say <b>expand</b> / <b>close</b> instead of a tiny triangle.',
+  'SURVEY HEADINGS — heading emoji removed and alignment fixed; fold rows read <b>expand</b> / <b>close</b> instead of a small triangle.',
  ]],
  ['🐞 Bug Fixes', [
-  'Earth no longer offers <b>⛏ Mine Deposits</b> — it was the only living world in the universe you could strip-mine (a quirk of how home&#8217;s card is built). Dead worlds carry the elements; the home of humanity never did.',
+  'EARTH MINING — Earth no longer offers <b>⛏ Mine Deposits</b>; it was the only living world with a mining action (a quirk of how home&#8217;s card is built). Dead worlds carry the elements.',
  ]],
 ]},
 {v:'1.1.2', title:'Clear Signals', date:'July 2026', sections:[
  ['🎨 UI Enhancements', [
-  'Survey cards, condensed — a world&#8217;s card now leads with what matters: its actions up top, then its rarity, life and civilization. The full environmental survey (atmosphere, climate, water, gravity and more) folds behind a 🌍 chevron, and a civilization&#8217;s census (tech era, calendar, population) folds behind its headline. Open either once and cards stay open to your taste — the choice is remembered.',
-  'Card actions (Star Atlas, Conquer, Mine, Share) moved to the top of every survey card — no more scrolling to chart a world.',
-  'Scrollbars you can actually see — every scrolling panel (release notes, survey cards, the Guide, Compendium and more) now shows a visible thumb and a faint track, so it&#8217;s always clear there&#8217;s more below the fold. One explorer got stranded mid-training because the old scrollbar vanished into the void.',
-  'The Settings panel is a touch wider and its option pills can never poke past its right edge again, whatever font you&#8217;ve chosen.',
-  'The “What&#8217;s new” bulletin for a patch now carries its whole release line — 1.1.2 shows the 1.1.1 and 1.1 notes beneath it, so nobody lands on a patch note with no context.',
+  'SURVEY CARDS CONDENSED — actions on top, then rarity, life, and civilization; the environmental survey (atmosphere, climate, water, gravity, more) folds behind a 🌍 chevron, the census (tech era, calendar, population) behind its headline. Fold choices are remembered.',
+  'CARD ACTIONS — Star Atlas, Conquer, Mine, and Share moved to the top of every survey card.',
+  'VISIBLE SCROLLBARS — every scrolling panel (release notes, survey cards, Guide, Compendium, more) shows a visible thumb and a faint track.',
+  'SETTINGS WIDTH — the panel is wider and option pills can no longer overflow its right edge at any font.',
+  'BULLETIN CONTEXT — the “What&#8217;s new” bulletin carries its whole release line (1.1.2 shows the 1.1.1 and 1.1 notes beneath it).',
  ]],
 ]},
 {v:'1.1.1', title:'Signal & Polish', date:'July 2026', sections:[
  ['🎨 UI Enhancements', [
-  'Settings rows breathe — option pills keep a clean gap from their labels instead of crowding them (Font and Motion were touching).',
+  'SETTINGS SPACING — option pills keep a clean gap from their labels (Font and Motion were touching).',
  ]],
  ['🛠 Under the Hood', [
-  'The game now introduces itself as Celestial Frontier everywhere outside the game too — browser tab, link previews and search results. (The old “Cosmic Codex” page subtitle is retired; the Prime Codex keeps its name.)',
+  'EXTERNAL NAMING — browser tab, link previews, and search results now say Celestial Frontier; the old “Cosmic Codex” page subtitle is retired (the Prime Codex keeps its name).',
  ]],
 ]},
 {v:'1.1', title:'Field Reports', date:'July 2026', sections:[
  ['✨ New Features & Systems', [
-  'Core-loop sound effects: a soft sonar ping answers every survey tap, and a rushing whoosh carries hyperlane travel and planetfall.',
-  '<b>Sound volume slider</b> (Settings → Audio) — every effect now rides one master level; set it and the survey ping answers at exactly that loudness.',
-  '<b>Motion setting</b> (Settings → Graphics) — <b>Auto</b> honors your device&#8217;s reduce-motion preference (and keeps listening for it), or pick <b>Full</b> / <b>Reduced</b> yourself. Reduced stills the travel tunnel, screen shake, confetti and foil shimmer.',
-  '<b>Change your explorer name</b> anytime — Settings → Display → Explorer name, or the ✎ link atop your character sheet. Your record stays; only the name changes.',
+  'CORE SOUND EFFECTS — sonar ping on survey taps; whoosh on hyperlane travel and planetfall.',
+  'SOUND VOLUME SLIDER — Settings → Audio; one master level for every effect.',
+  'MOTION SETTING — Settings → Graphics: <b>Auto</b> honors the device&#8217;s reduce-motion preference (and keeps listening for it); <b>Full</b> / <b>Reduced</b> override. Reduced stills the travel tunnel, screen shake, confetti, and foil shimmer.',
+  'EXPLORER RENAME — Settings → Display → Explorer name, or the ✎ link atop the character sheet; the record persists, only the name changes.',
  ]],
  ['🎨 UI Enhancements', [
-  'Quieter Field Training — while training, pop-ups rest in the 🔔 tray (nothing is lost) and tooltips hold, so the guidance card is the one voice. Blocked scrolls now nudge the card instead of failing silently.',
-  'Survey-card labels are brighter and now scale with the A+ / A++ text sizes.',
-  'Desktop hint corrected: hovering previews a card — a click surveys it.',
-  'Bigger touch targets on phones — everything tappable in the sky and the small Atlas/Settings controls now offer a fingertip more grab, with nothing visibly changed.',
-  'Keyboard support throughout the panels — Settings, Compendium, Binder, Star Atlas and Guide entries can all be tabbed to and pressed with Enter or Space, with a visible focus ring.',
+  'QUIET TRAINING — during Field Training, pop-ups rest in the 🔔 tray (nothing lost) and tooltips hold; blocked scrolls nudge the guidance card instead of failing silently.',
+  'LABEL SCALING — survey-card labels brightened and now scale with the A+ / A++ text sizes.',
+  'DESKTOP HINT — corrected: hovering previews a card, a click surveys it.',
+  'TOUCH TARGETS — everything tappable in the sky and the small Atlas/Settings controls gained larger hit areas; no visual change.',
+  'KEYBOARD SUPPORT — Settings, Compendium, Binder, Star Atlas, and Guide entries are tabbable and activate with Enter or Space, with a visible focus ring.',
  ]],
  ['🚀 Gameplay', [
-  'Landing assist — when a planet fills the view but sits off-center, keep zooming: the camera glides the rest of the way and lands instead of silently maxing out. It only ever answers that deliberate zoom-in — panning, pinching and moon-gazing are never hijacked.',
+  'LANDING ASSIST — zooming into a view-filling, off-center planet glides the camera the rest of the way and lands instead of silently maxing out; only deliberate zoom-in triggers it (panning, pinching, and moon-gazing are never hijacked).',
  ]],
  ['🐞 Bug Fixes', [
-  'Tiny moons no longer steal taps aimed at their planet — “tap Earth” now lands on Earth. A moon’s tap target now matches what you can actually see, and the generous grab returns once you’re close; planet tap targets grew a touch, too.',
-  'No more phantom Rank Up during Field Training — the sandbox promotion was quietly returned with the practice cache, so the fanfare now waits for the real thing.',
-  'The rename dialog can be cancelled (Esc or Cancel) instead of demanding a name.',
+  'MOON TAP TARGETS — tiny moons no longer steal taps aimed at their planet (“tap Earth” lands on Earth); a moon’s tap target matches its visible size, the generous grab returns up close, and planet targets grew slightly.',
+  'TRAINING RANK UP — the sandbox promotion is returned with the practice cache; the Rank Up fanfare waits for the real one.',
+  'RENAME DIALOG — can be cancelled with Esc or Cancel instead of demanding a name.',
  ]],
  ['🛠 Under the Hood', [
-  'The welcome bulletin is pinned to the shipped version’s notes, so a fresh expedition always reads the game overview — never a work-in-progress changelog.',
+  'WELCOME BULLETIN — pinned to the shipped version’s notes, so a fresh expedition always reads the game overview, never a work-in-progress changelog.',
  ]],
 ]},
 {v:'1.0', title:'The Frontier Opens', date:'June 2026', sections:[
  ['🌌 An Infinite, Shared Universe', [
-  'A deterministic procedural cosmos — every galaxy, star and world generated from seeds, identical for every explorer, fully offline, no account needed. Four seamless scales: universe → galaxy → star system → planet surface.',
-  'Hyperlane travel with real distance — far jumps take longer, and researched drives cut travel times way down. The tunnel takes on your destination’s light; tap to skip.',
-  'Survey cards for everything: worlds, stars, black holes, wormholes, supernovae, the CMB — and spectral designations that wear each object’s rarity as color.',
-  'Frontier regions — your charter begins at the Solar Reach and expands with every Signature claimed: the Local Cluster, the Near Field, the Deep Field, the Outer Dark, and finally the Frontier. Farther regions field tougher defenders and stranger life.',
-  'Cosmic events on every timescale — somewhere a star is always dying, and rarer spectacles cycle by the hour, week, month and year. Every explorer sees the same event at the same moment; the 📜 Witness Log remembers the skies you saw.',
+  'DETERMINISTIC COSMOS — every galaxy, star, and world generated from seeds, identical for every explorer, fully offline, no account needed. Four seamless scales: universe → galaxy → star system → planet surface.',
+  'HYPERLANE TRAVEL — jump time scales with distance; researched drives cut it sharply. The tunnel takes on the destination’s light; tap to skip.',
+  'SURVEY CARDS — for worlds, stars, black holes, wormholes, supernovae, and the CMB; spectral designations color-coded by rarity.',
+  'FRONTIER REGIONS — the charter begins at the Solar Reach and expands with each Signature claimed: Local Cluster, Near Field, Deep Field, Outer Dark, Frontier. Farther regions field tougher defenders and stranger life.',
+  'COSMIC EVENTS — events on every timescale, cycling by the hour, week, month, and year; identical for every explorer at the same moment; the 📜 Witness Log records them.',
  ]],
  ['🧭 The Explorer’s Tools', [
-  '<b>Star Atlas</b> bookmarks with favorites and a home marker; <b>search</b> that finds anything you’ve discovered or named and accepts pasted codes; the Traveler’s Beacon — a fresh shared destination every five minutes.',
-  'Share codes — CF1- codes land friends on your exact world; CFB- codes summon your exact creature for duels; 📸 discovery records turn Legendary+ finds into paste-anywhere keepsakes.',
-  'Field Training — every new expedition opens with a fully sandboxed tutorial: chart Earth, train with a loaned cache, feed, breed, duel, take a scratch and heal. Skippable for veterans; nothing lost in training follows you out.',
-  'A searchable <b>🧭 Guide to the Universe</b> covers every system in the game — tap ? anytime (the version line there opens these notes).',
+  'NAVIGATION TOOLS — <b>Star Atlas</b> bookmarks with favorites and a home marker; <b>search</b> over everything discovered or named, accepting pasted codes; the Traveler’s Beacon posts a shared destination every five minutes.',
+  'SHARE CODES — CF1- codes land friends on your exact world; CFB- codes summon your exact creature for duels; 📸 discovery records export Legendary+ finds as paste-anywhere keepsakes.',
+  'FIELD TRAINING — fully sandboxed tutorial for every new expedition: chart Earth, train with a loaned cache, feed, breed, duel, take a scratch, heal. Skippable for veterans; nothing from training carries out.',
+  'THE GUIDE — searchable <b>🧭 Guide to the Universe</b> covering every system; open with ? anytime (its version line opens these notes).',
  ]],
  ['🧬 Life & the Compendium', [
-  'Catalogue life across four kingdoms and sixteen realms, drawn by a painterly portrait engine that stages every creature in the habitat where you found it.',
-  'A 15-grade rarity ladder — Common through the deep spectrum to the summit: Empyrean, Eternal, Omnipotent. Foil frames at the top; no creature’s grade ever falls.',
-  '<b>Breed</b> hybrids (both parents consumed!), <b>feed</b> for permanent growth and medicine — and mind the poison: rarer flora bite deeper, and only a spent beast dies of it.',
-  '👑 Apex Guardians — named one-of-a-kind summit titans ruling rare worlds, the same rulers for every explorer. Defeat one in conquest and it joins your Compendium.',
-  '🜲 The Fifty Paragons — legendary deep-spectrum creatures on fixed worlds, silhouettes in your Binder until found. Share the coordinates; your friend hunts the same legend.',
-  'A living collection — your Compendium interbreeds and evolves on its own as the cosmic clock ticks, and worlds re-roll their rosters as the universe ages. Sapience tiers run from Instinctive to fully Sapient; whole worlds host civilizations from stone-age to starfaring.',
+  'THE COMPENDIUM — catalogue life across four kingdoms and sixteen realms; a painterly portrait engine stages each creature in the habitat where it was found.',
+  'RARITY LADDER — 15 grades, Common through the deep spectrum to the summit: Empyrean, Eternal, Omnipotent. Foil frames at the top; no grade ever falls.',
+  'BREEDING & FEEDING — <b>Breed</b> hybrids (both parents consumed); <b>feed</b> for permanent growth and medicine; rarer flora poison deeper, and only a spent beast dies of it.',
+  '👑 APEX GUARDIANS — named one-of-a-kind summit titans ruling rare worlds, the same rulers for every explorer; defeating one in conquest adds it to the Compendium.',
+  '🜲 THE FIFTY PARAGONS — legendary deep-spectrum creatures on fixed worlds, shown as Binder silhouettes until found; shared coordinates point every explorer at the same legend.',
+  'LIVING COLLECTION — the Compendium interbreeds and evolves on the cosmic clock; worlds re-roll rosters as the universe ages. Sapience tiers run Instinctive to fully Sapient; worlds host civilizations from stone-age to starfaring.',
  ]],
  ['⚔ Battle', [
-  'Classes, XP & levels — every beast is born to one of 180+ classes (Warrior to Worldbreaker; the legendary ones live at the summit) with innate always-on arts. Power comes from winning — duels, conquests, guardians. Levels unlock more arts; stats never inflate on their own.',
-  'An ability matrix of hundreds of arts (“Fire Reckoning III”), every verb balanced across thousands of simulated duels. Hybrids inherit their other parent’s archetype; guardians fight with Sovereign arts.',
-  'The Chronicle — duels are narrated blow-by-blow like a tabletop session: initiative, named arts, executes, thorn recoils, burn ticks, death lines — closing with a statistics ledger and a shareable battle log.',
-  'Conquest — champion worlds yourself or send a beast; settled worlds fly your flag, scan safely and pay Stardust. World fields make defenders fight in their element.',
-  'Wounds persist — conquest scars and resented meals leave a beast Bruised, Injured or Critical, fighting below its strength until mended. Feeding is medicine: loved flavours mend most, rarer flora mend deeper — and poison harder. Hostile bioscans cost you HP too, and at zero the expedition ends.',
+  'CLASSES & LEVELS — every beast is born to one of 180+ classes (Warrior to Worldbreaker; legendary classes at the summit) with innate always-on arts. XP only from wins — duels, conquests, guardians; levels unlock more arts; stats never inflate on their own.',
+  'ABILITY MATRIX — hundreds of arts (“Fire Reckoning III”) balanced across thousands of simulated duels; hybrids inherit the other parent’s archetype; guardians fight with Sovereign arts.',
+  'THE CHRONICLE — duels narrated blow-by-blow: initiative, named arts, executes, thorn recoils, burn ticks, death lines; closes with a statistics ledger and a shareable battle log.',
+  'CONQUEST — champion a world yourself or send a beast; settled worlds fly your flag, scan safely, and pay Stardust; world fields let defenders fight in their element.',
+  'PERSISTENT WOUNDS — conquest scars and resented meals leave a beast Bruised, Injured, or Critical, fighting below strength until mended; feeding is medicine (loved flavours mend most, rarer flora mend deeper — and poison harder); hostile bioscans cost explorer HP, and zero HP ends the expedition.',
  ]],
  ['🛠 Progression', [
-  '<b>The Prime Codex</b> — nine Signatures to finish the Pathfinders’ unfinished master survey and reach the Celestial Frontier. Each carries their field notes; the Prism Signature is the discovery they died short of. Multiple endings.',
-  'Mining & Research — dead worlds carry the elements: stock your 🧰 Cargo and spend it at the bench — scanners, hull, lab, and the drive ladder (Fusion → Antimatter → Warp Fold).',
-  '<b>The Binder</b> — you cannot collect individuals out of infinity, so collect types: fixed pages identical for every explorer, claimable Sets with Stardust bounties.',
-  'Ten explorer ranks with unlockable nameplate colors (foil at Eternal Frontier), dozens of achievements, the Star Atlas, the Traveler’s Beacon, cosmic events with a 📜 Witness Log, 📸 discovery records, and share codes for worlds and creatures alike.',
+  'THE PRIME CODEX — nine Signatures completing the Pathfinders’ master survey toward the Celestial Frontier; each carries their field notes; the Prism Signature is the discovery they died short of; multiple endings.',
+  'MINING & RESEARCH — dead worlds carry the elements; stock the 🧰 Cargo and spend at the bench: scanners, hull, lab, and the drive ladder (Fusion → Antimatter → Warp Fold).',
+  'THE BINDER — collect types, not individuals: fixed pages identical for every explorer, with claimable Sets paying Stardust bounties.',
+  'RANKS & RECORDS — ten explorer ranks with unlockable nameplate colors (foil at Eternal Frontier), dozens of achievements, the Star Atlas, the Traveler’s Beacon, cosmic events with a 📜 Witness Log, 📸 discovery records, and share codes for worlds and creatures alike.',
  ]],
  ['⚙ The Craft', [
-  'One file, offline-capable, mobile-first. Deterministic to the byte — the same universe on every device, verified by a 50-probe fingerprint and a full headless test fleet on every build.',
-  'A proper options screen — <b>Display / Graphics / Audio</b> tabs covering text size, tone, font, tooltips, effects, shake, sound and notifications, all persistent. Tap the version under <b>?</b> for these notes anytime. Your save lives in this browser only; back up favorites as ⇪ creature codes.',
+  'PLATFORM — one file, offline-capable, mobile-first; deterministic to the byte — the same universe on every device, verified by a 50-probe fingerprint and a full headless test fleet on every build.',
+  'OPTIONS — <b>Display / Graphics / Audio</b> tabs: text size, tone, font, tooltips, effects, shake, sound, notifications; all persistent. The version line under <b>?</b> opens these notes. Saves are browser-local; back up favorites as ⇪ creature codes.',
  ]],
 ]},
 ];
@@ -16213,30 +16221,8 @@ function renderStats(){
     '<div class="srow"><span class="k">Expedition score</span><span>'+r.score+(r.next?' / '+r.next[0]+' → '+r.next[1]:' · max rank')+'</span></div>'+
     '<div class="bar" style="margin-bottom:9px"><i style="width:'+pct.toFixed(0)+'%"></i></div>';
   html+=statBlockHTML();
-  const _statBody=
-    '<div class="srow"><span class="k">Living worlds surveyed</span><span>'+stats.surveys+'</span></div>'+
-    '<div class="srow"><span class="k">Galaxies explored</span><span>'+galSeen.size+'</span></div>'+
-    '<div class="srow"><span class="k">Worlds landed on</span><span>'+surfSeen.size+'</span></div>'+
-    '<div class="srow"><span class="k">Worlds settled</span><span>'+conquered.size+'</span></div>'+
-    '<div class="srow"><span class="k">Species catalogued</span><span>'+codex.size+'</span></div>'+
-    '<div class="srow"><span class="k">Hybrids bred \u00b7 deepest line</span><span>'+stats.hybrids+' \u00b7 gen '+stats.maxGen+'</span></div>'+
-    '<div class="srow"><span class="k">Breedings won / tried</span><span>'+(stats.breedwins||0)+' / '+(stats.breeds||0)+'</span></div>'+
-    '<div class="srow"><span class="k">Beasts fed</span><span>'+(stats.feeds||0)+'</span></div>'+
-    '<div class="srow"><span class="k">Duels fought / won</span><span>'+stats.duels+' / '+stats.duelwins+'</span></div>'+
-    '<div class="srow"><span class="k">Bioscan close calls</span><span>'+(stats.scanhits||0)+'</span></div>'+
-    '<div class="srow"><span class="k">Charters completed</span><span>'+(stats.charters||0)+'</span></div>'+
-    '<div class="srow"><span class="k">Beacon pilgrimages</span><span>'+stats.anomalies+'</span></div>'+
-    '<div class="srow"><span class="k">Cosmic events witnessed</span><span>'+stats.events+'</span></div>'+
-    '<div class="srow"><span class="k">Stardust (breed odds +'+Math.round(stardustBonus()*100)+'%)</span><span>'+essence+'</span></div>'+
-    '<div class="srow"><span class="k">Stardust harvested</span><span>'+(stats.harvests||0)+'</span></div>'+
-    '<div class="srow"><span class="k">Codes shared / followed</span><span>'+stats.shares+' / '+stats.jumps+'</span></div>'+
-    (rarest?'<div class="srow"><span class="k">Rarest find</span><span style="color:'+rarest.grade.hex+'">'+rarest.grade.name+' '+(rarest.grade.star||'')+' '+rarest.name+'</span></div>':'')+
-    /* the summit is chased, not checklisted: the top of the ladder is a statistic, not an achievement */
-    (stats.best>0?'<div class="srow"><span class="k">Highest grade ever reached</span><span class="gbadge'+(stats.best>=12?' irid':'')+'" style="color:'+GRADE_TIERS[Math.min(stats.best,TIER_MAX)].hex+'">'+GRADE_TIERS[Math.min(stats.best,TIER_MAX)].name+'</span></div>':'')+
-    '<div class="srow"><span class="k">Apex Guardians felled</span><span>'+(stats.guardians||0)+'</span></div>';
-  html+='<div class="agrp'+(_agOpen.has('__stats')?' open':'')+'" data-ag="__stats">'+
-    '<div class="aghead"><span>Statistics</span><span class="cnt"></span><span class="wchev"></span></div>'+
-    '<div class="agbody">'+_statBody+'</div></div>';
+  /* v1.5.2c (Dakk): the Statistics fold moved to the 🏆 Records board —
+     the sheet is the mirror; the ledger lives in the trophy room */
   /* v1.5.2 (Dakk): the character sheet is YOU, nothing else — rank, battle
      stats, statistics, and the nameplate fold. The rarity ladder and every
      achievement shelf moved OUT to the 🏆 Records board (right rail). */
@@ -16269,6 +16255,34 @@ function renderRecords(){
     const n=tierHave[T.t];
     return '<div class="tier" style="border-color:'+T.hex+(n?'':'44')+';color:'+T.hex+(n?'':'66')+'"><div class="c">'+n+'</div>'+T.name+'</div>';
   }).join('')+'</div>';
+  /* v1.5.2c (Dakk): the Statistics ledger lives HERE now — the trophy
+     room keeps the numbers; the character sheet keeps the mirror */
+  let _rar=null;
+  for(const e of codex.values()) if(e.grade && (!_rar || e.grade.tier>_rar.grade.tier)) _rar=e;
+  const _statBody=
+    '<div class="srow"><span class="k">Living worlds surveyed</span><span>'+stats.surveys+'</span></div>'+
+    '<div class="srow"><span class="k">Galaxies explored</span><span>'+galSeen.size+'</span></div>'+
+    '<div class="srow"><span class="k">Worlds landed on</span><span>'+surfSeen.size+'</span></div>'+
+    '<div class="srow"><span class="k">Worlds settled</span><span>'+conquered.size+'</span></div>'+
+    '<div class="srow"><span class="k">Species catalogued</span><span>'+codex.size+'</span></div>'+
+    '<div class="srow"><span class="k">Hybrids bred / deepest line</span><span>'+stats.hybrids+' / gen '+stats.maxGen+'</span></div>'+
+    '<div class="srow"><span class="k">Breedings won / tried</span><span>'+(stats.breedwins||0)+' / '+(stats.breeds||0)+'</span></div>'+
+    '<div class="srow"><span class="k">Beasts fed</span><span>'+(stats.feeds||0)+'</span></div>'+
+    '<div class="srow"><span class="k">Duels fought / won</span><span>'+stats.duels+' / '+stats.duelwins+'</span></div>'+
+    '<div class="srow"><span class="k">Bioscan close calls</span><span>'+(stats.scanhits||0)+'</span></div>'+
+    '<div class="srow"><span class="k">Charters completed</span><span>'+(stats.charters||0)+'</span></div>'+
+    '<div class="srow"><span class="k">First arrivals</span><span>'+(stats.arrivals||0)+'</span></div>'+
+    '<div class="srow"><span class="k">Beacon pilgrimages</span><span>'+stats.anomalies+'</span></div>'+
+    '<div class="srow"><span class="k">Cosmic events witnessed</span><span>'+stats.events+'</span></div>'+
+    '<div class="srow"><span class="k">Stardust (breed odds +'+Math.round(stardustBonus()*100)+'%)</span><span>'+essence+'</span></div>'+
+    '<div class="srow"><span class="k">Stardust harvested</span><span>'+(stats.harvests||0)+'</span></div>'+
+    '<div class="srow"><span class="k">Codes shared / followed</span><span>'+stats.shares+' / '+stats.jumps+'</span></div>'+
+    (_rar?'<div class="srow"><span class="k">Rarest find</span><span style="color:'+_rar.grade.hex+'">'+_rar.grade.name+' '+(_rar.grade.star||'')+' '+_rar.name+'</span></div>':'')+
+    (stats.best>0?'<div class="srow"><span class="k">Highest grade ever reached</span><span class="gbadge'+(stats.best>=12?' irid':'')+'" style="color:'+GRADE_TIERS[Math.min(stats.best,TIER_MAX)].hex+'">'+GRADE_TIERS[Math.min(stats.best,TIER_MAX)].name+'</span></div>':'')+
+    '<div class="srow"><span class="k">Apex Guardians felled</span><span>'+(stats.guardians||0)+'</span></div>';
+  html+='<div class="agrp'+(_agOpen.has('__stats')?' open':'')+'" data-ag="__stats">'+
+    '<div class="aghead"><span>Statistics</span><span class="cnt"></span><span class="wchev"></span></div>'+
+    '<div class="agbody">'+_statBody+'</div></div>';
   const _achShown=ACH.filter(a=>!(EVENTS_DORMANT && a.cat==='Cosmic Events' && !unlocked.has(a.id)));
   html+='<h4 style="margin-top:12px">Achievements · '+unlocked.size+' / '+_achShown.length+'</h4>';
   const cats=[];
