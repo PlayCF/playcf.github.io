@@ -502,6 +502,10 @@
   #chpanel .ch .cr{margin-left:auto;font-size:10px;color:#ffd96a;white-space:nowrap}
   #chpanel .ch .cd{font-size:10.5px;color:var(--dim);line-height:1.5;margin-top:3px}
   #chpanel .ch .chk{color:#7fe6a0}
+  /* v1.5.2 accept-to-activate: the Accept pill wears the reward gold */
+  #chpanel .ch .cacc{margin-left:6px;font:700 9.5px var(--ui);letter-spacing:.09em;text-transform:uppercase;color:#1a1206;
+    background:#ffd96a;border-radius:8px;padding:2px 9px;cursor:pointer;white-space:nowrap}
+  #chpanel .ch .cacc:hover{background:#ffe79a}
   /* v1.4: the Ascent chapter rides pinned above the charter board */
   #chpanel .ascbox{border:1px solid rgba(127,208,255,0.35);border-radius:12px;padding:9px 9px 6px;margin:0 0 10px;
     background:linear-gradient(180deg,rgba(127,208,255,0.07),rgba(6,8,16,0.3));box-shadow:0 0 14px rgba(127,208,255,0.08)}
@@ -710,8 +714,11 @@
   #panel.grab .htxt{padding-right:22px}
   @media (pointer:coarse){ #panel .pxc{width:34px;height:34px;font-size:15px;top:3px;right:3px} }
   /* the panel-manager ✕ — one close language for every panel (v1.3.5) */
-  .pnx{position:absolute;top:6px;right:6px;width:26px;height:26px;border:0;border-radius:8px;
-    background:rgba(20,24,44,0.6);color:var(--dim);font:600 13px/26px system-ui,sans-serif;
+  /* v1.5.2b: sticky ✕ — seated first in the panel, floats right, and rides
+     the top edge while the content under it scrolls (Dakk: "the X is off") */
+  .pnx{position:sticky;top:2px;float:right;width:26px;height:26px;border:0;border-radius:8px;
+    margin:0 0 -26px 8px;
+    background:rgba(20,24,44,0.85);color:var(--dim);font:600 13px/26px system-ui,sans-serif;
     text-align:center;cursor:pointer;padding:0;z-index:6}
   .pnx:hover{color:var(--ink);background:rgba(150,162,210,0.14)}
   #tray .pnx,#setpanel .pnx{position:absolute}
@@ -807,31 +814,31 @@
   #cargobtn .n{color:#ffcf8a}
   /* cargo (v1.2.2): Inventory / Research Bench tabs; the inventory is a
      sandbox-style item grid — icon tiles with corner quantities */
-  #cargo .ctabs{display:flex;gap:5px;margin:2px 6px 9px}
-  #cargo .ctab{flex:1;text-align:center;padding:6px 0;border-radius:8px;cursor:pointer;
+  .cargoish .ctabs{display:flex;gap:5px;margin:2px 6px 9px}
+  .cargoish .ctab{flex:1;text-align:center;padding:6px 0;border-radius:8px;cursor:pointer;
     font:600 10px var(--ui);letter-spacing:.05em;color:var(--dim);
     background:rgba(150,162,210,0.07);border:1px solid var(--glass-brd)}
-  #cargo .ctab.on{color:#ffcf8a;border-color:rgba(255,207,138,0.6);background:rgba(255,207,138,0.08)}
-  #cargo .inv{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:6px;padding:2px 6px 8px}
-  #cargo .slot{position:relative;aspect-ratio:1;border:1px solid rgba(150,162,210,0.28);border-radius:9px;
+  .cargoish .ctab.on{color:#ffcf8a;border-color:rgba(255,207,138,0.6);background:rgba(255,207,138,0.08)}
+  .cargoish .inv{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:6px;padding:2px 6px 8px}
+  .cargoish .slot{position:relative;aspect-ratio:1;border:1px solid rgba(150,162,210,0.28);border-radius:9px;
     background:radial-gradient(130% 105% at 50% 0%,rgba(150,162,210,0.14),rgba(5,7,14,0.66));
     display:flex;align-items:center;justify-content:center;
     /* carved-slot depth (v1.4 HD pass): top bevel light, inner floor
        shadow, hairline drop — the tile reads as a recess, not a flat box */
     box-shadow:inset 0 1px 0 rgba(255,255,255,0.09),inset 0 -7px 12px rgba(0,0,0,0.45),0 1px 0 rgba(0,0,0,0.55)}
-  #cargo .slot img{width:70%;height:70%;filter:drop-shadow(0 3px 4px rgba(0,0,0,0.55))}
-  #cargo .slot .qty{position:absolute;right:4px;bottom:2px;font:700 10px var(--ui);color:var(--ink);
+  .cargoish .slot img{width:70%;height:70%;filter:drop-shadow(0 3px 4px rgba(0,0,0,0.55))}
+  .cargoish .slot .qty{position:absolute;right:4px;bottom:2px;font:700 10px var(--ui);color:var(--ink);
     text-shadow:0 1px 2px rgba(0,0,0,0.9),0 0 3px rgba(0,0,0,0.7)}
-  #cargo .slot.empty2{opacity:0.35}
-  #cargo .bset .ci{width:12px;height:12px;vertical-align:-2px;margin-right:1px}
+  .cargoish .slot.empty2{opacity:0.35}
+  .cargoish .bset .ci{width:12px;height:12px;vertical-align:-2px;margin-right:1px}
   /* ---- v1.4 THE FABRICATOR: crafted tiles wear their tier; ship systems
      glow; equipped gear is starred ---- */
-  #cargo .slot.t2{border-color:rgba(255,217,106,0.45)}
-  #cargo .slot.t3{border-color:rgba(255,122,232,0.5);box-shadow:inset 0 1px 0 rgba(255,255,255,0.05),0 0 10px rgba(255,122,232,0.18)}
-  #cargo .slot.sys{border-color:rgba(127,208,255,0.55);box-shadow:inset 0 1px 0 rgba(255,255,255,0.05),0 0 12px rgba(127,208,255,0.22)}
-  #cargo .slot .eqstar{position:absolute;left:3px;top:1px;font-size:10px;color:#ffd96a;text-shadow:0 1px 2px rgba(0,0,0,0.9)}
-  #cargo .bset .ci.big{width:26px;height:26px;vertical-align:-8px;margin-right:4px}
-  #cargo .gslot{font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--plasma);
+  .cargoish .slot.t2{border-color:rgba(255,217,106,0.45)}
+  .cargoish .slot.t3{border-color:rgba(255,122,232,0.5);box-shadow:inset 0 1px 0 rgba(255,255,255,0.05),0 0 10px rgba(255,122,232,0.18)}
+  .cargoish .slot.sys{border-color:rgba(127,208,255,0.55);box-shadow:inset 0 1px 0 rgba(255,255,255,0.05),0 0 12px rgba(127,208,255,0.22)}
+  .cargoish .slot .eqstar{position:absolute;left:3px;top:1px;font-size:10px;color:#ffd96a;text-shadow:0 1px 2px rgba(0,0,0,0.9)}
+  .cargoish .bset .ci.big{width:26px;height:26px;vertical-align:-8px;margin-right:4px}
+  .cargoish .gslot{font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--plasma);
     border:1px solid rgba(150,162,210,0.3);border-radius:999px;padding:1px 6px;margin-left:3px}
   /* ---- v1.4 THE PLAYER FRAME: painterly avatar fronting the sheet ---- */
   #stats .pframe{display:flex;gap:12px;align-items:center;margin:0 0 11px;padding:10px 11px;
@@ -847,10 +854,10 @@
      their styles live under #doll now) */
   /* v1.5: the cargo panel folded INTO the character screen — a region now */
   #cargo{display:none;background:none;border:0;padding:0}
-  #cargo .empty{padding:18px 14px;font-size:11.5px;color:var(--faint);text-align:center;line-height:1.55}
-  #cargo .chead{padding:9px 11px 7px;font-family:var(--ui);font-size:10px;letter-spacing:.12em;
+  .cargoish .empty{padding:18px 14px;font-size:11.5px;color:var(--faint);text-align:center;line-height:1.55}
+  .cargoish .chead{padding:9px 11px 7px;font-family:var(--ui);font-size:10px;letter-spacing:.12em;
     text-transform:uppercase;color:var(--faint)}
-  #cargo .bset{margin:0 6px 6px}
+  .cargoish .bset{margin:0 6px 6px}
   /* ---- Prime Codex button ----
      v1.5 UI SWAP (Dakk): the Codex is endgame now — it keeps its gold but
      moves to the left rail (the charters' old home) */
@@ -1176,6 +1183,70 @@
   @keyframes fxshake{0%,100%{transform:none}20%{transform:translate(-8px,4px)}40%{transform:translate(7px,-5px)}
     60%{transform:translate(-5px,3px)}80%{transform:translate(3px,-2px)}}
 
+  /* ---- v1.5.2b ONE FOLD LANGUAGE (Dakk): the word, not the arrow —
+     every collapsible header wears the world card's expand/close pill ---- */
+  .wchev{flex:none;font:600 8.5px var(--ui);letter-spacing:.08em;text-transform:uppercase;
+    color:var(--faint);border:1px solid rgba(150,162,210,0.25);border-radius:999px;padding:2px 8px;margin-left:8px}
+  .wchev::after{content:'expand'}
+  .agrp.open > .aghead .wchev::after{content:'close'}
+  .cgrp.open > .cgh .wchev::after{content:'close'}
+  .fabgrp.open > .fghead .wchev::after{content:'close'}
+  .aghead:hover .wchev, .cgh:hover .wchev, .fghead:hover .wchev{color:var(--ink)}
+  #codex .cgh .cnt{margin-left:auto}
+  #stats .aghead .cnt, #records .aghead .cnt{margin-left:auto}
+  /* the specimen card's verbs wrap into a tidy grid — no more button crush */
+  #reveal .ractions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:8px auto 2px;max-width:330px}
+  #reveal .ractions button{width:100%;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  /* the drill running: the mine button glows while the vein feeds */
+  #panel .act.on{border-color:rgba(255,217,106,0.7);color:#ffe9b0;box-shadow:0 0 12px rgba(255,217,106,0.25)}
+  /* ---- v1.5.2 THE SHIPYARD: the ship is the workshop ---- */
+  #yard{position:fixed;inset:0;z-index:24;display:none;align-items:center;justify-content:center;
+    background:rgba(4,6,13,0.62);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+  #yardcard{position:relative;width:min(600px,calc(100vw - 20px));max-height:calc(100dvh - 26px);overflow-y:auto;
+    background:linear-gradient(175deg,rgba(16,24,42,0.97),rgba(8,12,22,0.98));
+    border:1px solid rgba(127,208,255,0.3);border-radius:18px;padding:14px;
+    box-shadow:0 26px 90px rgba(0,0,0,0.7),0 0 30px rgba(127,208,255,0.07)}
+  #yardcard{scrollbar-color:rgba(127,208,255,0.5) rgba(150,162,210,0.12)}
+  #yardcard::-webkit-scrollbar{width:8px} #yardcard::-webkit-scrollbar-thumb{background:rgba(127,208,255,0.5);border-radius:8px}
+  #yardship .shipimg{width:100%;border-radius:12px;border:1px solid rgba(127,208,255,0.25);background:#06070f;display:block}
+  #yardship .shipcap{font-size:9.5px;color:var(--plasma);letter-spacing:.06em;text-transform:uppercase;text-align:center;margin:5px 0 8px}
+  /* fabricator category folds */
+  .fabgrp{border:1px solid rgba(150,162,210,0.14);border-radius:10px;margin:6px 0;overflow:hidden}
+  .fabgrp .fghead{display:flex;align-items:center;gap:6px;padding:7px 10px;cursor:pointer;
+    font:600 10px var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--plasma);background:rgba(150,162,210,0.06)}
+  .fabgrp .fghead:hover{background:rgba(150,162,210,0.12)}
+  .fabgrp .fghead .cnt{margin-left:auto;color:#7fe6a0;letter-spacing:.04em}
+  .fabgrp .fghead .arr{display:inline-block;transition:transform .15s;color:var(--faint)}
+  .fabgrp.open > .fghead .arr{transform:rotate(90deg)}
+  .fabgrp .fgbody{display:none;padding:4px 6px 6px}
+  .fabgrp.open > .fgbody{display:block}
+  /* ---- v1.5.2 THE RECORDS BOARD: trophies out of the mirror ---- */
+  #recbtn{position:fixed;top:calc(var(--row1-h,58px) + 170px);right:18px;z-index:8;pointer-events:auto;cursor:pointer;
+    font-family:var(--ui);font-size:11px;letter-spacing:.08em;color:var(--dim);
+    background:var(--glass);border:1px solid var(--glass-brd);border-radius:999px;padding:7px 14px;
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;gap:7px;
+    transition:color .2s,border-color .2s}
+  #recbtn:hover{color:var(--ink);border-color:rgba(255,217,106,0.55)}
+  #records{position:fixed;top:calc(var(--row1-h,58px) + 210px);right:18px;z-index:12;width:318px;max-height:min(62vh,540px);overflow-y:auto;display:none;
+    background:var(--glass);border:1px solid var(--glass-brd);border-radius:15px;padding:11px;
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 18px 50px rgba(0,0,0,0.55)}
+  #records h4{font:600 10px var(--ui);letter-spacing:.13em;text-transform:uppercase;color:var(--plasma);margin:8px 0 6px}
+  #records .tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:5px}
+  #records .tier{border:1px solid;border-radius:8px;padding:5px 3px;text-align:center;font-size:8.5px;letter-spacing:.03em}
+  #records .tier .c{font:600 13px var(--ui)}
+  #records .agrp{border:1px solid rgba(150,162,210,0.14);border-radius:10px;margin:5px 0;overflow:hidden}
+  #records .aghead{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;cursor:pointer;
+    font:600 10px var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);background:rgba(150,162,210,0.06)}
+  #records .aghead:hover{background:rgba(150,162,210,0.12)}
+  #records .aghead .cnt{color:var(--plasma);letter-spacing:.04em}
+  #records .aghead .arr{display:inline-block;transition:transform .15s;margin-right:6px;color:var(--faint)}
+  #records .agbody{padding:4px 10px 7px;display:none}
+  #records .agrp.open > .agbody{display:block}
+  #records .agrp.open > .aghead .arr{transform:rotate(90deg)}
+  #records .ach{display:flex;gap:8px;align-items:baseline;font-size:11px;margin:5px 0;color:#dde3f5;line-height:1.35}
+  #records .ach.off{opacity:0.5}
+  #records .ach .ic{flex:none}
+  #records .ach b{font-weight:600;color:var(--ink)}
   @media (max-width:700px){
     /* topbar becomes two tidy rows: [brand · search · bell] then a centered [rank · HP] strip */
     #topbar{flex-wrap:wrap;padding:8px 10px;gap:6px 10px;align-items:center}
@@ -1200,6 +1271,9 @@
     #hpbar{width:clamp(110px,33vw,188px);height:12px} #hptext{font-size:9px} #hpheart{font-size:14px}
     #pcdxbtn{left:14px;right:auto;padding:6px 9px;font-size:10.5px;gap:5px} #pcdxbtn .lbl{display:inline}
     #codexbtn,#logbtn,#codex,#log,#cargobtn{right:14px}
+    #recbtn{right:14px}
+    #records{right:14px;width:min(300px,calc(100vw - 20px))}
+    #yardcard{padding:10px}
     /* side buttons + panels sit BELOW the two-row topbar — never overlapping it */
     /* float the side rails just below the header, however many rows it wraps to */
     /* v1.5 swap: Prime Codex leads the left rail; charters wear the prime slot */
@@ -1477,9 +1551,17 @@
   <div id="sheetcard">
     <div id="doll"></div>
     <div id="sheetstats"><div id="stats"></div></div>
-    <div id="sheetcargo"><div id="cargo"></div></div>
+    <div id="sheetcargo"><div id="cargo" class="cargoish"></div></div>
   </div>
 </div>
+<!-- v1.5.2 THE SHIPYARD: the ship IS the workshop — her portrait, the
+     Fabricator and the Research Bench in one place, opened by the
+     Shipyard rail button (v1.5.2b: the ship is off the doll) -->
+<div id="yard"><div id="yardcard">
+  <div class="chead" style="color:#7fd0ff;font-size:12px;letter-spacing:.14em;margin-bottom:6px">🛠 THE SHIPYARD</div>
+  <div id="yardship"></div>
+  <div id="yardbench" class="cargoish"></div>
+</div></div>
 <div id="toast"></div>
 <div id="eventsbtn" role="button" tabindex="0" data-tip="Live cosmic events — every explorer sees the same sky at the same moment." data-guide="events"><span class="dot"></span>Cosmic Events</div>
 <div id="chbtn" role="button" tabindex="0" data-tip="Expedition Charters — your hunt board. Starters teach the expedition&#8217;s trades; then three fresh charters a week, the same for every explorer." data-guide="charters"><span class="dot"></span>Charters</div>
@@ -1587,11 +1669,13 @@
 <div id="log"></div>
 <div id="codexbtn" role="button" tabindex="0" data-tip="Every species you have catalogued — your fighters, breeders and medicine." data-guide="kingdoms"><span class="dot bio"></span>Compendium <span class="n" id="codexcount">0</span></div>
 <div id="codex"></div>
-<div id="cargobtn" role="button" tabindex="0" style="display:none" data-tip="Your hold and workbench — opens the character screen on its inventory." data-guide="mining"><span class="dot crg"></span>Cargo <span class="n" id="cargocount">0</span></div>
+<div id="cargobtn" role="button" tabindex="0" style="display:none" data-tip="The Shipyard — your ship, the Fabricator and the Research Bench." data-guide="crafting"><span class="dot crg"></span>Shipyard <span class="n" id="cargocount">0</span></div>
+<div id="recbtn" role="button" tabindex="0" data-tip="The Records board — your rarity ladder and every achievement shelf." data-guide="achievements">🏆 Records</div>
+<div id="records"></div>
 <div id="primebox"><div class="card">
   <button id="primeclose" class="pxclose" type="button">&times;</button>
   <div class="ph"><div class="pt">✦ The Prime Codex</div>
-    <div class="psubt">The Pathfinders’ Trail — the endgame arc that begins where the Ascent ends. Nine lost beacons, nine Signatures: walk their trail, recover each beacon’s relic blueprint, and finish the master survey they died one discovery short of. Complete it, and the Celestial Frontier reveals itself.</div></div>
+    <div class="psubt">The Pathfinders’ Trail — the endgame arc that begins where the Chapters end. Nine lost beacons, nine Signatures: walk their trail, recover each beacon’s relic blueprint, and finish the master survey they died one discovery short of. Complete it, and the Celestial Frontier reveals itself.</div></div>
   <div class="pmeter-wrap"><div class="pmeter"><i id="prime-meter"></i></div>
     <div class="pmeta"><span id="prime-count">0 / 9</span><span id="prime-rank">Wanderer</span></div></div>
   <div id="prime-grid" class="pgrid"></div>
@@ -1689,6 +1773,11 @@
    Owns: cv, ctx, trailEl, ctxEl, panelEl, hintEl, logEl, logBtn, logCountEl, codexBtn, …
    ---------------------------------------------------------------- */
 const cv = document.getElementById('cosmos');
+/* a11y-churn mitigation (Dakk's Edge crash dumps: renderer died in
+   UnrecoverableAccessibilityError while assistive tech was attached).
+   The canvas exposes nothing readable, and hiding it from the a11y tree
+   removes the highest-churn node the browser was trying to track. */
+try{ cv.setAttribute('aria-hidden','true'); cv.setAttribute('role','presentation'); }catch(_){ }
 const ctx = cv.getContext('2d');
 const trailEl = document.getElementById('trail');
 const ctxEl = document.getElementById('context');
@@ -5092,7 +5181,7 @@ function drawGalaxy(time){
       if(c.z>minWH/900){
         ctx.font=`italic ${11/c.z}px Georgia,serif`; ctx.textAlign='center';
         ctx.fillStyle='rgba(200,170,255,0.85)';
-        ctx.fillText('wormhole? (hypothetical)', whx, why+20/c.z);
+        ctx.fillText('wormhole — hypothetical', whx, why+20/c.z);
       }
     }
   }
@@ -5370,18 +5459,29 @@ function _ringSprite(seed, hue){
   const g=cv.getContext('2d'), C=S/2;
   const r=mulberry32((seed^0x7717)>>>0);
   const bands=3+((r()*3)|0);
-  let rad=C*0.62;
+  /* pre-roll the band recipe, then SCALE it to fit the sprite — wide
+     many-band rolls (Dakk's Uranus) used to run past the canvas edge and
+     come back square-cut. Same rng draws, same look, bounded radius. */
+  const recipe=[];
+  let radEnd=C*0.62;
   for(let b=0;b<bands;b++){
     const w=C*(0.045+r()*0.075);
+    recipe.push({w, a1:(0.24+r()*0.30), a2:(0.10+r()*0.16)});
+    radEnd+=w*1.12+C*0.012;
+  }
+  const k=Math.min(1, (C*0.96-C*0.62)/Math.max(1,(radEnd-C*0.62)));
+  let rad=C*0.62;
+  for(const bn of recipe){
+    const w=bn.w*k;
     rad+=w*0.5;
-    g.strokeStyle='rgba('+hue+','+(0.24+r()*0.30).toFixed(2)+')';
+    g.strokeStyle='rgba('+hue+','+bn.a1.toFixed(2)+')';
     g.lineWidth=w;
     g.beginPath(); g.arc(C,C,rad,0,TAU); g.stroke();
     /* a brighter inner filament inside each band */
-    g.strokeStyle='rgba('+hue+','+(0.10+r()*0.16).toFixed(2)+')';
+    g.strokeStyle='rgba('+hue+','+bn.a2.toFixed(2)+')';
     g.lineWidth=w*0.34;
     g.beginPath(); g.arc(C,C,rad-w*0.22,0,TAU); g.stroke();
-    rad+=w*0.62+C*0.012;
+    rad+=w*0.62+C*0.012*k;
   }
   /* the Cassini-style gap */
   g.globalCompositeOperation='destination-out';
@@ -5848,7 +5948,7 @@ function drawSystem(time){
         const mname=pl.name+' '+roman(m+1);
         ctx.font=`${8.5/c.z}px Georgia,serif`; ctx.textAlign='center';
         ctx.fillStyle='rgba(190,198,222,0.7)';
-        ctx.fillText('☾ '+mname, mx, my - mrad - 4/c.z);
+        ctx.fillText(mname, mx, my - mrad - 4/c.z);   /* just the name — no glyphs (Dakk's naming pass) */
       }
     }
     ctx.restore();
@@ -5873,7 +5973,7 @@ function drawSystem(time){
     if(c.z>minWH/600){
       ctx.font=`italic ${9/c.z}px Georgia,serif`; ctx.textAlign='center';
       ctx.fillStyle='rgba(214,206,190,0.75)';
-      ctx.fillText(dw.name+' (dwarf planet)', dx2, dy2+ds+11/c.z);
+      ctx.fillText(dw.name, dx2, dy2+ds+11/c.z);   /* the card says what it is — the label says WHO (Dakk's naming pass) */
     }
   }
   /* a hyperbolic interstellar visitor streaking through */
@@ -5892,7 +5992,7 @@ function drawSystem(time){
     if(c.z>minWH/650){
       ctx.font=`italic ${9/c.z}px Georgia,serif`; ctx.textAlign='center';
       ctx.fillStyle='rgba(230,190,160,0.8)';
-      ctx.fillText('\u27EB interstellar object', vx, vy-10/c.z);
+      ctx.fillText('interstellar object', vx, vy-10/c.z);
     }
   }
   /* comets with tails blown away from the star */
@@ -5918,7 +6018,7 @@ function drawSystem(time){
       const cname='Comet '+properName(hashInt(st.star.seed, 31+ci, 17), 2);
       ctx.font=`italic ${9/c.z}px Georgia,serif`; ctx.textAlign='center';
       ctx.fillStyle='rgba(205,228,255,0.78)';
-      ctx.fillText('☄ '+cname, x, y - 6/c.z);
+      ctx.fillText(cname, x, y - 6/c.z);   /* just the name (Dakk's naming pass) */
     }
   }
   ctx.restore();
@@ -8017,7 +8117,12 @@ function attemptContact(d){
     playRaritySting(2);
     toast('🤝 First contact', 'They meet you at the landing site — the census of '+(d.title||'this world')+' is yours to read.');
   } else {
-    routeHit(Math.max(1,Math.round((techOwned.has('hull1')?11:14)*depthTax(d.where))), 'First contact went badly — a wary reception at the landing site. Land again to retry.');
+    /* v1.5.2 (audit): contact fires automatically on landing, so its wound
+       joins the wave-off family — it can beat you to the brink, never
+       into the grave (the depth tax still makes the deep rings sting) */
+    const _cw=Math.min(Math.max(1,Math.round((techOwned.has('hull1')?11:14)*depthTax(d.where))), Math.max(0, hp-1));
+    if(_cw>0) routeHit(_cw, 'First contact went badly — a wary reception at the landing site. Land again to retry.');
+    else toast('🤝 A Wary Reception', 'They turned you away at the landing site — and you have nothing left to bruise. Mend before you try again.');
   }
   _panelKey=null; queueSave();
 }
@@ -8553,8 +8658,12 @@ function renderPanel(p, isLocked){
         if(w9 && tutDone){
           const _stg9=(typeof ascStage==='function')?ascStage():3;
           if(w9.type==='star' && w9.star && !ascAllows(w9)){
+            /* foreign-galaxy stars wait for the IG Drive at EVERY stage —
+               name the right purchase (post-deploy audit) */
+            const _foreign9=w9.gal && w9.gal.seed!==HOME_GAL_SEED;
             rows+='<div class="row" style="color:#7fd0ff"><span class="k">⬆ Charter</span><span class="v" style="color:#7fd0ff">A view for now — '+
-              (_stg9===0?'the ⚡ Jump Drive opens this sky'
+              (_foreign9?'the 🌌 Intergalactic Drive crosses the dark'
+              :_stg9===0?'the ⚡ Jump Drive opens this sky'
               :_stg9===1?'the 📡 Long-Range Array opens the whole galaxy'
               :'the 🌌 Intergalactic Drive crosses the dark')+'</span></div>';
           } else if(w9.type==='galaxy' && w9.gal && !withinReach(w9.gal.x, w9.gal.y)){
@@ -8654,10 +8763,13 @@ function renderPanel(p, isLocked){
           (_bv?' · <span style="color:'+(EC[_bv]||'#fff')+'">'+(ELEM_NAME[_bv]||_bv)+' ✦</span>':'')+
           (grounded?' <span style="color:var(--faint)">· '+(_mLeft>0?_mLeft.toLocaleString()+' pulls left':'mined out')+'</span>':'')+'</span></div>';
       }
+      const _running=(typeof _mineRun!=='undefined') && _mineRun && _mineRun.seed===d.planetSeed;
       mineBtn = grounded
         ? (_mLeft>0
-          ? '<button class="act" data-act="mine" data-guide="mining" data-tip="Every pull takes a varying haul from this world&#8217;s veins — they run dry only after hundreds. Crafted rigs pull more.">⛏ Mine'+
-            (_mN>0?' — '+_mLeft.toLocaleString()+' left':' Deposits')+'</button>'
+          ? (_running
+            ? '<button class="act on" data-act="mine" data-guide="mining" data-tip="The drills are running this vein — tap to stop.">⛏ Mining… tap to stop</button>'
+            : '<button class="act" data-act="mine" data-guide="mining" data-tip="One press starts the drills — they keep pulling on their own until you stop them or the vein empties. Crafted rigs pull more per haul.">⛏ Mine'+
+              (_mN>0?' — '+_mLeft.toLocaleString()+' left':' Deposits')+'</button>')
           : '<button class="act in" data-act="mine" data-guide="mining" data-tip="Every vein on this world has given all it had.">Mined Out</button>')
         : '';   /* prospecting takes boots on the ground — the Land button is the way down */
     }
@@ -8858,7 +8970,7 @@ panelEl.addEventListener('click', e=>{
   if(b.dataset.act==='share'){ shareWhere(_lastDesc); return; }
   if(b.dataset.act==='conq'){ conquerPlanet(_lastDesc); return; }
   if(b.dataset.act==='harv'){ doHarvest(_lastDesc); return; }
-  if(b.dataset.act==='mine'){ mineWorld(_lastDesc); return; }
+  if(b.dataset.act==='mine'){ mineToggle(_lastDesc); return; }
   if(b.dataset.act==='add') addToLog(_lastDesc);
   else if(b.dataset.act==='del'){
     logMap.delete(_lastDesc.logId);
@@ -9472,14 +9584,20 @@ function renderCodex(){
   for(const sp of list){ const rm=_SHELF_OF[sp.realm]||sp.realm||sp.kind; (groups[rm]||(groups[rm]=[])).push(sp); }
   const order=_SHELF_ORDER.filter(r=>groups[r]);
   for(const rm in groups) if(order.indexOf(rm)<0) order.push(rm);   /* any future shelf still shows */
+  /* v1.5.2 (Dakk's live pass): a Compendium with EVERY shelf folded looks
+     empty — the training cache rolled no Land Fauna and the specimen
+     lesson pointed at a list of closed drawers. The first shelf with
+     anything in it always opens itself. */
+  if(order.length && !order.some(rm=>_cdxOpen.has(rm))) _cdxOpen.add(order[0]);
   for(const rm of order){
     const group=groups[rm];
     const open=_cdxOpen.has(rm) || codexKing!=='all';   /* a filtered kingdom lays its shelves open */
     const hy=group.filter(s=>s.hybrid).length;
     const kg=(group[0]&&group[0].kind||'').toLowerCase();
+    const rmLabel=rm==='Megafauna'?'Mega Fauna':rm;   /* one naming shape per shelf (Dakk) */
     html+='<div class="cgrp'+(open?' open':'')+'" data-cg="'+rm+'">'+
-      '<div class="cgh kg-'+kg+'" role="button" tabindex="0"><span><span class="arr">▸</span>'+(_SHELF_ICON[rm]||REALM_ICON[rm]||'')+' '+rm+'</span>'+
-      '<span class="cnt">'+group.length+(hy?' · '+hy+' hybrid':'')+'</span></div>'+
+      '<div class="cgh kg-'+kg+'" role="button" tabindex="0"><span>'+(_SHELF_ICON[rm]||REALM_ICON[rm]||'')+' '+rmLabel+'</span>'+
+      '<span class="cnt">'+group.length+(hy?' · '+hy+' hybrid':'')+'</span><span class="wchev"></span></div>'+
       '<div class="cgb">'+(open?group.map(spCard).join(''):'')+'</div></div>';
   }
   codexEl.innerHTML=html;
@@ -9757,7 +9875,7 @@ function travelTo(w){
   const dist=Math.hypot((w.gal.x-st.ucam.x)||0, (w.gal.y-st.ucam.y)||0);
   const mult=(typeof driveMult==='function')?driveMult():1;
   const dur=clamp(800+(dist*3)/mult, 800, Math.max(1200, 8000/mult));
-  if(dist>1400 && mult===1) toast('🚀 Long Burn','The old fusion-chemical drive strains across '+Math.round(dist)+' u of void — research better drives on your character screen&#8217;s Research tab (🧰).');
+  if(dist>1400 && mult===1) toast('🚀 Long Burn','The old fusion-chemical drive strains across '+Math.round(dist)+' u of void — research better drives at the 🛠 Shipyard (right rail).');
   _trav={t0:performance.now(), dur, w, hex:'#cfe0ff', jumped:false, zEnd:0, seed:_destSeed(w)};
   playWhoosh();                        /* the lane opens */
 }
@@ -9911,17 +10029,24 @@ function evClass(tt){
   if(/⛏|☄|⛳|Harvest|Mined|Deposits|samples|Ground survey|Cargo/i.test(t)) return 'gain';
   return 'info';
 }
-function _showToast(title, msg){
+function _showToast(title, msg, go){
   const el=document.createElement('div'); el.className='tst tk-'+evClass(title);
-  el.innerHTML='<div class="tt">'+title+'</div>'+msg;
+  el.innerHTML='<div class="tt">'+title+(go?' ›':'')+'</div>'+msg;
   /* linger long enough to actually read: ~reading speed, 4.2s—9s */
   const hold=Math.min(9000, 4200 + String(title+msg).replace(/<[^>]*>/g,'').length*38);
   let _gone=false;
   const dismiss=()=>{ if(_gone) return; _gone=true;
     el.style.transition='opacity .4s'; el.style.opacity='0'; setTimeout(()=>el.remove(),420); };
-  el.addEventListener('click', dismiss);          /* tap to dismiss early */
+  /* v1.5.2 deep link (S9): a toast that names a surface takes you there —
+     the tap still dismisses either way */
+  el.addEventListener('click', ()=>{ if(go) _goSurface(go); dismiss(); });
   toastEl.appendChild(el);
   setTimeout(dismiss, hold);
+}
+function _goSurface(name){
+  try{
+    if(name==='charters' && chBtn && !chOpen) chBtn.click();
+  }catch(_){ }
 }
 function flushToasts(){
   let i=0;
@@ -9929,15 +10054,15 @@ function flushToasts(){
      startTutorial must stay quiet (the tray already holds every entry) */
   /* re-check notifications too — the toggle may have flipped while the
      queue waited behind the title screen (settings audit, v1.3) */
-  while(_toastQ.length){ const [t,m]=_toastQ.shift(); setTimeout(()=>{ if(!_trainingUp() && notifOn) _showToast(t,m); }, 400+i*1100); i++; }
+  while(_toastQ.length){ const [t,m,g]=_toastQ.shift(); setTimeout(()=>{ if(!_trainingUp() && notifOn) _showToast(t,m,g); }, 400+i*1100); i++; }
 }
-function toast(title, msg){
+function toast(title, msg, go){
   /* training keeps ONE voice — the guidance card. Pop-ups rest in the tray
      (nothing lost; the tray step's payoff, and the same quiet the
      achievements always kept). They resume the moment training ends. */
   if(notifOn && !_trainingUp()){
-    if(_introUp()) _toastQ.push([title, msg]);    /* the title screen stays quiet */
-    else _showToast(title, msg);
+    if(_introUp()) _toastQ.push([title, msg, go]);    /* the title screen stays quiet */
+    else _showToast(title, msg, go);
   }
   pushNotif(title, msg);   /* always logged to the bell tray, even when popups are off */
 }
@@ -10285,7 +10410,7 @@ const ACH=[
   {id:'shipwright',cat:'Engineering', ic:'⚡', name:'Shipwright',      d:'Build the Jump Drive', t:()=>itemCount('jumpdrive')>=1},
   {id:'arraybuilt',cat:'Engineering', ic:'📡', name:'The Long Ear',    d:'Build the Long-Range Array', t:()=>itemCount('array')>=1},
   {id:'rimbreaker',cat:'Engineering', ic:'🌌', name:'Rim-Breaker',     d:'Build the Intergalactic Drive', t:()=>itemCount('igdrive')>=1},
-  {id:'ascended',  cat:'Engineering', ic:'⬆', name:'The Ascent',      d:'Complete all three Ascent chapters', t:()=>(typeof ascCh!=='undefined' && ascCh>=ASC_CHAPTERS.length && itemCount('igdrive')>=1)},
+  {id:'ascended',  cat:'Engineering', ic:'⬆', name:'The Last Chapter', d:'Complete all three Chapters', t:()=>(typeof ascCh!=='undefined' && ascCh>=ASC_CHAPTERS.length && itemCount('igdrive')>=1)},
   {id:'lastvein',  cat:'Engineering', ic:'⛏', name:'To the Last Vein', d:'Mine a world completely dry', t:()=>(stats.minedout||0)>=1},
   {id:'richstrike',cat:'Engineering', ic:'💎', name:'Prospector&#8217;s Luck', d:'Pull 250 loads of ore', t:()=>(stats.mines||0)>=250},
   /* — Cosmic Events — */
@@ -10431,7 +10556,7 @@ function doSave(){
       scout:scoutId, landings:stats.landings||0,
       wvo:[..._waveOffs].slice(-400),
       cont:[...contacted].slice(-4000),
-      chs:[...chDone], chw:chWeek, chp:chProg, charters:stats.charters||0,
+      chs:[...chDone], chw:chWeek, chp:chProg, chacc:[...chacc], charters:stats.charters||0,
       notifs:notifications.slice(0,50),
       me:explorerName,
       essence:essence,
@@ -10591,6 +10716,9 @@ function loadSave(){
     if(data.chp && typeof data.chp==='object'){
       for(const k in data.chp){ const v=+data.chp[k]; if(typeof k==='string' && k.length<24 && Number.isFinite(v) && v>=0) chProg[k]=Math.min(v|0, 999); }
     }
+    /* v1.5.2 accept-to-activate: absent ⇒ nothing accepted (safe — the
+       board offers its chains fresh); ids validated against both decks */
+    for(const s of (data.chacc||[])) if(typeof s==='string' && !chDone.has(s) && (CHARTER_STARTERS.some(c=>c.id===s)||CHARTER_POOL.some(c=>c.id===s))) chacc.add(s);
     for(const it of (data.log||[])){ if(it && it.id){ it.star=''; logMap.set(it.id, it); } }
     homeId=(data.home && logMap.has(data.home))?data.home:null;
     for(const s of (data.land||[])){ const n=+s; if(Number.isFinite(n)) landed.add(n); }
@@ -10649,7 +10777,7 @@ function resetMemoryState(){
     _waveOffs.clear(); _descCleared=null; _descDeclined=null; _descOpenFor=null; _apprLatch=null;
     scoutId=null; _pendingSample=null;
     contacted.clear(); _pendingContact=null;
-    chDone.clear(); chProg={}; chWeek=-1;
+    chDone.clear(); chProg={}; chWeek=-1; chacc.clear();
     /* v1.4 audit catch: the engineer's track never reset in-place — a soft
        reset kept your cargo, mined worlds and tech until a hard reload */
     mined.clear(); mineX.clear(); cargo.clear(); techOwned.clear();
@@ -11326,8 +11454,13 @@ function paperdollAvatar(){
     g.strokeStyle='rgba(200,214,240,0.5)';g.lineWidth=2.2;
     g.beginPath();g.ellipse(0,0,pr*1.9,pr*0.5,0,0,7);g.stroke();
     g.restore();
+    /* terminator shadow CLIPPED to the disc — it floated beside the planet
+       as a dark blob (Dakk's screenshot) */
+    g.save();
+    g.beginPath();g.arc(px,py,pr,0,7);g.clip();
     g.fillStyle='rgba(3,4,10,0.55)';
     g.beginPath();g.arc(px+pr*0.45,py+pr*0.32,pr*0.9,0,7);g.fill();
+    g.restore();
   }
   /* low horizon band — the pad sits somewhere real */
   const hor=g.createLinearGradient(0,H2*0.82,0,H2*0.95);
@@ -11526,13 +11659,13 @@ function paperdollAvatar(){
 const DOLL_ANCHORS={
   helmet:  [0.500,0.148],   /* centered ON the helmet (Dakk's line-up pass) */
   ears:    [0.690,0.148],   /* beside the head at true ear height, an even gap off the helmet socket */
-  necklace:[0.500,0.238],
-  suit:    [0.500,0.358],
+  necklace:[0.500,0.262],   /* spaced down off the ring seal (Dakk) */
+  suit:    [0.500,0.375],
   gloves:  [0.318,0.528],
   tool:    [0.682,0.528],
   legs:    [0.500,0.615],
   boots:   [0.500,0.875],
-  module:  [0.185,0.800],   /* the ship docks LEFT — the right side carried too much */
+  module:  [0.200,0.310],   /* the PACK rides the shoulder — worn, not parked (Dakk) */
 };
 const PLAYER_SEED=0x50A1E5;   /* a stable seed so duels against you are deterministic */
 function playerBattleStats(){
@@ -11546,18 +11679,17 @@ const _statOpen=new Set();
 function statBlockHTML(){
   const P=playerBattleStats();
   let rows='';
-  for(const k of STAT_KEYS){ const m=STAT_META[k]; const op=_statOpen.has(k);
-    rows+='<div class="statrow" data-stat="'+k+'" role="button" tabindex="0">'+
-      '<div class="srow" style="margin:0;cursor:pointer"><span class="k" style="color:'+m.col+'">'+
-        '<span class="arr" style="display:inline-block;transition:transform .15s;margin-right:5px;color:var(--faint)'+(op?';transform:rotate(90deg)':'')+'">\u25B8</span>'+
-        m.name+' <b style="color:'+m.col+'">'+P[k]+'</b></span><span></span></div>'+
-      (op?'<div style="font-size:9.5px;color:var(--faint);padding:1px 0 6px 16px;line-height:1.45">'+m.d+'</div>':'')+
-    '</div>';
+  /* v1.5.2 (Dakk): plain bars in the specimen card's language \u2014 no
+     tap-to-expand on stats; what each one does lives in the Guide */
+  for(const k of STAT_KEYS){ const m=STAT_META[k];
+    rows+='<div class="srow" style="margin:3px 0 0"><span class="k" style="color:'+m.col+'">'+m.name+'</span>'+
+      '<span><b style="color:'+m.col+'">'+P[k]+'</b></span></div>'+
+      '<div class="bar" style="height:5px;margin:2px 0 5px"><i style="width:'+Math.min(100,Math.round(P[k]/330*100))+'%;background:'+m.col+'"></i></div>';
   }
   return '<h4>Battle stats \u00b7 power '+P.total+'</h4>'+
     '<div class="srow"><span class="k">Max HP \u2014 from Vitality</span><span style="color:#7fe6a0">'+HP_MAX+'</span></div>'+
     rows+
-    '<div class="srow"><span class="k" style="width:auto;font-size:9px;color:var(--faint)">Tap a stat to see what it does \u00b7 eat flora (the \u2764 by your HP bar) to grow them.</span><span></span></div>';
+    '<div class="srow"><span class="k" style="width:auto;font-size:9px;color:var(--faint)">Eat flora (the \u2764 by your HP bar) to grow them \u2014 the ? Guide explains each stat.</span><span></span></div>';
 }
 function playerCombatant(){
   return {name:(explorerName||'You'), genome:{seed:PLAYER_SEED}, art:playerAvatar(),
@@ -12453,7 +12585,9 @@ function hazardFlavor(d, foe){
    shown danger % is untouched (odds were always honest; the price wasn't
    graded). Home galaxy wounds soften ×0.8; each universe region beyond
    adds its tax up to ×2.2 at the Frontier. */
-const DEPTH_TAX=[1.0, 1.3, 1.6, 1.9, 2.2];   /* by regionAt: Solar Reach → Outer Dark+ */
+/* v1.5.2 progression audit: six regions deserve six rungs — Outer Dark and
+   the Frontier no longer share a tax ("each region beyond adds its tax") */
+const DEPTH_TAX=[1.0, 1.3, 1.6, 1.9, 2.2, 2.5];   /* by regionAt: Solar Reach → the Frontier */
 function depthTax(where){
   try{
     if(!where || !where.gal) return 1;
@@ -12565,7 +12699,7 @@ const GUIDE=[
  {id:'codes', t:'Share codes (CF1 / CFB)', k:'share code link friend cf1 cfb copy multiplayer social', body:
   '<p>There is no server — the universe is mathematics, identical on every device. A share code is just an address into that shared math:</p><ul><li><b>⇪ Share this discovery</b> on a survey card copies a <b>CF1-</b> code/link. Anyone who opens it lands on the exact same world, with your name for it attached.</li><li><b>⇪ Code</b> on a creature card copies a <b>CFB-</b> code carrying the full genome — the identical creature, stats and all, appears on your friend’s device for a duel.</li></ul><p>Codes are sanitized on arrival; a tampered code can’t hurt your save.</p>'},
  {id:'charters', t:'Expedition Charters', k:'charter charters hunt board weekly goals task starter reward stardust', body:
-  '<p>The <b>Charters</b> board (top right — it earned the prime slot) always has work for an explorer. Fresh expeditions receive five <b>starter charters</b> — one for each trade, in the order they chain: make planetfall, prospect a dead world, discover life, name a Field Scout, conquer a world. Each pays <b>☄ Stardust</b> the moment it completes — and trades you&#8217;ve already proven are quietly marked complete.</p><p>Once the trades are learned, the board turns weekly: three charters a week, identical for every explorer in the universe — deterministic, like everything else out here. Compare boards with a friend; they match.</p>'},
+  '<p>The <b>Charters</b> board (top right — it earned the prime slot) always has work for an explorer. Charters arrive in <b>chains</b> that reveal one link at a time: the five <b>trades</b> (planetfall, prospecting, discovering life, naming a Field Scout, conquest) and the <b>Sol tour</b>, a guided lap of the home system that pays its way in starter gear. Completing a link reveals the next — and a link your ring can&#8217;t reach yet stays off the board until the sky opens.</p><p><b>Accept to begin.</b> A revealed charter tracks nothing until you press <b>Accept</b> — three may ride at once. Accept a deed the frontier has already seen you do and it completes on the spot, <em>already proven</em>; counting charters count from the accept and say so. Each pays <b>☄ Stardust</b> — some pay <b>gear</b> — the moment it completes.</p><p>Once the five trades are learned, the board turns weekly: three charters a week, identical for every explorer in the universe — deterministic, like everything else out here. Compare boards with a friend; they match.</p>'},
  {id:'beacon', t:'Traveler’s Beacon', k:'beacon daily random destination five minutes', body:
   '<p>The <b>Traveler’s Beacon</b> (left rail) offers a fresh destination every <b>5 minutes</b> — always somewhere <b>inside your charter</b>: it walks Sol while Sol is your world, the Neighborhood once you can jump, the whole galaxy once the Array is up, and the wider cosmos beyond the Rim. Picked deterministically, so every explorer on your ring is pointed at the same place at the same moment. An easy way to see something new when the infinite feels too big.</p>'},
  {id:'atlas', t:'The Star Atlas', k:'atlas bookmark favorite home save place travel star log', body:
@@ -12615,7 +12749,7 @@ const GUIDE=[
  {id:'classes', t:'Classes, XP & levels', k:'class level xp experience innate warrior mage berserker paladin assassin fusion wins', body:
   '<p>Every beast is born to a <b>class</b> — Warrior, Berserker, Necromancer, Assassin, Druid… over a hundred, with the legendary ones (<b>Titan, Worldbreaker, Avatar, Chosen One</b>) reserved for summit-grade creatures. A class grants <b>innate arts</b>: always-on powers that need no roll, printed on the specimen card.</p><ul><li>Power is built through wins. Victories feed the XP bar — duels +8, conquests +20, guardians +60 — and levels wake more innate arts (slots at level 3 and 6), never raw stats.</li><li><b>Breeding fuses bloodlines:</b> a hybrid usually inherits a class from its parents’ lineages — a Caster line crossed with a Martial line breeds toward Spellswords and Battlemages.</li><li>Levels are <em>your</em> creature’s story — a shared code arrives at level 1.</li></ul>'},
  {id:'conquest', t:'Conquering worlds', k:'conquer settle apex native champion lose forever flag world battle', body:
-  '<p>Any world with fauna can be conquered. Press <b>Conquer Planet</b> on its survey card and choose one champion — yourself, or any fauna from your Compendium — to face the world’s <b>apex native</b> (its toughest beast; the picker shows your odds).</p><ul><li><b>Win:</b> the world flies your flag — bioscans are safe forever, ☄ Spoils of Conquest pay out, and the world can be harvested hourly.</li><li><b>Win ugly, pay for it:</b> a champion that barely survives carries wounds home and fights below strength until mended — see <span data-gt="injuries">Injuries &amp; recovery</span>.</li><li><b>Lose with a wild-caught creature:</b> it is gone forever.</li><li><b>Lose with a bred champion:</b> your bloodline crawls home <b>Critical</b> — broken, not dead. Mend it with flora it ♥ loves.</li><li><b>Lose fighting yourself:</b> you take the wound instead — it can beat you to the brink but never kill you, and below a quarter health you cannot lead a conquest at all (send a beast, or mend first).</li><li>Worlds in farther frontier regions field tougher apex defenders.</li></ul><p>Conquest is also how most Signatures are claimed — see <span data-gt="signatures">The nine Signatures</span>.</p>'},
+  '<p>Any world with fauna can be conquered. Press <b>Conquer Planet</b> on its survey card and choose one champion — yourself, or any fauna from your Compendium — to face the world’s <b>apex native</b> (its toughest beast; the picker shows your odds).</p><ul><li><b>Win:</b> the world flies your flag — bioscans are safe forever, ☄ Spoils of Conquest pay out, and the world can be harvested hourly.</li><li><b>Win ugly, pay for it:</b> a champion that barely survives carries wounds home and fights below strength until mended — see <span data-gt="injuries">Injuries &amp; recovery</span>.</li><li><b>Lose with a wild-caught creature:</b> it is gone forever.</li><li><b>Lose with a bred champion:</b> your bloodline crawls home <b>Critical</b> — broken, not dead. Mend it with flora it ♥ loves — a champion fielded while still Critical will not crawl home twice.</li><li><b>Lose fighting yourself:</b> you take the wound instead — it can beat you to the brink but never kill you, and below a quarter health you cannot lead a conquest at all (send a beast, or mend first).</li><li>Worlds in farther frontier regions field tougher apex defenders.</li></ul><p>Conquest is also how most Signatures are claimed — see <span data-gt="signatures">The nine Signatures</span>.</p>'},
  {id:'binder', t:'The Binder & the Fifty Paragons', k:'binder collection sets slots types paragon fifty silhouette claim stardust', body:
   '<p>Open the Compendium and switch to the <b>🗂 Binder</b> tab. You cannot collect individuals out of an infinite universe — so the Binder collects types: fixed pages of slots (every grade, every realm, every body plan, every ability theme…) that are the same for every explorer; your universe decides which specimen fills each.</p><ul><li><b>Sets</b> are curated collections that pay a one-time ☄ Stardust bounty — claim them in the Binder when complete.</li><li><b>The Fifty Paragons</b> are named, one-of-a-kind deep-spectrum legends living on fixed worlds — the same fifty worlds for every explorer. Tap a silhouette to plot a course to its last-known world, then land and <b>Discover Life</b> to catalogue it. Share the coordinates — your friend hunts the very same legend.</li></ul>'},
  {id:'guardians', t:'Apex Guardians', k:'guardian apex named ruler challenge summit empyrean eternal singular crown titan', body:
@@ -12627,17 +12761,17 @@ const GUIDE=[
  {id:'harvest', t:'Harvesting', k:'harvest hourly cooldown settled world replenish stardust', body:
   '<p>Every settled world can be harvested for Stardust once per hour (rarer worlds yield more). The button lives on the world’s survey card — “Settled — replenishing” means come back later. An empire of settled worlds is a steady Stardust income; visit your conquests.</p>'},
  {id:'mining', t:'Mining & the Cargo hold', k:'mine mining elements minerals deposits cargo hold dead lifeless world vein iron gold prismatium samples field landing inventory icons', body:
-  '<p>Dead worlds carry the elements. Every lifeless planet has a deterministic mineral profile by type — iron and titanium in rock, ices and helium-3 on frozen worlds, hydrogen in the gas giants, precious metals in metal worlds — and rarer worlds hide richer veins, up to exotics like Voidglass and Prismatium.</p><ul><li><b>Landing pays.</b> Your first footfall on any world (home aside) collects <b>field samples</b> — a pinch of up to two of its elements and a few ☄ Stardust, richer on rarer worlds. Exploration stocks the hold all by itself.</li><li>Prospecting takes boots on the ground: press a lifeless world&#8217;s <b>Land</b> button, or dive in and confirm the descent — planetfall is a <b>ground survey</b>, and the Mine Deposits button opens with it. (Gas giants, hothouses and molten worlds will fight the landing — see <span data-gt="landing">Landing</span>.) (🛰 Deep Scanners read the veins from orbit, but the drills still need a surface under them.)</li><li><b>Mining is a pull, not a timer.</b> Every press of ⛏ Mine takes a varying haul from the world&#8217;s veins — sometimes a <b>rich strike</b> hits a rare pocket. <b>Reserves are finite:</b> the card counts the pulls left, and a world mined to nothing stays mined out forever (there are always more worlds). Crafted mining rigs multiply every haul, and the Auto-Extractor keeps pulling while you&#8217;re away — collect on your next visit.</li><li>Everything lands in your <b>🧰 Cargo hold</b> — it lives on your <b>character screen</b> now, beneath the paperdoll (tap your nameplate, or the 🧰 shortcut that appears with your first cargo). Its <b>Inventory</b> tab is a grid of item tiles — ingots for metals, shards for ices, flasks for gases, cut gems for the exotics — and the <b>Research Bench</b> tab spends them, with the same icons in every recipe — see <span data-gt="research">Research &amp; ships</span>.</li></ul>'},
+  '<p>Dead worlds carry the elements. Every lifeless planet has a deterministic mineral profile by type — iron and titanium in rock, ices and helium-3 on frozen worlds, hydrogen in the gas giants, precious metals in metal worlds — and rarer worlds hide richer veins, up to exotics like Voidglass and Prismatium.</p><ul><li><b>Landing pays.</b> Your first footfall on any world (home aside) collects <b>field samples</b> — a pinch of up to two of its elements and a few ☄ Stardust, richer on rarer worlds. Exploration stocks the hold all by itself.</li><li>Prospecting takes boots on the ground: press a lifeless world&#8217;s <b>Land</b> button, or dive in and confirm the descent — planetfall is a <b>ground survey</b>, and the Mine Deposits button opens with it. (Gas giants, hothouses and molten worlds will fight the landing — see <span data-gt="landing">Landing</span>.) (🛰 Deep Scanners read the veins from orbit, but the drills still need a surface under them.)</li><li><b>The drills run in bursts.</b> Press ⛏ Mine once and the rig pulls a <b>burst</b> — up to ten pulls over a quarter minute — then the drills stand down and want another press. Stop early anytime; a vein can still run dry mid-burst. Every haul varies, and sometimes a <b>rich strike</b> hits a rare pocket. <b>Reserves are finite:</b> the card counts the pulls left, and a world mined to nothing stays mined out forever (there are always more worlds). Crafted mining rigs multiply every haul, and the Auto-Extractor keeps pulling while you&#8217;re away — collect on your next visit.</li><li>Everything lands in your <b>🧰 Cargo hold</b> — it lives on your <b>character screen</b> now, beneath the paperdoll (tap your nameplate, or the 🧰 shortcut that appears with your first cargo). The hold is a Diablo bag under your portrait: a grid of slots — ingots for metals, shards for ices, flasks for gases, cut gems for the exotics. Spending them happens at the <b>🛠 Shipyard</b> (right rail): the Fabricator and the Research Bench live with the ship they build — and a crafted pack in your Module socket grows the bags themselves. See <span data-gt="research">Research &amp; ships</span>.</li></ul>'},
  {id:'research', t:'Research & ships', k:'research tech technology bench drive ship hull scanner lab fusion antimatter warp travel distance', body:
   '<p>The engineer’s track, parallel to the Prime Codex: the Prime Codex is your legend, the Research Bench is your capability. Research costs mined elements + ☄ Stardust:</p><ul><li><b>🛰 Deep Scanners</b> — survey cards reveal mineral veins from orbit.</li><li><b>🛡 Reinforced Hull</b> — hostile bioscans wound you 25% lighter.</li><li><b>🧪 Xenobotany Lab</b> — flora meals nourish one extra stat point.</li><li><b>The drive ladder</b> — 🚀 Fusion → ⚛ Antimatter → 🌀 Warp Fold. Hyperlane travel scales with real distance; each drive cuts it, and Warp Fold makes every jump arrive in a breath. Distance is never a wall — only a wait, and only ever a short one.</li></ul>'},
  {id:'crafting', t:'The Fabricator & gear', k:'craft crafting fabricator recipe parts components ship systems gear equipment suit tool module instrument charm slot equip mining rig auto extractor anchor', body:
-  '<p>The <b>🧰 Fabricator</b> (character screen → Cargo, middle tab) turns ore into capability, three rungs up: <b>T1 basic parts</b> (plates, wire, chips, weave) → <b>T2 components</b> (drive coils, nav cores, hull segments) → <b>T3 ship systems</b> and <b>explorer gear</b>. Recipes are fixed and identical for every explorer; nothing waits on a timer.</p><ul><li><b>Ship systems build once and stay built:</b> the ⚡ Jump Drive, 📡 Long-Range Array and 🌌 Intergalactic Drive open the travel rings (see <span data-gt="ascent">The Ascent</span>); the 🤖 Auto-Extractor keeps mining every world you&#8217;ve worked while you&#8217;re away.</li><li><b>Gear equips on YOU.</b> Your character screen (tap your nameplate) shows your explorer head to boots, with nine sockets pinned to the body — Helmet at the head, Earpiece at the ear, Necklace below the chin, Suit on the chest, Gloves and Tool at the hands, Leggings, Boots, and the ship Module docked beside the figure. Mining rigs and gloves multiply hauls; suits, visors and leggings blunt field wounds (the T3 hazard suits open molten, crushing and frozen worlds to nearly-sure landings); boots, greaves and the module ladder steady landings up to the Gravitic Anchor, which never waves off; earpieces and necklaces sharpen first contact, rich strikes, meals and travel.</li><li><b>Risk is the frontier — gear is how you tame it.</b> Every roll in the game (landing, contact, bioscan) has a crafted answer.</li></ul>'},
- {id:'ascent', t:'The Ascent', k:'ascent chapter chapters sol lock jump drive ring ladder progression mainline quest unlock neighborhood galaxy intergalactic', body:
-  '<p><b>⬆ The Ascent</b> is the mainline: three chapters, pinned at the top of your Charters board, that carry a new explorer from one rock to the whole sky. The rings, in order:</p><ul><li><b>Sol.</b> New expeditions start locked to the home system — the entire sky stays visible and surveyable (looking is always free; moving is what you earn). Mine Sol&#8217;s dead worlds and build the <b>⚡ Jump Drive</b>.</li><li><b>The Neighborhood.</b> The nearby stars open. Hunt life, settle a world, and build the <b>📡 Long-Range Array</b> for the whole galaxy.</li><li><b>Beyond the Rim.</b> Master the trades and build the <b>🌌 Intergalactic Drive</b> — from there the Prime Codex Signatures extend your reach, ring by ring, exactly as they always have.</li></ul><p><b>The spectrum expands with the rings.</b> Rarity is a ladder of distance: the Neighborhood catalogues up to <b>Legendary</b>, the home galaxy up to <b>Mythic</b>, and each region beyond opens one more band — Celestial, Primordial, Transcendent — until the Deep Field frees the <b>summit grades</b>. The strangest finds live farthest out; guardians, Paragons and your own bred bloodlines are beyond the law.</p>'},
+  '<p>The <b>Fabricator</b> lives at the <b>🛠 Shipyard</b> (right rail) — your ship, her systems, and both workbenches in one place. It turns ore into capability, three rungs up: <b>T1 basic parts</b> (plates, wire, chips, weave) → <b>T2 components</b> (drive coils, nav cores, hull segments) → <b>T3 ship systems</b> and <b>explorer gear</b>. Recipes are fixed and identical for every explorer; nothing waits on a timer.</p><ul><li><b>Ship systems build once and stay built:</b> the ⚡ Jump Drive, 📡 Long-Range Array and 🌌 Intergalactic Drive open the travel rings (see <span data-gt="ascent">Chapters</span>); the 🤖 Auto-Extractor keeps mining every world you&#8217;ve worked while you&#8217;re away.</li><li><b>Gear equips on YOU.</b> Your character screen (tap your nameplate) shows your explorer head to boots, with nine sockets pinned to the body — Helmet at the head, Earpiece at the ear, Necklace below the chin, Suit on the chest, Gloves and Tool at the hands, Leggings, Boots, and the Module — the 🎒 pack on your shoulder. Mining rigs and gloves multiply hauls; suits, visors and leggings blunt field wounds (the T3 hazard suits open molten, crushing and frozen worlds to nearly-sure landings); boots, greaves and the module ladder steady landings up to the Gravitic Anchor, which never waves off; earpieces and necklaces sharpen first contact, rich strikes, meals and travel.</li><li><b>Risk is the frontier — gear is how you tame it.</b> Every roll in the game (landing, contact, bioscan) has a crafted answer.</li></ul>'},
+ {id:'ascent', t:'Chapters', k:'ascent chapter chapters sol lock jump drive ring ladder progression mainline quest unlock neighborhood galaxy intergalactic', body:
+  '<p><b>⬆ The Chapters</b> are the mainline: three of them, pinned at the top of your Charters board, that carry a new explorer from one rock to the whole sky. The rings, in order:</p><ul><li><b>Sol.</b> New expeditions start locked to the home system — the entire sky stays visible and surveyable (looking is always free; moving is what you earn). Mine Sol&#8217;s dead worlds and build the <b>⚡ Jump Drive</b>.</li><li><b>The Neighborhood.</b> The nearby stars open. Hunt life, settle a world, and build the <b>📡 Long-Range Array</b> for the whole galaxy.</li><li><b>Beyond the Rim.</b> Master the trades and build the <b>🌌 Intergalactic Drive</b> — from there the Prime Codex Signatures extend your reach, ring by ring, exactly as they always have.</li></ul><p><b>The spectrum expands with the rings.</b> Rarity is a ladder of distance: the Neighborhood catalogues up to <b>Legendary</b>, the home galaxy up to <b>Mythic</b>, and each region beyond opens one more band — Celestial, Primordial, Transcendent — until the Deep Field frees the <b>summit grades</b>. The strangest finds live farthest out; guardians, Paragons and your own bred bloodlines are beyond the law.</p>'},
 ]},
 {icon:'✦', cat:'The Prime Codex', blurb:'Signatures, the frontier, endings', topics:[
  {id:'signatures', t:'The Pathfinders’ Trail (nine Signatures)', k:'signature prime codex trail beacon relic blueprint stone ocean flame sky life mind prism star void win endgame', body:
-  '<p><b>The Trail is the endgame</b> — it begins where the Ascent ends, beyond the Rim. The Pathfinders died one discovery short of completing their master survey; their nine lost beacons mark nine legendary <b>Signatures</b>. Claim all nine to reach the Celestial Frontier. Seven are claimed by <b>conquering</b> a worthy world; two by <b>finding</b> a worthy object:</p><ul><li><b>Stone</b> — a rare rocky, metal or mineral world (conquer)</li><li><b>Ocean</b> — a living ocean world (conquer)</li><li><b>Flame</b> — an extreme volcanic world (conquer)</li><li><b>Sky</b> — an aerial or gas-giant ecosystem (conquer)</li><li><b>Life</b> — a complex land biosphere (conquer)</li><li><b>Mind</b> — a world with a sapient native (conquer)</li><li><b>Prism</b> — a unique prismatic lifeform’s world (conquer)</li><li><b>Star</b> — an extreme star or stellar remnant (find)</li><li><b>Void</b> — a black hole or galactic anomaly (find)</li></ul><p><b>Every claim recovers a relic blueprint</b> — nine unique, signature-tier pieces of gear (one per socket) that only the Fabricator of a Signature-holder can forge. The Codex panel (✦, left rail) tells each beacon’s story, names how far its trail reaches, and marks the blueprints you hold. Species-borne Signatures require their world to be conquered first — and the deepest trails (Mind, Prism) only complete far out in the rings.</p>'},
+  '<p><b>The Trail is the endgame</b> — it begins where the Chapters end, beyond the Rim. The Pathfinders died one discovery short of completing their master survey; their nine lost beacons mark nine legendary <b>Signatures</b>. Claim all nine to reach the Celestial Frontier. Seven are claimed by <b>conquering</b> a worthy world; two by <b>finding</b> a worthy object:</p><ul><li><b>Stone</b> — a rare rocky, metal or mineral world (conquer)</li><li><b>Ocean</b> — a living ocean world (conquer)</li><li><b>Flame</b> — an extreme volcanic world (conquer)</li><li><b>Sky</b> — an aerial or gas-giant ecosystem (conquer)</li><li><b>Life</b> — a complex land biosphere (conquer)</li><li><b>Mind</b> — a world with a sapient native (conquer)</li><li><b>Prism</b> — a unique prismatic lifeform’s world (conquer)</li><li><b>Star</b> — an extreme star or stellar remnant (find)</li><li><b>Void</b> — a black hole or galactic anomaly (find)</li></ul><p><b>Every claim recovers a relic blueprint</b> — nine unique, signature-tier pieces of gear (one per socket) that only the Fabricator of a Signature-holder can forge. The Codex panel (✦, left rail) tells each beacon’s story, names how far its trail reaches, and marks the blueprints you hold. Species-borne Signatures require their world to be conquered first — and the deepest trails (Mind, Prism) only complete far out in the rings.</p>'},
  {id:'regions', t:'Frontier regions', k:'region reach frontier expand charter solar local cluster near deep outer dark travel gate', body:
   '<p>You begin charted for the <b>Solar Reach</b>. Each Signature claimed pushes your charter outward — <em>the Local Cluster, the Near Field, the Deep Field, the Outer Dark</em>, and finally <em>the Frontier</em>. Travel beyond your charter is blocked until you’ve earned it, and farther regions field tougher apex defenders with stranger life.</p>'},
  {id:'endings', t:'Endings & the Celestial Frontier', k:'ending win frontier legacy prismatic complete game finish', body:
@@ -12870,10 +13004,33 @@ document.addEventListener('focusout', ()=>{ if(_tipFor) hideTip(); });
    @section release-notes [app] — versioned release notes, update popup + history
    Owns: GAME_VERSION, RELEASES, _rnSeen, openReleaseNotes
    ---------------------------------------------------------------- */
-const GAME_VERSION='1.5.1';
-const BUILD_ID='c299ac3';   /* replaced with the git sha at deploy time */
+const GAME_VERSION='1.5.2';
+const BUILD_ID='61024a9';   /* replaced with the git sha at deploy time */
 /* newest first; categories appear in the order listed */
 const RELEASES=[
+{v:'1.5.2', title:'The Shipyard', date:'July 2026', sections:[
+ ['✨ New Features & Systems', [
+  '🛠 THE SHIPYARD — your ship earned her own screen: the Shipyard button on the right rail opens the workshop — her portrait gaining every system you build, with the Fabricator and Research Bench beneath, recipes folded by category. The character screen keeps only what is YOURS: the figure, your stats, and the hold.',
+  '🏆 THE RECORDS BOARD — the rarity ladder and every achievement shelf moved out of the character sheet into their own right-rail panel. The mirror is for you; the trophy room is next door.',
+  '🛬 TRAINING LEARNS TO LAND — Field Training gained a landing lesson: press Land on Earth&#8217;s card (home never waves you off) and Planetside opens as the payoff. Twenty lessons now, every system in the loop: chart, land, catalogue, feed, breed, duel, heal, forge.',
+  '⛏ THE DRILLS RUN THEMSELVES — press Mine once and the rig keeps pulling on its own; press again to stop, or let the vein run dry. No more finger-drumming a planet to death.',
+  '🗺 THE SOL TOUR — five new starter charters walk you around home like a proper first zone: first footfall on Mercury, the red neighbor, the wells of the giants, the cold frontier, a working component. Each pays on the spot; the weekly board opens when the tour is walked.',
+  '🎒 THE PACK ON YOUR BACK — the Module socket is worn gear now (the ship lives at the Shipyard): sock a pack module and your hold visibly grows a row of bags per tier.'],
+ ],
+ ['🖱 UI Enhancements', [
+  '🎒 THE HOLD IS A BAG — the inventory is a proper Diablo-style slot grid under your portrait, empty boxes and all, so the space your ore will fill is always visible.',
+  '📊 STAT BARS ON THE SHEET — your five battle stats wear the same bars as every specimen card. One language, every card.',
+  '⬆ Gated foreign-galaxy stars now name the right build (the Intergalactic Drive) on their charter row, whatever ring you stand on.',
+  '🎽 The equip picker opens BELOW its socket (the socket stays visible and tappable) and wears a ✕ — an empty socket&#8217;s hint is no longer a dead end.',
+  '🔤 ONE FOLD LANGUAGE — every collapsible header in the game wears the world card&#8217;s expand/close pill instead of a tiny arrow; the Compendium always lays its first occupied shelf open; battle stats read as plain bars (the Guide holds the definitions); Mega Fauna matches its shelf-mates; specimen-card verbs sit in a tidy grid.',
+  '🔭 NAMES ARE NAMES — map labels lost their parentheses and glyphs: Pluto is Pluto, comets and moons wear just their names. What a thing IS lives on its card. Ring systems no longer clip square at the sprite&#8217;s edge on wide-band worlds.',
+  '✕ EVERY PANEL&#8217;S CLOSE now rides the top corner even while the list under it scrolls.'],
+ ],
+ ['⚖ Balancing', [
+  '🩸 MERCY, SHARPENED — crawling home is for bloodlines YOU BRED (wild-born crossbreeds pay the wild price), and it happens once per mend: a champion fielded while still Critical does not crawl home twice. The same rule closes a reroll seam the audit found — every retry past the first now demands real mending.',
+  '🤝 A wary first contact joins the wave-off family — it can beat you to the brink, never into the grave. It fires on its own when you land; automatic damage should never be a death sentence. The deep rings still make it sting.'],
+ ],
+]},
 {v:'1.5.1', title:'The Mirror Polish', date:'July 2026', sections:[
  ['🖱 UI Enhancements', [
   '🧍 THE PORTRAIT, REPAINTED — your explorer is a person now: true proportions, a neck, jointed arms, calved legs, a face catching the lamp light behind the visor — standing on a lit landing pad under a ringed world. Same gold, better human.',
@@ -12883,9 +13040,13 @@ const RELEASES=[
   '⬆ THE CHARTER SPEAKS ON THE CARD — a star or galaxy beyond your ring now says so right on its survey card (&#8220;a view for now — the ⚡ Jump Drive opens this sky&#8221;), naming the build that opens it. You learn the rule where you read, not at the bounced zoom. Looking stays free, everywhere, always.'],
  ],
  ['✨ New Features & Systems', [
-  '🛠 TRAINING LEARNS THE FORGE — Field Training gained a nineteenth lesson: the order loans a pinch of ore, you open your 🧰 hold, and craft your first Iron Plate at the real Fabricator (and learn where ore comes from). Like everything in training it&#8217;s a sandbox — the ore and the plate go back to the order on your way out.'],
+  '🛠 TRAINING LEARNS THE FORGE — Field Training gained a nineteenth lesson: the order loans a pinch of ore, you open your 🧰 hold, and craft your first Iron Plate at the real Fabricator (and learn where ore comes from). Like everything in training it&#8217;s a sandbox — the ore and the plate go back to the order on your way out.',
+  '⚔ THE QUEST SYSTEM — the mainline is called <b>CHAPTERS</b> now, and the charter board beneath it went progressive: charters arrive in <b>chains</b> — the five trades and the Sol tour — each revealing one link at a time. A revealed charter waits for your <b>ACCEPT</b> before it tracks (three ride at once); a deed the frontier has already seen you do completes on the spot, already proven. The weekly board opens when the five trades are learned.',
+  '🎒 CHARTERS PAY GEAR — five early links pay a crafted piece on completion (a headlamp, mag-boots, a meteorite pendant, field leggings, a comms earpiece), worn straight into an empty socket. The early game outfits you through quests; the Fabricator stays the upgrade path.',
+  '🧭 NUDGES LEAD SOMEWHERE — the next-step nudge speaks the chain (your accepted charter first, else the link awaiting its Accept), and tapping a guiding toast (marked ›) opens the Charters board itself.'],
  ],
  ['⚖ Balancing', [
+  '⛏ THE MINING BURST — one press buys a burst of up to ten pulls (~16 seconds), then the drills stand down and want another press. A card parked open can no longer drain a world&#8217;s finite reserve while you sleep; recipes that extend the burst are on the road ahead.',
   '🩸 THE MERCY LAW REACHES CONQUEST — a fallen BRED champion crawls home Critical instead of dying (your bloodline is broken, not erased); champion duty can beat you to the brink but never kill you; and below a quarter health you cannot lead a conquest yourself — send a beast, or mend first. The 5,000-player synthetic panel died 344 times re-queuing that exact fight; that door is closed. Wild-caught champions still pay the old price — a keeper&#8217;s bond is earned by breeding.',
   '🌡 THE DEPTH TAX — field wounds now scale with distance: bioscans and wary receptions in the home galaxy bite softer than before, and each universe region beyond adds its tax, up to more than double at the Frontier. The shown danger %% never lied; now the PRICE is graded too. Near home, a naked explorer&#8217;s survival is close to certain; the deep rings are where scouts, hulls and suits earn their keep.'],
  ],
@@ -13353,7 +13514,7 @@ function runConquestBattle(d, champ, native){
     resultText:(res,win)=> res.winner==='A'
       ? '\ud83c\udff4 World settled! '+champ.name+' triumphs — bioscans here are safe and ☄ Stardust awaits.'
       : (champ.isPlayer ? '\ud83d\udc80 You were overpowered. The world holds.'
-        : ((champ.id && (codex.get(champ.id)||{}).hybrid)
+        : ((champ.id && /\(bred\)/.test((codex.get(champ.id)||{}).from||'') && (((codex.get(champ.id)||{}).genome||{}).hurt||0)<0.85)
           ? '\ud83e\ude78 '+champ.name+' was broken — it crawls home Critical. The world holds.'
           : '\ud83d\udc80 '+champ.name+' fell — lost forever. The world holds.')),
     onResolve:(res)=>{
@@ -13411,17 +13572,25 @@ function runConquestBattle(d, champ, native){
           else toast('\u2694 Beaten To The Brink', native.name+' left you at 1 HP \u2014 mend before you fight anything else.');
         } else if(champ.id){
           const _en=codex.get(champ.id);
-          if(_en && _en.hybrid){
-            /* v1.5.1 MERCY LAW (Dakk's backlog item d): a BRED champion is
-               a bloodline you built \u2014 it crawls home Critical instead of
-               dying. Wild-caught champions still pay the old price. */
+          /* v1.5.2 (post-deploy audit): mercy belongs to bloodlines YOU
+             BRED (the '(bred)' lineage \u2014 wild-born hybrids carry .hybrid
+             too and were slipping through), and it comes ONCE per mend:
+             a champion fielded while already Critical does not crawl home
+             twice. That single rule also closes the hurt-nudge reroll
+             farm (every retry past the first demands real mending) and
+             the lose-to-heal seam (0.9-hurt champions no longer improve
+             to 0.85 by losing). */
+          const _bred=_en && /\(bred\)/.test(_en.from||'');
+          const _wasCritical=_en && ((+_en.genome.hurt)||0)>=0.85;
+          if(_bred && !_wasCritical){
             _en.genome.hurt=0.85;
             const _cc=creatureCondition(_en.genome);
-            toast('\ud83e\ude78 '+champ.name+' Crawls Home', native.name+' broke it defending '+(d.title||'the world')+' \u2014 your bred champion returns <b style="color:'+_cc.col+'">'+_cc.label+'</b>, not dead. Feed it flora it \u2665 loves. The world still holds.');
+            toast('\ud83e\ude78 '+champ.name+' Crawls Home', native.name+' broke it defending '+(d.title||'the world')+' \u2014 your bred champion returns <b style="color:'+_cc.col+'">'+_cc.label+'</b>, not dead. Mend it before it fights again: a champion fielded Critical will not crawl home twice.');
             if(codexOpen) renderCodex();
           } else {
             removeFromCodex(champ.id);
-            toast('\ud83d\udc80 '+champ.name+' was lost', native.name+' proved too strong defending '+(d.title||'the world')+'. '+champ.name+' fell and is gone from your Compendium \u2014 the world still holds.');
+            toast('\ud83d\udc80 '+champ.name+' was lost', native.name+' proved too strong defending '+(d.title||'the world')+'. '+champ.name+
+              (_bred?' went in broken and did not come back':' fell and is gone from your Compendium')+' \u2014 the world still holds.');
           }
         }
       }
@@ -13585,6 +13754,36 @@ function mineWorld(d){
   else if(notifOn) _showToast('⛏ Deposits Mined', mineMsg);
   showCargoBtn(); if(cargoOpen) renderCargo();
   _panelKey=null; checkAch(); renderRank(); queueSave();
+  return left>0;   /* v1.5.2b: the auto-run needs to know when the vein dies */
+}
+/* ---- THE DRILL RUNS ITSELF (v1.5.2b, Dakk: "not spam clicking"):
+   press ⛏ Mine once and the drills keep pulling every couple of seconds —
+   press again to stop. Stops on its own when the vein empties, the card
+   changes worlds, or the card closes. Every auto pull is a real pull
+   through mineWorld — same yields, same counters, same finite reserves.
+   THE BURST CAP (v1.5.2, Dakk's ruling): one press buys one BURST of up
+   to MINE_BURST pulls (~16s), then the drills stand down and want another
+   press — parking a card open AFK can no longer drain a finite reserve.
+   Burst size is the future upgrade knob (rigs/recipes may extend it).
+   Never multi-world, never offline — the Auto-Extractor keeps that role. */
+let _mineRun=null;   /* {seed, t, pulls} */
+const MINE_BURST=10;
+function mineStop(){
+  if(_mineRun){ clearInterval(_mineRun.t); _mineRun=null; _panelKey=null; }
+}
+function mineToggle(d){
+  if(_mineRun && _mineRun.seed===d.planetSeed){ mineStop(); return; }
+  mineStop();
+  if(!mineWorld(d)) return;                    /* first pull now; dead vein = nothing to run */
+  const seed=d.planetSeed;
+  _mineRun={seed, pulls:1, t:setInterval(()=>{
+    try{
+      if(!_lastDesc || _lastDesc.planetSeed!==seed || !panelEl || panelEl.style.display==='none'){ mineStop(); return; }
+      if(!mineWorld(_lastDesc)){ mineStop(); return; }
+      if(_mineRun && ++_mineRun.pulls>=MINE_BURST) mineStop();   /* the burst is spent — the drills stand down */
+    }catch(_){ mineStop(); }
+  }, 1600)};
+  _panelKey=null;
 }
 /* ---- the research bench: the engineer's ladder ---- */
 const TECHS=[
@@ -13740,80 +13939,88 @@ function elemIcon(sym){
   u=_hdElemIcon(sym);
   _elemIcons.set(sym,u); return u;
 }
-let cargoView='inv';
+let cargoView='inv';   /* legacy name; the sheet's cargo region shows inventory only (v1.5.2) */
 function renderCargo(){
   if(!cargoEl) return;
   const cc=document.getElementById('cargocount'); if(cc) cc.textContent=[...cargo.values()].reduce((a,b)=>a+b,0)+[...items.values()].reduce((a,b)=>a+b,0);
-  let html='<div class="chead">🧰 Cargo</div>'+
-    '<div class="ctabs">'+
-    '<span class="ctab'+(cargoView==='inv'?' on':'')+'" data-ct="inv" role="button" tabindex="0">Inventory</span>'+
-    '<span class="ctab'+(cargoView==='fab'?' on':'')+'" data-ct="fab" role="button" tabindex="0">Fabricator</span>'+
-    '<span class="ctab'+(cargoView==='bench'?' on':'')+'" data-ct="bench" role="button" tabindex="0">Research</span></div>';
-  if(cargoView==='inv'){
-    const rows=[...cargo.entries()].filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]);
-    if(!rows.length) html+='<div class="empty">The hold is empty. Dead worlds carry the elements — land on one and press ⛏ Mine.</div>';
-    else html+='<div class="inv">'+rows.map(e=>'<span class="slot" data-tip="'+(ELEM_NAME[e[0]]||e[0])+'">'+
-      '<img src="'+elemIcon(e[0])+'" alt="'+(ELEM_NAME[e[0]]||e[0])+'"><span class="qty">'+e[1]+'</span></span>').join('')+
-      Array.from({length:Math.max(0, 12-rows.length)}, ()=>'<span class="slot empty2"></span>').join('')+'</div>';
-    /* crafted things get their own shelf — parts, gear (equipped ones
-       starred), and the ship systems bolted on for good */
-    const irows=ITEMS.filter(it=>itemCount(it.id)>0);
-    if(irows.length){
-      const eqSet=new Set(Object.values(equip));
-      html+='<div class="chead" style="margin-top:8px">🛠 Crafted</div><div class="inv">'+
-        irows.map(it=>'<span class="slot t'+it.tier+(it.cat==='sys'?' sys':'')+'" data-tip="'+it.name+(eqSet.has(it.id)?' — equipped':(it.cat==='sys'?' — ship system, online':''))+'">'+
-          '<img src="'+partIcon(it.id)+'" alt="'+it.name+'"><span class="qty">'+(it.cat==='sys'?'✓':itemCount(it.id))+'</span>'+
-          (eqSet.has(it.id)?'<span class="eqstar">★</span>':'')+'</span>').join('')+'</div>';
-    }
-    cargoEl.innerHTML=html;
-    return;
+  /* v1.5.2 (Dakk): ONLY the inventory lives with the portrait — the bags
+     under the explorer, Diablo-style: a fixed grid of slots that is
+     always there, empty boxes and all. The bench moved to the Shipyard. */
+  let html='<div class="chead">🧰 Cargo</div>';
+  const rows=[...cargo.entries()].filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]);
+  /* the worn PACK grows the bags (Dakk): a Module in its socket adds a
+     row of slots per tier — the hold you can SEE gets bigger with you */
+  const _pk=equip.module?ITEM_BY.get(equip.module):null;
+  const SLOTS=Math.max(24+(_pk?(_pk.tier||1)*6:0), Math.ceil(Math.max(1,rows.length)/6)*6);
+  html+='<div class="inv">'+rows.map(e=>'<span class="slot" data-tip="'+(ELEM_NAME[e[0]]||e[0])+'">'+
+    '<img src="'+elemIcon(e[0])+'" alt="'+(ELEM_NAME[e[0]]||e[0])+'"><span class="qty">'+e[1]+'</span></span>').join('')+
+    Array.from({length:Math.max(0, SLOTS-rows.length)}, ()=>'<span class="slot empty2"></span>').join('')+'</div>';
+  if(!rows.length) html+='<div class="empty" style="padding:6px 8px">The hold is empty. Dead worlds carry the elements — land on one and press ⛏ Mine.</div>';
+  const irows=ITEMS.filter(it=>itemCount(it.id)>0);
+  if(irows.length){
+    const eqSet=new Set(Object.values(equip));
+    html+='<div class="chead" style="margin-top:8px">🛠 Crafted</div><div class="inv">'+
+      irows.map(it=>'<span class="slot t'+it.tier+(it.cat==='sys'?' sys':'')+'" data-tip="'+it.name+(eqSet.has(it.id)?' — equipped':(it.cat==='sys'?' — ship system, online':''))+'">'+
+        '<img src="'+partIcon(it.id)+'" alt="'+it.name+'"><span class="qty">'+(it.cat==='sys'?'✓':itemCount(it.id))+'</span>'+
+        (eqSet.has(it.id)?'<span class="eqstar">★</span>':'')+'</span>').join('')+'</div>';
   }
-  if(cargoView==='fab'){
-    /* the FABRICATOR: recipes grouped by rung — Basic Parts → Components →
-       Ship Systems → Gear. Costs light green when you hold them. */
-    const GROUPS=[['part','Basic Parts — T1'],['comp','Components — T2'],['sys','Ship Systems — T3'],['gear','Explorer Gear'],['relic','Signature Relics — the Pathfinders’ legacy']];
-    for(const [cat,label] of GROUPS){
-      html+='<div class="chead" style="margin-top:8px">'+label+'</div>';
-      if(cat==='relic') html+='<div class="ambient" style="font-size:10px;color:var(--faint);font-style:italic;margin:0 6px 6px">Nine blueprints, one per claimed Prime Codex Signature — recovered from the order&#8217;s lost beacons.</div>';
-      for(const it of ITEMS){
-        if(it.cat!==cat) continue;
-        const own=itemCount(it.id);
-        const built=it.cat==='sys' && own>0;
-        const sigLock=it.sig && !primeFill[it.sig] ? (SIGS.find(s2=>s2.id===it.sig)||{}).name : null;
-        const gatedBy=sigLock ? null : (it.req && itemCount(it.req)<1 ? (ITEM_BY.get(it.req)||{}).name : null);
-        const can=_canCraft(it) && !built;
-        const bits=[];
-        /* the grail exotics name their source biome — the ladder is only
-           climbable if the map to the next rung is readable (critic panel) */
-        const _SRC={Nd:'Geode worlds', Pm:'Carbon worlds', Vg:'Glass deserts', Pz:'Magma seas'};
-        for(const k in (it.cost||{})){
-          const have=cargo.get(k)||0, need=it.cost[k];
-          bits.push('<span style="color:'+(have>=need?'#7fe6a0':'#ff8a72')+'"><img class="ci" src="'+elemIcon(k)+'" alt="">'+need+'× '+(ELEM_NAME[k]||k)+
-            (_SRC[k]?'<span style="opacity:.6"> — '+_SRC[k]+'</span>':'')+' <span style="opacity:.65">('+have+')</span></span>');
-        }
-        for(const k in (it.parts||{})){
-          const have=itemCount(k), need=it.parts[k];
-          bits.push('<span style="color:'+(have>=need?'#7fe6a0':'#ff8a72')+'"><img class="ci" src="'+partIcon(k)+'" alt="">'+need+'× '+((ITEM_BY.get(k)||{}).name||k)+' <span style="opacity:.65">('+have+')</span></span>');
-        }
-        if(it.sd) bits.push('<span style="color:'+(essence>=it.sd?'#7fe6a0':'#ff8a72')+'">☄'+it.sd+'</span>');
-        html+='<div class="bset'+(built?' done':'')+'"><span><img class="ci big" src="'+partIcon(it.id)+'" alt=""> <b>'+it.name+'</b>'+
-          (it.slot?' <span class="gslot">'+(EQ_SLOTS.find(s=>s.id===it.slot)||{}).ic+' '+it.slot+'</span>':'')+
-          (own&&it.cat!=='sys'?' <span style="color:#7fe6a0">×'+own+'</span>':'')+' — '+it.d+
-          (built?'':'<br><span class="bcnt">'+(sigLock?'🔒 the blueprint waits on the '+sigLock+' (Prime Codex)':(gatedBy?'requires '+gatedBy:bits.join(' + ')))+'</span>')+'</span>'+
-          (built?'<span class="bclaimed">online ✓</span>'
-                :(can?'<button class="bclaim" data-craft="'+it.id+'" type="button">Craft</button>':''))+
-          '</div>';
+  cargoEl.innerHTML=html;
+}
+/* ---- THE SHIPYARD (v1.5.2, Dakk): the ship IS the workshop — her
+   portrait up top gaining every system you build, the Fabricator and the
+   Research Bench beneath, recipes folded by category. Opened by the 🛠
+   Shipyard rail button (v1.5.2b: the ship is off the doll). ---- */
+let yardOpen=false, yardView='fab';
+const _fabOpen=new Set(['part']);
+function _fabHTML(){
+  let html='';
+  const GROUPS=[['part','Basic Parts — T1'],['comp','Components — T2'],['sys','Ship Systems — T3'],['gear','Explorer Gear'],['relic','Signature Relics — the Pathfinders’ legacy']];
+  for(const [cat,label] of GROUPS){
+    const list=ITEMS.filter(it=>it.cat===cat);
+    if(!list.length) continue;
+    const open=_fabOpen.has(cat);
+    const craftable=list.filter(it=>_canCraft(it) && !(it.cat==='sys'&&itemCount(it.id)>0)).length;
+    html+='<div class="fabgrp'+(open?' open':'')+'" data-fg="'+cat+'">'+
+      '<div class="fghead" role="button" tabindex="0"><span>'+label+'</span>'+
+      '<span class="cnt">'+(craftable?craftable+' craftable':'')+'</span><span class="wchev"></span></div>'+
+      '<div class="fgbody">';
+    if(cat==='relic') html+='<div class="ambient" style="font-size:10px;color:var(--faint);font-style:italic;margin:0 6px 6px">Nine blueprints, one per claimed Prime Codex Signature — recovered from the order&#8217;s lost beacons.</div>';
+    for(const it of list){
+      const own=itemCount(it.id);
+      const built=it.cat==='sys' && own>0;
+      const sigLock=it.sig && !primeFill[it.sig] ? (SIGS.find(s2=>s2.id===it.sig)||{}).name : null;
+      const gatedBy=sigLock ? null : (it.req && itemCount(it.req)<1 ? (ITEM_BY.get(it.req)||{}).name : null);
+      const can=_canCraft(it) && !built;
+      const bits=[];
+      const _SRC={Nd:'Geode worlds', Pm:'Carbon worlds', Vg:'Glass deserts', Pz:'Magma seas'};
+      for(const k in (it.cost||{})){
+        const have=cargo.get(k)||0, need=it.cost[k];
+        bits.push('<span style="color:'+(have>=need?'#7fe6a0':'#ff8a72')+'"><img class="ci" src="'+elemIcon(k)+'" alt="">'+need+'× '+(ELEM_NAME[k]||k)+
+          (_SRC[k]?'<span style="opacity:.6"> — '+_SRC[k]+'</span>':'')+' <span style="opacity:.65">('+have+')</span></span>');
       }
+      for(const k in (it.parts||{})){
+        const have=itemCount(k), need=it.parts[k];
+        bits.push('<span style="color:'+(have>=need?'#7fe6a0':'#ff8a72')+'"><img class="ci" src="'+partIcon(k)+'" alt="">'+need+'× '+((ITEM_BY.get(k)||{}).name||k)+' <span style="opacity:.65">('+have+')</span></span>');
+      }
+      if(it.sd) bits.push('<span style="color:'+(essence>=it.sd?'#7fe6a0':'#ff8a72')+'">☄'+it.sd+'</span>');
+      html+='<div class="bset'+(built?' done':'')+'"><span><img class="ci big" src="'+partIcon(it.id)+'" alt=""> <b>'+it.name+'</b>'+
+        (it.slot?' <span class="gslot">'+(EQ_SLOTS.find(s=>s.id===it.slot)||{}).ic+' '+it.slot+'</span>':'')+
+        (own&&it.cat!=='sys'?' <span style="color:#7fe6a0">×'+own+'</span>':'')+' — '+it.d+
+        (built?'':'<br><span class="bcnt">'+(sigLock?'🔒 the blueprint waits on the '+sigLock+' (Prime Codex)':(gatedBy?'requires '+gatedBy:bits.join(' + ')))+'</span>')+'</span>'+
+        (built?'<span class="bclaimed">online ✓</span>'
+              :(can?'<button class="bclaim" data-craft="'+it.id+'" type="button">Craft</button>':''))+
+        '</div>';
     }
-    cargoEl.innerHTML=html;
-    return;
+    html+='</div></div>';
   }
+  return html;
+}
+function _benchHTML(){
+  let html='';
   for(const t of TECHS){
     const own=techOwned.has(t.id);
     const gated=t.req && !techOwned.has(t.req);
     const afford=_canAfford(t);
-    /* costs in PLAIN NAMES, each lit green when you hold enough — nobody
-       should need the periodic table to build a drive (Dakk playtest) */
     const costTxt=Object.keys(t.cost).map(k=>{
       const have=cargo.get(k)||0, need=t.cost[k];
       return '<span style="color:'+(have>=need?'#7fe6a0':'#ff8a72')+'"><img class="ci" src="'+elemIcon(k)+'" alt="">'+need+'× '+(ELEM_NAME[k]||k)+' <span style="opacity:.65">('+have+')</span></span>';
@@ -13824,24 +14031,52 @@ function renderCargo(){
           :(afford?'<button class="bclaim" data-tech="'+t.id+'" type="button">Build</button>':''))+
       '</div>';
   }
-  cargoEl.innerHTML=html;
+  return html;
 }
+function renderYard(){
+  const el=document.getElementById('yardbench'); if(!el) return;
+  const shipEl=document.getElementById('yardship');
+  if(shipEl){
+    const sysNames=ITEMS.filter(it=>it.cat==='sys' && itemCount(it.id)>0).map(it=>it.name);
+    shipEl.innerHTML='<img class="shipimg" src="'+shipImage()+'" alt="Your ship">'+
+      '<div class="shipcap">'+(sysNames.length?sysNames.join(' · ')+' online':'A bare hull on chemical thrusters — build her out below.')+'</div>';
+  }
+  let html='<div class="ctabs">'+
+    '<span class="ctab'+(yardView==='fab'?' on':'')+'" data-yt="fab" role="button" tabindex="0">Fabricator</span>'+
+    '<span class="ctab'+(yardView==='bench'?' on':'')+'" data-yt="bench" role="button" tabindex="0">Research</span></div>';
+  html+= yardView==='fab' ? _fabHTML() : _benchHTML();
+  el.innerHTML=html;
+}
+function openYard(){
+  yardOpen=true;
+  closePanels('yard');
+  const y=document.getElementById('yard'); if(y) y.style.display='flex';
+  renderYard();
+  try{ if(tutDone){ const card=document.getElementById('yardcard'); if(card && !card.querySelector('[data-pnx]')) card.appendChild(_mkPnx('yard')); } }catch(_){ }
+}
+function closeYard(){ yardOpen=false; const y=document.getElementById('yard'); if(y) y.style.display='none'; }
 if(cargoBtn){
-  /* v1.5: the 🧰 button is a shortcut into the character screen, landed
-     on its inventory (the cargo panel folded into the sheet) */
+  /* v1.5.2b (Dakk): the rail button IS the Shipyard now — Fabricator +
+     Research live here; the inventory lives only on the character sheet */
   cargoBtn.addEventListener('click', ()=>{
-    if(sheetOpen) closeSheet(); else openSheet('inv');
+    if(yardOpen) closeYard(); else openYard();
   });
 }
-if(cargoEl){
-  cargoEl.addEventListener('click', e=>{
-    const ct=e.target.closest('[data-ct]');
-    if(ct){ cargoView=ct.dataset.ct; renderCargo(); refocus(cargoEl, '[data-ct="'+cargoView+'"]'); return; }
-    const t=e.target.closest('[data-tech]');
-    if(t){ buyTech(t.dataset.tech); return; }
-    const cr=e.target.closest('[data-craft]');
-    if(cr) craftItem(cr.dataset.craft);
-  });
+{
+  const _yardEl=document.getElementById('yard');
+  if(_yardEl){
+    _yardEl.addEventListener('click', e=>{
+      const yt=e.target.closest('[data-yt]');
+      if(yt){ yardView=yt.dataset.yt; renderYard(); return; }
+      const fg=e.target.closest('.fghead');
+      if(fg){ const grp=fg.closest('.fabgrp'); const cat=grp&&grp.dataset.fg;
+        if(cat){ if(_fabOpen.has(cat)) _fabOpen.delete(cat); else _fabOpen.add(cat); renderYard(); } return; }
+      const t=e.target.closest('[data-tech]');
+      if(t){ buyTech(t.dataset.tech); return; }
+      const cr=e.target.closest('[data-craft]');
+      if(cr) craftItem(cr.dataset.craft);
+    });
+  }
 }
 
 /* ================= THE FABRICATOR (v1.4 "THE ASCENT") =================
@@ -13943,14 +14178,14 @@ const ITEM_BY=new Map(ITEMS.map(it=>[it.id, it]));
    boots — plus the working pair, Tool and ship Module */
 const EQ_SLOTS=[
   {id:'helmet',   ic:'⛑',  name:'Helmet'},
-  {id:'ears',     ic:'🎧', name:'Earpiece'},
+  {id:'ears',     ic:'💠', name:'Earpiece'},   /* an earring, not headphones (Dakk) */
   {id:'necklace', ic:'📿', name:'Necklace'},
   {id:'suit',     ic:'🧑‍🚀', name:'Suit'},
   {id:'gloves',   ic:'🧤', name:'Gloves'},
   {id:'legs',     ic:'👖', name:'Leggings'},
   {id:'boots',    ic:'🥾', name:'Boots'},
   {id:'tool',     ic:'⛏',  name:'Tool'},
-  {id:'module',   ic:'🛬', name:'Module'},
+  {id:'module',   ic:'🎒', name:'Module'},   /* worn on the back — a pack, not a ship (Dakk); grows the hold's bags */
 ];
 const items=new Map();     /* item id → qty owned (save field items) */
 const equip={};            /* slot → item id (save field eq) */
@@ -14736,13 +14971,46 @@ let _tutHook=null, _tutStep=-1, _tutSnap=null, _tutPreIds=null, _tutTimer=0;
    mining cooldowns; the DOMAIN stays pure).
    Owns: CHARTER_STARTERS, CHARTER_POOL, chDone, chWeek, chProg, chOpen, charterEvent, renderCharters
    ---------------------------------------------------------------- */
+/* v1.5.2 ACCEPT-TO-ACTIVATE (Dakk): a charter tracks only once ACCEPTED.
+   `chk` is the "already proven" test (S1): a STATE charter whose deed is
+   already done completes on the spot at accept — no lost credit, no
+   silent banking. COUNT charters (no chk, or n>1) count from accept.
+   Training's own footfall is home ground — Earth never proves st-land. */
 const CHARTER_STARTERS=[
- {id:'st-land',  ev:'landfall',  n:1, t:'Make planetfall',      d:'Land on any world — press Land on its survey card, or dive in and confirm the descent. A first footfall pays field samples.', sd:10},
- {id:'st-mine',  ev:'mined',     n:1, t:'Prospect a dead world', d:'Land on a lifeless world and press Mine Deposits — the elements stock your Cargo hold for research.', sd:15},
- {id:'st-scan',  ev:'bioscan',   n:1, t:'Discover life',         d:'Find a living world and press Discover Life on its card — mind the danger percentage, or send a scout.', sd:15},
- {id:'st-scout', ev:'scout-set', n:1, t:'Name a Field Scout',    d:'Open one of your fauna in the Compendium and press Scout — it takes the hit when a bioscan turns hostile.', sd:15},
- {id:'st-conq',  ev:'conquest',  n:1, t:'Conquer a world',       d:'Press Conquer Planet on a world with fauna and pick a champion — yourself, or one of your beasts.', sd:25},
+ {id:'st-land',  ev:'landfall',  n:1, t:'Make planetfall',      d:'Land on any world — press Land on its survey card, or dive in and confirm the descent. A first footfall pays field samples.', sd:10,
+   chk:()=>{ for(const s of surfSeen) if(s!==133) return true; return false; }},
+ {id:'st-mine',  ev:'mined',     n:1, t:'Prospect a dead world', d:'Land on a lifeless world and press Mine Deposits — the elements stock your Cargo hold for research.', sd:15,
+   chk:()=>(stats.mines||0)>0},
+ {id:'st-scan',  ev:'bioscan',   n:1, t:'Discover life',         d:'Find a living world and press Discover Life on its card — mind the danger percentage, or send a scout.', sd:15, item:'earpiece'},
+ {id:'st-scout', ev:'scout-set', n:1, t:'Name a Field Scout',    d:'Open one of your fauna in the Compendium and press Scout — it takes the hit when a bioscan turns hostile.', sd:15,
+   chk:()=>!!scoutId},
+ {id:'st-conq',  ev:'conquest',  n:1, t:'Conquer a world',       d:'Press Conquer Planet on a world with fauna and pick a champion — yourself, or one of your beasts.', sd:25,
+   chk:()=>{ for(const s of conquered.keys()) if(s!==133) return true; return false; }},
+ /* v1.5.2b THE SOL TOUR (Dakk: "think of it like EverQuest — quests that
+    send you out and bring you back"): a guided lap of the home system,
+    each stop paying on the spot. All reachable at stage 0. */
+ {id:'st-mercury', ev:'landfall', filt:x=>x&&x.planetSeed===131, n:1, t:'First footfall: Mercury', d:'Sol&#8217;s innermost world bakes in the glare. Stand on it — the sunward veins run rich.', sd:10,
+   chk:()=>surfSeen.has(131), item:'headlamp'},
+ {id:'st-mars',    ev:'landfall', filt:x=>x&&x.planetSeed===134, n:1, t:'The red neighbor',        d:'Mars waited a long age for boots. Land, and read the rust from the ground.', sd:10,
+   chk:()=>surfSeen.has(134), item:'magboots'},
+ {id:'st-giants',  ev:'mined', filt:x=>x&&(x.planetSeed===135||x.planetSeed===136), n:5, t:'Wells of the giants', d:'Set the drills running in Jupiter or Saturn&#8217;s deep decks — 5 loads between them.', sd:15, item:'meteor'},
+ {id:'st-ice',     ev:'landfall', filt:x=>x&&(x.planetSeed===137||x.planetSeed===138), n:1, t:'The cold frontier', d:'Uranus or Neptune — stand at the edge of Sol&#8217;s long dark, where the ices wait.', sd:10,
+   chk:()=>surfSeen.has(137)||surfSeen.has(138), item:'fieldlegs'},
+ {id:'st-comp',    ev:'crafted', filt:x=>x&&x.cat==='comp', n:1, t:'A working component',  d:'Assemble any T2 component at the 🛠 Shipyard — the Jump Drive is built from these.', sd:15,
+   chk:()=>ITEMS.some(it=>it.cat==='comp'&&itemCount(it.id)>0)},
 ];
+/* v1.5.2 PROGRESSIVE CHAINS (Dakk's quest-system law): the board shows
+   only AVAILABLE work — each chain reveals ONE link at a time; completing
+   it reveals the next. The five TRADES are the spine (they open the
+   weekly board when the chain completes — S3); the SOL TOUR is optional
+   side income and gates nothing. A chain never reveals a link the
+   player's ring can't reach (the _far0 law, S2). */
+const CH_CHAINS=[
+ {id:'trades', ids:['st-land','st-mine','st-scan','st-scout','st-conq']},
+ {id:'tour',   ids:['st-mercury','st-mars','st-giants','st-ice','st-comp']},
+];
+const CH_CAP=3;            /* a full slate (S4) */
+const chacc=new Set();     /* accepted, incomplete charter ids (save chacc) */
 const CHARTER_POOL=[
  {id:'wk-land',  ev:'landfall', n:3, t:'Boots on three worlds', d:'Make planetfall on 3 worlds you have never stood on.', sd:20},
  {id:'wk-mine',  ev:'mined', filt:x=>x&&x.first, n:3, t:'Deep veins', d:'Mine deposits on 3 dead worlds you have never mined.', sd:25},
@@ -14766,6 +15034,7 @@ function _chRoll(){
   if(wk!==chWeek){
     chWeek=wk;
     for(const k in chProg) if(k[0]==='w') delete chProg[k];
+    for(const id of [...chacc]) if(id[0]==='w') chacc.delete(id);   /* last week's slate expires */
   }
 }
 function _chWeekly(){
@@ -14774,36 +15043,84 @@ function _chWeekly(){
   for(let i=0;i<3 && pool.length;i++) out.push(pool.splice((r()*pool.length)|0,1)[0]);
   return out;
 }
-function _chActive(){
-  _chRoll();
-  const rem=CHARTER_STARTERS.filter(c=>!chDone.has(c.id));
-  return rem.length ? rem : _chWeekly();   /* all starters listen at once — no lost credit */
-}
+function _chById(id){ return CHARTER_STARTERS.find(c=>c.id===id)||CHARTER_POOL.find(c=>c.id===id); }
 function _chDoneOf(c){ return c.id[0]==='s' ? chDone.has(c.id) : (chProg[c.id]||0)>=c.n; }
+/* v1.4 review catch, now the S2 chain law: at ring 0 the life-hunting
+   trades (scan/scout/conquer) are beyond Sol — a chain must never REVEAL
+   a link the player's ring can't reach */
+function _far0Ids(){ return (typeof ascStage==='function' && ascStage()===0)?{'st-scan':1,'st-scout':1,'st-conq':1}:{}; }
+function _tradesDone(){ return CH_CHAINS[0].ids.every(id=>chDone.has(id)); }
+function _chainNext(chain){
+  const id=chain.ids.find(i=>!chDone.has(i));
+  if(!id) return null;
+  return _far0Ids()[id] ? {locked:true, id} : {locked:false, id, c:_chById(id)};
+}
+function _chLockedNote(){
+  for(const chain of CH_CHAINS){ const nx=_chainNext(chain); if(nx && nx.locked) return '⬆ The next trade awaits the stars — build the ⚡ Jump Drive.'; }
+  return '';
+}
+function _chAvailable(){   /* revealed, reachable, not yet accepted */
+  _chRoll();
+  const out=[];
+  for(const chain of CH_CHAINS){
+    const nx=_chainNext(chain);
+    if(nx && !nx.locked && !chacc.has(nx.id)) out.push(nx.c);
+  }
+  if(_tradesDone()) for(const c of _chWeekly()) if(!chacc.has(c.id) && !_chDoneOf(c)) out.push(c);
+  return out;
+}
+function _chAccepted(){    /* accepted and still in the field */
+  _chRoll();
+  const wkIds=_tradesDone()?new Set(_chWeekly().map(c=>c.id)):null;
+  return [...chacc].map(_chById).filter(Boolean)
+    .filter(c=>!_chDoneOf(c))
+    .filter(c=>c.id[0]!=='w' || (wkIds&&wkIds.has(c.id)));
+}
+/* v1.5.2 CHARTER GEAR (S5, static phase): a link can pay a CRAFTED piece —
+   existing low-tier ids only, the same for every explorer. The quiet
+   pieces (lamp, boots, pendant, leggings, earpiece) outfit the early
+   game; rigs, gloves and suits stay the Fabricator's moment. */
+function _chGrant(id){
+  const it=ITEM_BY.get(id); if(!it) return '';
+  items.set(id, itemCount(id)+1);
+  try{ if(!equip[it.slot]) equipItem(it.slot, id, true); }catch(_){ }
+  try{ showCargoBtn(); }catch(_){ }
+  return ' The charter pays gear: '+it.name+' — yours, worn or held.';
+}
+function _chComplete(c, proven){
+  const tradesBefore=_tradesDone();
+  if(c.id[0]==='s') chDone.add(c.id); else chProg[c.id]=c.n;
+  chacc.delete(c.id);
+  essence+=c.sd; stats.essenceEarned=(stats.essenceEarned||0)+c.sd;
+  stats.charters=(stats.charters||0)+1;
+  playRaritySting(2);
+  const gear=c.item?_chGrant(c.item):'';
+  const reveal=_chAvailable().find(x=>x.id[0]==='s');
+  toast('Charter Complete', '“'+c.t+'”'+(proven?' — already proven.':'')+' +'+c.sd+' ☄ Stardust.'+gear+
+    (!tradesBefore && _tradesDone() ? ' The trades are learned — the weekly charter board is open.' : '')+
+    (reveal ? ' A new charter is on the board: '+reveal.t+' — accept it to begin.' : (_chLockedNote()?' '+_chLockedNote():'')), 'charters');
+}
+function chAccept(id){
+  if(!tutDone) return;   /* the board is inert until training ends — accepts too */
+  const c=_chById(id);
+  if(!c || chacc.has(id) || _chDoneOf(c)) return;
+  if(_chAccepted().length>=CH_CAP){ toast('Charter Board', 'Three charters is a full slate — see one through first.'); return; }
+  chacc.add(id);
+  let proven=false;
+  try{ proven=!!(c.chk && c.chk()); }catch(_){ proven=false; }
+  if(proven) _chComplete(c, true);
+  else toast('Charter Accepted', '“'+c.t+'”'+(c.n>1?' — counting from here on.':'')+' Pays +'+c.sd+' ☄ on completion.', 'charters');
+  if(chOpen) renderCharters(); _chBadge(); checkAch(); renderRank(); queueSave();
+}
 function charterEvent(type, detail){
   if(!tutDone || _loading) return;
   let hit=false;
-  for(const c of _chActive()){
-    if(_chDoneOf(c) || c.ev!==type) continue;
+  for(const c of _chAccepted()){
+    if(c.ev!==type) continue;
     if(c.filt && !c.filt(detail)) continue;
     chProg[c.id]=(chProg[c.id]||0)+1;
     hit=true;
-    if((chProg[c.id]||0)>=c.n){
-      if(c.id[0]==='s') chDone.add(c.id);
-      essence+=c.sd; stats.essenceEarned=(stats.essenceEarned||0)+c.sd;
-      stats.charters=(stats.charters||0)+1;
-      playRaritySting(2);
-      /* v1.4 review catch: at Ascent stage 0 the life-hunting starters
-         (scan/scout/conquer) are beyond Sol — never point the player at
-         a charter they cannot physically reach yet */
-      const _far0=(typeof ascStage==='function' && ascStage()===0)?{'st-scan':1,'st-scout':1,'st-conq':1}:{};
-      const rem0=CHARTER_STARTERS.filter(x=>!chDone.has(x.id));
-      const nxt=rem0.find(x=>!_far0[x.id]);
-      toast('Charter Complete', '“'+c.t+'” — +'+c.sd+' ☄ Stardust.'+(c.id[0]==='s'
-        ? (nxt ? ' Next charter: '+nxt.t+'.'
-          : (rem0.length ? ' The rest of the board awaits the stars beyond Sol.'
-                         : ' The trades are learned — the weekly charter board is open.')) : ''));
-    }
+    if((chProg[c.id]||0)>=c.n) _chComplete(c, false);
   }
   if(hit){ if(chOpen) renderCharters(); _chBadge(); checkAch(); renderRank(); queueSave(); }
 }
@@ -14822,16 +15139,23 @@ function nextStepGoal(){
       const g=ch.goals.find(g2=>(ascProg[g2.id]||0)<g2.n);
       if(g){
         const p=Math.min(ascProg[g.id]||0, g.n);
-        return {key:'asc:'+g.id, tt:'🧭 Next Step — '+ch.name.replace(/^Chapter \d+ — /,''),
+        return {key:'asc:'+g.id, tt:'🧭 Next Step — '+ch.name.replace(/^Chapter \d+ — /,''), go:'charters',
           ms:g.t.replace(/&#8217;/g,'’')+(g.n>1?' ('+p+' / '+g.n+')':'')+'. The chapter rides atop your Charters board (top right).'};
       }
     }
-    const _far0=(typeof ascStage==='function' && ascStage()===0)?{'st-scan':1,'st-scout':1,'st-conq':1}:{};
-    const c=_chActive().find(c2=>!_chDoneOf(c2) && !_far0[c2.id]);
-    if(c){
-      const p=Math.min(chProg[c.id]||0, c.n);
-      return {key:'ch:'+c.id+(c.id[0]==='w'?':'+chWeek:''), tt:'🧭 Next Charter — '+c.t,
-        ms:c.d+(c.n>1?' ('+p+' / '+c.n+')':'')+' Pays +'+c.sd+' ☄ on the spot.'};
+    /* v1.5.2 the chain speaks: an accepted charter first; else the next
+       link waiting for its ACCEPT (S9) */
+    const accN=_chAccepted();
+    if(accN.length){
+      const c=accN[0], p=Math.min(chProg[c.id]||0, c.n);
+      return {key:'ch:'+c.id+(c.id[0]==='w'?':'+chWeek:''), tt:'🧭 Next Charter — '+c.t, go:'charters',
+        ms:c.d+(c.n>1?' ('+p+' / '+c.n+')':'')+' Pays +'+c.sd+' ☄ on completion.'};
+    }
+    const avN=_chAvailable();
+    if(avN.length){
+      const c=avN[0];
+      return {key:'chacc:'+c.id+(c.id[0]==='w'?':'+chWeek:''), tt:'🧭 A Charter Awaits — '+c.t, go:'charters',
+        ms:'Accept it on the Charters board (top right) — pays +'+c.sd+' ☄.'};
     }
     if(primeCount()<9){
       return {key:'prime:'+primeCount(), tt:'🧭 The Long Road',
@@ -14850,7 +15174,7 @@ function _questNudge(){
     }
   }catch(_){ }
   _nudged.add(g.key);
-  toast(g.tt, g.ms);
+  toast(g.tt, g.ms, g.go);
 }
 document.addEventListener('pointerdown', ()=>{ _lastActT=Date.now(); }, {passive:true, capture:true});
 document.addEventListener('keydown', ()=>{ _lastActT=Date.now(); }, {passive:true, capture:true});
@@ -14861,12 +15185,10 @@ setInterval(()=>{ try{
 const chBtn=document.getElementById('chbtn'), chPanel=document.getElementById('chpanel');
 function _chBadge(){
   const dot=chBtn&&chBtn.querySelector('.dot');
-  if(dot) dot.style.display=_chActive().some(c=>!_chDoneOf(c))?'':'none';
+  if(dot) dot.style.display=(_chAvailable().length||_chAccepted().length)?'':'none';
 }
 function renderCharters(){
   if(!chPanel) return;
-  const list=_chActive().length && CHARTER_STARTERS.some(c=>!chDone.has(c.id)) ? CHARTER_STARTERS : _chWeekly();
-  const starters=list===CHARTER_STARTERS;
   let h='';
   /* v1.4: the Ascent chapter rides pinned above the charter board — the
      mainline always names your next step */
@@ -14882,21 +15204,43 @@ function renderCharters(){
       }
       h+='</div>';
     } else if(typeof ascCh!=='undefined' && ascCh>=ASC_CHAPTERS.length && (itemCount('igdrive')||itemCount('array')||itemCount('jumpdrive'))){
-      h+='<div class="ambient" style="color:#7fd0ff">⬆ The Ascent is complete — the frontier ladder is yours.</div>';
+      h+='<div class="ambient" style="color:#7fd0ff">⬆ Every chapter is closed — the frontier ladder is yours.</div>';
     }
   }
-  h+='<div class="ehead">'+(starters?'Starter charters — learn the trades':'Weekly charters')+'</div>';
-  if(!starters) h+='<div class="ambient">Three fresh charters every week — the same board for every explorer in the universe.</div>';
-  const _far0=(starters && typeof ascStage==='function' && ascStage()===0)?{'st-scan':1,'st-scout':1,'st-conq':1}:{};
-  for(const c of list){
-    const done=_chDoneOf(c), p=Math.min(chProg[c.id]||0, c.n);
-    h+='<div class="ch'+(done?' done':'')+'"><div class="ct">'+(done?'<span class="chk">✓</span> ':'')+c.t+
-      (c.n>1?' <span class="cp">'+p+' / '+c.n+'</span>':'')+
-      '<span class="cr">+'+c.sd+' ☄</span></div>'+
-      (done?'':'<div class="cd">'+c.d+(_far0[c.id]?' <span style="color:#7fd0ff">Awaits the stars — Sol&#8217;s worlds hold no wild life; build the ⚡ Jump Drive first.</span>':'')+'</div>')+'</div>';
+  /* v1.5.2 the progressive board: Accepted (in the field) → Available
+     (accept to begin) → the chain-locked note → the honored count */
+  const acc=_chAccepted(), avail=_chAvailable(), wkOpen=_tradesDone();
+  if(acc.length){
+    h+='<div class="ehead">Accepted — in the field</div>';
+    for(const c of acc){
+      const p=Math.min(chProg[c.id]||0, c.n);
+      h+='<div class="ch"><div class="ct">'+c.t+
+        (c.n>1?' <span class="cp">'+p+' / '+c.n+'</span>':'')+
+        '<span class="cr">+'+c.sd+' ☄</span></div>'+
+        '<div class="cd">'+c.d+(c.item&&ITEM_BY.get(c.item)?' <span style="color:#ffd96a">Pays gear: '+ITEM_BY.get(c.item).name+'.</span>':'')+'</div></div>';
+    }
   }
+  if(avail.length){
+    h+='<div class="ehead">Available — accept to begin</div>';
+    if(acc.length>=CH_CAP) h+='<div class="ambient">Three charters is a full slate — see one through to accept another.</div>';
+    for(const c of avail){
+      h+='<div class="ch"><div class="ct">'+c.t+
+        '<span class="cr">+'+c.sd+' ☄</span><span class="cacc" role="button" tabindex="0" data-chacc="'+c.id+'">Accept</span></div>'+
+        '<div class="cd">'+c.d+(c.item&&ITEM_BY.get(c.item)?' <span style="color:#ffd96a">Pays gear: '+ITEM_BY.get(c.item).name+'.</span>':'')+'</div></div>';
+    }
+  }
+  const lock=_chLockedNote();
+  if(lock) h+='<div class="ambient" style="color:#7fd0ff">'+lock+'</div>';
+  if(wkOpen) h+='<div class="ambient">Three fresh charters every week — the same board for every explorer in the universe.</div>';
+  if(!acc.length && !avail.length && !lock && wkOpen) h+='<div class="ambient">The week&#8217;s board is clear — new charters at the next rollover.</div>';
+  const honored=stats.charters||0;
+  if(honored) h+='<div class="ambient">✓ '+honored+' charter'+(honored===1?'':'s')+' honored.</div>';
   chPanel.innerHTML=h;
 }
+chPanel&&chPanel.addEventListener('click',(e)=>{
+  const b=e.target&&e.target.closest&&e.target.closest('[data-chacc]');
+  if(b) chAccept(b.dataset.chacc);
+});
 if(chBtn) chBtn.addEventListener('click', ()=>{
   chOpen=!chOpen;
   chPanel.style.display=chOpen?'block':'none';
@@ -14959,9 +15303,9 @@ function ascStage(){
 }
 function ascHint(){
   const stg=ascStage();
-  return stg===0?'Sol is your charter for now — build the ⚡ Jump Drive (🧰 Fabricator) to reach the stars.'
-       :stg===1?'Your drive reaches the Neighborhood — the 📡 Long-Range Array (🧰 Fabricator) charts the whole galaxy.'
-       :'The dark between galaxies needs the 🌌 Intergalactic Drive — the Fabricator has the recipe.';
+  return stg===0?'Sol is your charter for now — build the ⚡ Jump Drive at the 🛠 Shipyard (right rail).'
+       :stg===1?'Your drive reaches the Neighborhood — the 📡 Long-Range Array (🛠 Shipyard) charts the whole galaxy.'
+       :'The dark between galaxies needs the 🌌 Intergalactic Drive — the 🛠 Shipyard has the recipe.';
 }
 let _ascToastT=0;
 function ascBlock(){
@@ -15003,7 +15347,7 @@ function ascEvent(type, detail){
       hit=true;
       if(ci===ascCh && (ascProg[g.id]||0)>=g.n && !ch.goals.every(g2=>(ascProg[g2.id]||0)>=g2.n)){
         const nxt=ch.goals.find(g2=>(ascProg[g2.id]||0)<g2.n);
-        toast('⬆ The Ascent', '“'+g.t.replace(/<[^>]*>/g,'')+'” done.'+(nxt?' Next: '+nxt.t.replace(/<[^>]*>/g,'')+'.':''));
+        toast('⬆ '+ch.name, '“'+g.t.replace(/<[^>]*>/g,'')+'” done.'+(nxt?' Next: '+nxt.t.replace(/<[^>]*>/g,'')+'.':''));
       }
     }
   }
@@ -15013,7 +15357,7 @@ function ascEvent(type, detail){
     const ch=ASC_CHAPTERS[ascCh];
     ascCh++;
     playFanfare(); fxBurst(FX_GOLD, 40);
-    cinematic({kicker:'⬆ THE ASCENT', title:ch.name.replace(/&#8217;/g,'’'), sub:ch.unlockNote.replace(/&#8217;/g,'’'), hex:'#7fd0ff', tier:5,
+    cinematic({kicker:'⬆ CHAPTER COMPLETE', title:ch.name.replace(/&#8217;/g,'’'), sub:ch.unlockNote.replace(/&#8217;/g,'’'), hex:'#7fd0ff', tier:5,
       then:()=>{ const nx=_ascActive(); if(nx) toast('⬆ '+nx.name, nx.intro); }});
     gameEvent('ascent-chapter', {done:ch.id, now:ascCh});
   }
@@ -15041,7 +15385,14 @@ const TUT_STEPS=[
  {id:'atlas-open', spot:'#logbtn', allow:['#logbtn','#log'],
   text:()=>'Earth is charted — your Atlas’s first entry. Open the <b>Star Atlas</b> (right rail). Tapping any entry travels there instantly; ☆ favorites and the ⌂ home mark live there too.',
   when:(t,d)=>t==='atlas-open'&&!!d.open},
- {id:'cache', spot:'#codexbtn', allow:['#codexbtn'], enter:()=>_tutGrant(),
+ {id:'land', spot:'#panel [data-act="landcta"]', allow:['#panel','#vistabox'], acts:['landcta'],
+  text:()=>'Now stand on it. Press <b>Land</b> on Earth&#8217;s card — home never waves you off. <b>Planetside</b> opens: the world at ground level, painted from its own survey. Out there, hostile worlds fight the descent — the card always shows your odds first.',
+  when:(t,d)=>t==='landfall'&&d.planetSeed===133},
+ {id:'cache', spot:'#codexbtn', allow:['#codexbtn'],
+  enter:()=>{ _tutGrant();
+    /* the Planetside from the landing lesson gets its beat, then yields
+       the stage to the Compendium (the vista is not a managed panel) */
+    setTimeout(()=>{ try{ _lastVista=null; vistaBox.classList.remove('on'); vistaBox.style.display='none'; }catch(_){ } }, 1600); },
   text:()=>'A training cache just arrived: three Earth beasts and three Earth flora, on loan from the order. Open your <b>Compendium</b> to meet them.',
   when:(t,d)=>t==='codex-open'&&!!d.open},
  {id:'specimen', spot:'#codex', allow:['#codex'],
@@ -15073,12 +15424,12 @@ const TUT_STEPS=[
  {id:'sheet', spot:'#rank', allow:['#rank','#stats'],
   text:()=>'Now meet yourself: <b>tap your nameplate</b> to open your character screen — your explorer head to boots, with nine gear sockets on the body, your stats, and your cargo hold beneath.',
   when:(t,d)=>t==='stats-open'&&!!d.open},
- {id:'forge', spot:'#cargobtn', allow:['#cargobtn','#sheetcard'],
+ {id:'forge', spot:'#cargobtn', allow:['#cargobtn','#yardcard'],
   enter:()=>{ try{
     cargo.set('Fe',(cargo.get('Fe')||0)+6); cargo.set('Al',(cargo.get('Al')||0)+4); cargo.set('Si',(cargo.get('Si')||0)+4);
     showCargoBtn();
   }catch(_){ } },
-  text:()=>'The engineer&#8217;s trade: dead worlds carry the elements — land on one and press <b>⛏ Mine</b> to fill your hold. The order has loaned you a pinch of ore. Open your <b>🧰 Cargo</b>, switch to the <b>Fabricator</b> tab, and craft an <b>Iron Plate</b>.',
+  text:()=>'The engineer&#8217;s trade: dead worlds carry the elements — press <b>⛏ Mine</b> on one and the drills fill your hold on their own. The order has loaned you a pinch of ore. Open the <b>🛠 Shipyard</b> (right rail) and craft an <b>Iron Plate</b> at the Fabricator.',
   when:(t)=>t==='crafted'},
  {id:'horizon', spot:'#pcdxbtn', btn:'Got It',
   text:()=>'You’re ready. Scan living worlds (mind the danger %), ⚔ conquer the ones worth keeping — fight yourself or send a beast as champion — and collect ☄ Stardust every hour. The nine ✦ Signatures of the Prime Codex are the long road. The <b>? Guide</b> (bottom right) explains every system, any time.'},
@@ -15293,11 +15644,15 @@ function _tutFinish(){
     toast('✦ Welcome to the Frontier', 'Training complete. Fly far, '+(explorerName||'Explorer')+' — the Guide (?) is always at hand.');
     /* the hunt board takes over where training leaves off: five starter
        charters teach the trades in order, each paid on the spot */
-    pushNotif('Expedition Charters', 'Your hunt board is open (Charters, top right) — first charter: Make planetfall.');
+    /* v1.5.2 (S4): the first trade link is accepted for you — the
+       "more charters await" handoff stays seamless; every later link
+       wants its ACCEPT from the board */
+    try{ chacc.add('st-land'); }catch(_){ }
+    pushNotif('Expedition Charters', 'Your hunt board is open (Charters, top right) — your first charter is accepted: Make planetfall. New charters are ACCEPTED from the board as each one reveals the next.');
     /* v1.4: a NEW expedition starts its Ascent — the mainline announces
        itself once, right where training ends */
     if(typeof _ascActive==='function' && _ascActive()){
-      pushNotif('⬆ The Ascent — '+_ascActive().name, 'Sol is your charter for now. '+_ascActive().intro+' (Pinned atop your Charters board.)');
+      pushNotif('⬆ '+_ascActive().name, 'Sol is your charter for now. '+_ascActive().intro+' (Pinned atop your Charters board.)');
     }
     _chBadge();
   }
@@ -15680,8 +16035,14 @@ const PANELS=[
   {id:'charters', el:()=>chPanel,  btn:'#chbtn',     x:1, open:()=>chOpen,     close:()=>{ chOpen=false;     chPanel.style.display='none'; }},
   {id:'events',   el:()=>eventsEl, btn:'#eventsbtn', x:1, open:()=>eventsOpen, close:()=>{ eventsOpen=false; eventsEl.style.display='none'; clearInterval(_evTimer); }},
   /* v1.5: stats + cargo merged into the one character screen */
-  {id:'sheet',    el:()=>document.getElementById('sheetcard'), btn:'#rank,#cargobtn', x:1,
+  {id:'sheet',    el:()=>document.getElementById('sheetcard'), btn:'#rank', x:1,
     open:()=>sheetOpen, close:()=>closeSheet()},
+  /* v1.5.2: the Shipyard (ship + Fabricator + Research) and the Records
+     board (rarity ladder + achievements) are their own surfaces */
+  {id:'yard',     el:()=>document.getElementById('yardcard'), btn:'#cargobtn', x:1,
+    open:()=>yardOpen, close:()=>closeYard()},
+  {id:'records',  el:()=>document.getElementById('records'), btn:'#recbtn', x:1,
+    open:()=>recOpen, close:()=>{ recOpen=false; const r9=document.getElementById('records'); if(r9) r9.style.display='none'; }},
   {id:'tray',     el:()=>trayEl,   btn:'#bellwrap',  x:0, open:()=>trayOpen,   close:()=>{ trayOpen=false;   trayEl.style.display='none'; }},
   {id:'set',      el:()=>setPanel, btn:'#setbtn',    x:0, open:()=>setPanel.style.display==='block', close:()=>{ setPanel.style.display='none'; }},
   {id:'guide',    el:()=>document.getElementById('guidebox'), btn:'#helpbtn', x:0,
@@ -15729,7 +16090,9 @@ function _mkPnx(id){
 for(const p of PANELS){
   if(!p.x) continue;
   const el=p.el && p.el(); if(!el) continue;
-  const seat=()=>{ if(tutDone && !el.querySelector('[data-pnx]')) el.appendChild(_mkPnx(p.id)); };
+  /* v1.5.2b (Dakk: "the ✕ is off"): the ✕ seats FIRST + sticky, so it
+     rides the top of the panel even when the list under it scrolls */
+  const seat=()=>{ if(tutDone && !el.querySelector('[data-pnx]')) el.insertBefore(_mkPnx(p.id), el.firstChild); };
   new MutationObserver(seat).observe(el, {childList:true});
   seat();
 }
@@ -15781,13 +16144,12 @@ function renderStats(){
     (stats.best>0?'<div class="srow"><span class="k">Highest grade ever reached</span><span class="gbadge'+(stats.best>=12?' irid':'')+'" style="color:'+GRADE_TIERS[Math.min(stats.best,TIER_MAX)].hex+'">'+GRADE_TIERS[Math.min(stats.best,TIER_MAX)].name+'</span></div>':'')+
     '<div class="srow"><span class="k">Apex Guardians felled</span><span>'+(stats.guardians||0)+'</span></div>';
   html+='<div class="agrp'+(_agOpen.has('__stats')?' open':'')+'" data-ag="__stats">'+
-    '<div class="aghead"><span><span class="arr">\u25B8</span>Statistics</span><span class="cnt"></span></div>'+
+    '<div class="aghead"><span>Statistics</span><span class="cnt"></span><span class="wchev"></span></div>'+
     '<div class="agbody">'+_statBody+'</div></div>';
-  /* v1.5.1 UNIFORM CARD LAW (Dakk's crowding pass): critical numbers stay
-     open — everything collectible folds. The nameplate picker and rarity
-     ladder share one Collection fold; the achievement shelves live inside
-     ONE master Achievements fold (nested groups; child-combinator CSS). */
-  let collBody='<h4 style="margin-top:2px">Nameplate</h4><div class="plates">'+
+  /* v1.5.2 (Dakk): the character sheet is YOU, nothing else — rank, battle
+     stats, statistics, and the nameplate fold. The rarity ladder and every
+     achievement shelf moved OUT to the 🏆 Records board (right rail). */
+  let collBody='<div class="plates">'+
     '<span class="plate auto'+(nameHue<0?' sel':'')+'" data-plate="-1" title="Match current rank">A</span>'+
     RANK_HUES.map((h,i)=>{
       const un=i<=(stats.bestRank||0);
@@ -15795,24 +16157,31 @@ function renderStats(){
         (un?' data-plate="'+i+'"':'')+(h!=='irid'?' style="background:'+h+'"':'')+
         ' title="'+RANKS[i][1]+(un?'':' — reach this rank to unlock')+'"></span>';
     }).join('')+'</div>';
-  collBody+='<h4>Rarity ladder</h4><div class="tiers">';
-  for(const T of GRADE_TIERS){
-    const n=tierHave[T.t];
-    collBody+='<div class="tier" style="border-color:'+T.hex+(n?'':'44')+';color:'+T.hex+(n?'':'66')+'">'+
-      '<div class="c">'+n+'</div>'+T.name+'</div>';
-  }
-  collBody+='</div>';
   html+='<div class="agrp'+(_agOpen.has('__coll')?' open':'')+'" data-ag="__coll">'+
-    '<div class="aghead"><span><span class="arr">▸</span>Collection</span><span class="cnt">'+
-      (rarest&&rarest.grade?'<span style="color:'+rarest.grade.hex+'">'+rarest.grade.name+'</span>':'')+'</span></div>'+
+    '<div class="aghead"><span>Nameplate</span><span class="cnt"></span><span class="wchev"></span></div>'+
     '<div class="agbody">'+collBody+'</div></div>';
-  /* v1.5: the Cosmic Events system (beacon + events) is dormant — its
-     achievement shelf hides with it rather than dangle unreachable goals.
-     Anything already unlocked still counts toward the total. */
+  if(rarest && rarest.grade){
+    html+='<div class="srow" style="margin-top:6px"><span class="k">Rarest find</span><span style="color:'+rarest.grade.hex+'">'+rarest.grade.name+' '+rarest.name+'</span></div>';
+  }
+  statsEl.innerHTML=html;
+}
+/* ---- 🏆 THE RECORDS BOARD (v1.5.2, Dakk): the rarity ladder and the
+   achievement shelves, out of the character sheet and into their own
+   right-rail panel — the trophy room, not the mirror. ---- */
+let recOpen=false;
+function renderRecords(){
+  const el=document.getElementById('records'); if(!el) return;
+  const tierHave=new Array(GRADE_TIERS.length).fill(0);
+  for(const e of codex.values()) if(e.grade) tierHave[e.grade.tier]++;
+  let html='<div class="chead" style="color:#ffd96a">🏆 Records</div>';
+  html+='<h4>Rarity ladder</h4><div class="tiers">'+GRADE_TIERS.map(T=>{
+    const n=tierHave[T.t];
+    return '<div class="tier" style="border-color:'+T.hex+(n?'':'44')+';color:'+T.hex+(n?'':'66')+'"><div class="c">'+n+'</div>'+T.name+'</div>';
+  }).join('')+'</div>';
   const _achShown=ACH.filter(a=>!(EVENTS_DORMANT && a.cat==='Cosmic Events' && !unlocked.has(a.id)));
+  html+='<h4 style="margin-top:12px">Achievements · '+unlocked.size+' / '+_achShown.length+'</h4>';
   const cats=[];
   for(const a of _achShown) if(!cats.includes(a.cat||'Misc')) cats.push(a.cat||'Misc');
-  let achBody='';
   for(const cat of cats){
     const list2=_achShown.filter(a=>(a.cat||'Misc')===cat);
     const got=list2.filter(a=>unlocked.has(a.id)).length;
@@ -15822,20 +16191,34 @@ function renderStats(){
       const on=unlocked.has(a.id);
       body+='<div class="ach'+(on?'':' off')+'"><span class="ic">'+a.ic+'</span><span><b>'+a.name+'</b> — '+a.d+'</span></div>';
     }
-    achBody+='<div class="agrp'+(open?' open':'')+'" data-ag="'+cat+'">'+
-      '<div class="aghead"><span><span class="arr">▸</span>'+cat+'</span><span class="cnt">'+got+' / '+list2.length+'</span></div>'+
+    html+='<div class="agrp'+(open?' open':'')+'" data-ag="'+cat+'">'+
+      '<div class="aghead"><span>'+cat+'</span><span class="cnt">'+got+' / '+list2.length+'</span><span class="wchev"></span></div>'+
       '<div class="agbody">'+body+'</div></div>';
   }
-  html+='<div class="agrp'+(_agOpen.has('__ach')?' open':'')+'" data-ag="__ach">'+
-    '<div class="aghead"><span><span class="arr">▸</span>Achievements</span><span class="cnt">'+unlocked.size+' / '+_achShown.length+'</span></div>'+
-    '<div class="agbody">'+achBody+'</div></div>';
-  statsEl.innerHTML=html;
+  el.innerHTML=html;
 }
+(function(){
+  const rb=document.getElementById('recbtn'), re=document.getElementById('records');
+  if(rb && re){
+    rb.addEventListener('click', ()=>{
+      recOpen=!recOpen;
+      re.style.display=recOpen?'block':'none';
+      if(recOpen){ closePanels('records'); renderRecords(); }
+    });
+    re.addEventListener('click', e=>{
+      const h=e.target.closest('.aghead'); if(!h) return;
+      const grp=h.closest('.agrp'); if(!grp) return;
+      const cat=grp.dataset.ag;
+      if(_agOpen.has(cat)) _agOpen.delete(cat); else _agOpen.add(cat);
+      grp.classList.toggle('open');
+    });
+  }
+})();
 /* ---- THE PAPERDOLL REGION (v1.5): the full-body explorer with the nine
    sockets anchored to the body — Helmet at the head, Earpiece at the ear,
    Necklace below the chin, Suit on the chest, Gloves and Tool at the
-   hands, Leggings on the legs, Boots at the feet, and the ship Module
-   docked beside the figure on the Shipyard thumbnail. ---- */
+   hands, Leggings on the legs, Boots at the feet, and the Module — the
+   🎒 pack worn on the shoulder (v1.5.2b: the ship is off the doll). ---- */
 function renderDoll(){
   const dollEl=document.getElementById('doll'); if(!dollEl) return;
   const r=rankInfo();
@@ -15843,8 +16226,8 @@ function renderDoll(){
     ' <span class="cfrom" id="renameme" role="button" tabindex="0" style="cursor:pointer;font-size:11px;color:#9fc2ff;font-weight:400">✎ rename</span>'+
     '<span class="drank">'+r.name+'</span></div>';
   html+='<div class="dollwrap"><img class="dollimg" src="'+paperdollAvatar()+'" alt="Your explorer">';
-  /* the ship docks beside the figure; the Module socket pins to her hull */
-  html+='<img class="dship" src="'+shipImage()+'" alt="Your ship" style="left:'+(DOLL_ANCHORS.module[0]*100)+'%;top:'+((DOLL_ANCHORS.module[1]-0.075)*100)+'%">';
+  /* v1.5.2b (Dakk): the ship lives at the Shipyard (🛠 right rail), not on
+     the doll — the Module socket is the PACK on your shoulder now */
   for(const s of EQ_SLOTS){
     const a=DOLL_ANCHORS[s.id]; if(!a) continue;
     const it=equip[s.id]?ITEM_BY.get(equip[s.id]):null;
@@ -15861,9 +16244,12 @@ function renderDoll(){
     const cur=equip[_eqOpen];
     const sl=EQ_SLOTS.find(s=>s.id===_eqOpen)||{};
     const side=a[0]<0.5?'left:12%;':'right:12%;';
-    const top=Math.min(Math.max(a[1]*100-8, 2), 72);
+    /* below the socket, so the tapped socket stays visible and tappable;
+       the header ✕ gives the empty picker a way out (post-deploy audit) */
+    const top=Math.min(Math.max(a[1]*100+5, 2), 66);
     html+='<div class="eqpick" style="'+side+'top:'+top.toFixed(0)+'%">'+
-      '<div class="chead" style="padding:2px 4px 4px">'+(sl.ic||'')+' '+(sl.name||'')+'</div>'+
+      '<div class="chead" style="padding:2px 4px 4px;display:flex;align-items:center">'+(sl.ic||'')+' '+(sl.name||'')+
+        '<span data-eqclose="1" role="button" tabindex="0" style="margin-left:auto;cursor:pointer;padding:0 4px;color:var(--dim)">✕</span></div>'+
       (cands.length?cands.map(it=>{
         const effTxt=_effWords(it);
         return '<div class="eqcand'+(cur===it.id?' on':'')+'" data-eqpick="'+it.id+'" role="button" tabindex="0">'+
@@ -15885,12 +16271,6 @@ function renderDoll(){
       '</div>';
   }
   html+='</div>';
-  {
-    const sysNames=ITEMS.filter(it=>it.cat==='sys' && itemCount(it.id)>0).map(it=>it.name);
-    html+='<div class="shipcap">'+(sysNames.length
-      ? sysNames.join(' · ')+' online'
-      : 'A bare hull on chemical thrusters — the Fabricator below builds her out.')+'</div>';
-  }
   /* the live effect readout — what all this metal actually does */
   {
     const fx=[];
@@ -15935,6 +16315,7 @@ function closeSheet(){
 }
 document.getElementById('doll').addEventListener('click', e=>{
   if(e.target && e.target.id==='renameme'){ askExplorerName(false); renderDoll(); return; }
+  if(e.target.closest && e.target.closest('[data-eqclose]')){ _eqOpen=null; renderDoll(); return; }
   const eqp=e.target.closest('[data-eqpick]');
   if(eqp){ equipItem(_eqOpen, eqp.dataset.eqpick||null); _eqOpen=null; renderDoll(); return; }
   const eqs=e.target.closest('[data-eqslot]');
@@ -15998,7 +16379,7 @@ function showFarewell(fw){
     '<div class="card" style="width:min(400px,calc(100vw - 36px));max-height:calc(100dvh - 40px);overflow-y:auto;text-align:center;padding:22px 20px;border-radius:16px;background:linear-gradient(180deg,rgba(26,32,58,0.97),rgba(13,17,32,0.97));border:1px solid rgba(170,184,236,0.3);box-shadow:0 20px 70px rgba(0,0,0,0.6)">'+
       '<div style="font:700 10px var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--plasma)">The frontier begins anew</div>'+
       '<h3 style="font:700 24px var(--ui);margin:9px 0 8px;color:#f0cf8a">Farewell'+(fw.me?', '+fw.me:'')+'</h3>'+
-      '<div style="font:12.5px/1.65 var(--ui);color:var(--dim)">Your old expedition is honored — '+(fw.n?fw.n+' species catalogued, ':'')+'every league of it real. With v1.5 the frontier starts everyone anew on the same footing: one sky, one Ascent, no head starts.</div>'+
+      '<div style="font:12.5px/1.65 var(--ui);color:var(--dim)">Your old expedition is honored — '+(fw.n?fw.n+' species catalogued, ':'')+'every league of it real. With v1.5 the frontier starts everyone anew on the same footing: one sky, one road, no head starts.</div>'+
       bestHtml+
       '<button id="farewellok" style="width:100%;margin-top:13px;padding:12px 0;font:700 12px var(--ui);letter-spacing:.1em;text-transform:uppercase;color:#1a1206;border:0;border-radius:11px;background:linear-gradient(180deg,#ffe9b0,#e0a84a);cursor:pointer">Begin the new expedition</button>'+
     '</div>';
