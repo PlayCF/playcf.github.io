@@ -1,0 +1,953 @@
+part quadruped/headFeature/horns-h0/small/v0
+frame rest anchor=16,9
+....oonoon.....
+...onnonono....
+.ooon...nooon..
+oon.......noon.
+o...........nom
+...mnnn......mm
+..mnnonnn....mm
+.nn...nonn....m
+........nm.....
+
+frame hit anchor=16,8
+....oonoon.....
+...onnonono....
+.ooon...nooon..
+oon.......noon.
+o..mnnn.....nmm
+..mnnonnn....mm
+.nn...nonn....m
+........nm.....
+
+frame tusked-crown anchor=16,9
+....oonoon.....
+...onnonono....
+.ooon...nooon..
+oon.......noon.
+o...........nom
+...mnnn......mm
+..mnnonnn....mm
+.nn...nonn....m
+........nm.....
+
+frame winged-brow anchor=16,9
+....oonoon.....
+...onnonono....
+.ooon...nooon..
+oon.......noon.
+o...........nom
+...mnnn......mm
+..mnnonnn....mm
+.nn...nonn....m
+........nm.....
+
+part quadruped/headFeature/tusks-h0/small/v0
+frame rest anchor=-2,-3
+....o..m
+....o..n
+....n.mm
+...onnnn
+..onmnn.
+.oonnn..
+onnn....
+nmn.....
+
+frame tusked-crown anchor=-2,-3
+....o..m
+....o..n
+....n.mm
+...onnnn
+..onmnn.
+.oonnn..
+onnn....
+nmn.....
+
+frame winged-brow anchor=-2,-3
+....o..m
+....o..n
+....n.mm
+...onnnn
+..onmnn.
+.oonnn..
+onnn....
+nmn.....
+
+part quadruped/headFeature/hornlet-h0/small/v0
+frame rest anchor=0,6
+.o.
+.on
+onm
+onm
+.nn
+
+frame tusked-crown anchor=0,6
+.o.
+.on
+onm
+onm
+.nn
+
+frame winged-brow anchor=0,6
+.o.
+.on
+onm
+onm
+.nn
+
+part quadruped/headFeature/horns-h6/small/v0
+frame rest anchor=10,5
+....443344..
+..443333344.
+.33.....3344
+....a3333.34
+..3322..3334
+..32.....223
+..........22
+
+frame hit anchor=10,5
+....443344..
+..443333344.
+.33.....3344
+....a3333.34
+..3322..3334
+..32.....223
+..........22
+
+frame tusked-crown anchor=8,10
+...4444....
+.4333344...
+321112344..
+.....123344
+.......1234
+........123
+........123
+........122
+........122
+.........22
+.........22
+
+frame winged-brow anchor=10,5
+....443344..
+..443333344.
+.33.....3344
+....a3333.34
+..3322..3334
+..32.....223
+..........22
+
+part quadruped/headFeature/horns-h3/small/v0
+frame rest anchor=14,5
+...443333......
+.4433...333....
+33....aa..333..
+....aa3333.333.
+...33....333332
+...........2232
+.............22
+
+frame hit anchor=14,5
+...443333......
+.4433...333....
+33....aa..333..
+....aa3333.333.
+...33....333332
+...........2232
+.............22
+
+frame tusked-crown anchor=14,5
+...443333......
+.4433...333....
+33....aa..333..
+....aa3333.333.
+...33....333332
+...........2232
+.............22
+
+frame winged-brow anchor=16,9
+....444433.......
+..443333333......
+.33......233.....
+33.........33....
+.......aa...33...
+.....aa3333..33..
+....33...233333..
+...........22332.
+.............232.
+..............32.
+...............2.
+
+part quadruped/headFeature/horns-h9/small/v0
+frame rest anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+frame hit anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+frame tusked-crown anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+frame winged-brow anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+part quadruped/headFeature/horns-h8/small/v0
+frame rest anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+frame hit anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+frame tusked-crown anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+frame winged-brow anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+part quadruped/headFeature/horns-h1/small/v0
+frame rest anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+frame hit anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+frame tusked-crown anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+frame winged-brow anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+part quadruped/headFeature/horns-h4/small/v0
+frame rest anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+frame hit anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+frame tusked-crown anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+frame winged-brow anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.33333344....
+....3222222244...
+..332...2222244..
+............2233.
+..............23.
+...............2.
+.................
+
+part quadruped/headFeature/tusks-h7/small/v0
+frame rest anchor=2,3
+......6
+..8...6
+..7...6
+..7..66
+..8.55.
+.......
+
+frame hit anchor=2,3
+......6
+..8...6
+..7...6
+..7..66
+..8.55.
+.......
+
+frame tusked-crown anchor=2,3
+......6
+..8...6
+..7...6
+..7..66
+..8.55.
+.......
+
+frame winged-brow anchor=2,3
+......6
+..8...6
+..7...6
+..7..66
+..8.55.
+.......
+
+part quadruped/headFeature/hornlet-h7/small/v0
+frame rest anchor=2,4
+..oo
+.onn
+.onn
+..nn
+..nm
+
+frame hit anchor=2,4
+..oo
+.onn
+.onn
+..nn
+..nm
+
+frame tusked-crown anchor=2,4
+..oo
+.onn
+.onn
+..nn
+..nm
+
+frame winged-brow anchor=2,4
+..oo
+.onn
+.onn
+..nn
+..nm
+
+part quadruped/headFeature/horns-h7/small/v0
+frame rest anchor=15,9
+.....44b........
+..4a3333444.....
+.322.3332444....
+....322322444...
+..332..2222244..
+..........22244.
+............223.
+.............23a
+..............23
+...............2
+
+frame hit anchor=15,9
+.....44b........
+..4a3333444.....
+.322.3332444....
+....322322444...
+..332..2222244..
+..........22244.
+............223.
+.............23a
+..............23
+...............2
+
+frame tusked-crown anchor=15,9
+.....44b........
+..4a3333444.....
+.322.3332444....
+....322322444...
+..332..2222244..
+..........22244.
+............223.
+.............23a
+..............23
+...............2
+
+frame winged-brow anchor=15,9
+.....44b........
+..4a3333444.....
+.322.3332444....
+....322322444...
+..332..2222244..
+..........22244.
+............223.
+.............23a
+..............23
+...............2
+
+part quadruped/headFeature/tusks-h3/small/v0
+frame rest anchor=3,2
+.......o
+..o...on
+..on..on
+..on..nm
+..nm.nm.
+...mmm..
+........
+
+frame hit anchor=3,2
+.......o
+..o...on
+..on..on
+..on..nm
+..nm.nm.
+...mmm..
+........
+
+frame tusked-crown anchor=3,2
+.......o
+..o...on
+..on..on
+..on..nm
+..nm.nm.
+...mmm..
+........
+
+frame winged-brow anchor=3,2
+.......o
+..o...on
+..on..on
+..on..nm
+..nm.nm.
+...mmm..
+........
+
+part quadruped/headFeature/tusks-h5/small/v0
+frame rest anchor=-4,2
+....o...
+....nn.n
+....nn.n
+no.nnnnn
+noonnnn.
+.nnnnn..
+
+frame hit anchor=-4,2
+....o...
+....nn.n
+....nn.n
+no.nnnnn
+noonnnn.
+.nnnnn..
+
+frame tusked-crown anchor=-4,2
+....o...
+....nn.n
+....nn.n
+no.nnnnn
+noonnnn.
+.nnnnn..
+
+frame winged-brow anchor=-4,2
+....o...
+....nn.n
+....nn.n
+no.nnnnn
+noonnnn.
+.nnnnn..
+
+part quadruped/headFeature/tusks-h2/small/v0
+frame rest anchor=-6,1
+....o.
+....nn
+....nn
+no.nnn
+noonn.
+.nnn..
+
+frame hit anchor=-6,1
+....o.
+....nn
+....nn
+no.nnn
+noonn.
+.nnn..
+
+frame tusked-crown anchor=-6,1
+....o.
+....nn
+....nn
+no.nnn
+noonn.
+.nnn..
+
+frame winged-brow anchor=-6,1
+....o.
+....nn
+....nn
+no.nnn
+noonn.
+.nnn..
+
+part quadruped/headFeature/hornlet-h2/small/v0
+frame rest anchor=0,3
+..o
+.no
+.nn
+...
+
+frame hit anchor=0,3
+..o
+.no
+.nn
+...
+
+frame tusked-crown anchor=0,3
+..o
+.no
+.nn
+...
+
+frame winged-brow anchor=0,3
+..o
+.no
+.nn
+...
+
+part quadruped/headFeature/tusks-h1/small/v0
+frame rest anchor=2,2
+......6
+..8...6
+..7...6
+..7..66
+..8.55.
+.......
+
+frame hit anchor=2,2
+......6
+..8...6
+..7...6
+..7..66
+..8.55.
+.......
+
+frame tusked-crown anchor=2,2
+......6
+..8...6
+..7...6
+..7..66
+..8.55.
+.......
+
+frame winged-brow anchor=2,2
+......6
+..8...6
+..7...6
+..7..66
+..8.55.
+.......
+
+part quadruped/headFeature/tusks-h6/small/v0
+frame rest anchor=2,2
+......6
+..8...6
+..7...6
+..7.55.
+.88.5..
+66.....
+
+frame hit anchor=2,2
+......6
+..8...6
+..7...6
+..7.55.
+.88.5..
+66.....
+
+frame tusked-crown anchor=2,2
+......6
+..8...6
+..7...6
+..7.55.
+.88.5..
+66.....
+
+frame winged-brow anchor=2,2
+......6
+..8...6
+..7...6
+..7.55.
+.88.5..
+66.....
+
+part quadruped/headFeature/hornlet-h1/small/v0
+frame rest anchor=0,2
+..o
+.no
+.nn
+
+frame hit anchor=0,2
+..o
+.no
+.nn
+
+frame tusked-crown anchor=0,2
+..o
+.no
+.nn
+
+frame winged-brow anchor=0,2
+..o
+.no
+.nn
+
+part quadruped/headFeature/tusks-h8/small/v0
+frame rest anchor=3,2
+.......o
+..o...on
+..on..on
+..on..nm
+..nm.nm.
+...mmm..
+........
+
+frame hit anchor=3,2
+.......o
+..o...on
+..on..on
+..on..nm
+..nm.nm.
+...mmm..
+........
+
+frame tusked-crown anchor=3,2
+.......o
+..o...on
+..on..on
+..on..nm
+..nm.nm.
+...mmm..
+........
+
+frame winged-brow anchor=3,2
+.......o
+..o...on
+..on..on
+..on..nm
+..nm.nm.
+...mmm..
+........
+
+part quadruped/headFeature/hornlet-h8/small/v0
+frame rest anchor=0,3
+..o
+.no
+.nn
+...
+
+frame hit anchor=0,3
+..o
+.no
+.nn
+...
+
+frame tusked-crown anchor=0,3
+..o
+.no
+.nn
+...
+
+frame winged-brow anchor=0,3
+..o
+.no
+.nn
+...
+
+part quadruped/headFeature/hornlet-h5/small/v0
+frame rest anchor=0,2
+..o
+.no
+.nn
+
+frame hit anchor=0,2
+..o
+.no
+.nn
+
+frame tusked-crown anchor=0,2
+..o
+.no
+.nn
+
+frame winged-brow anchor=0,2
+..o
+.no
+.nn
+
+part quadruped/headFeature/tusks-h9/small/v0
+frame rest anchor=2,3
+......6
+......6
+..7...6
+..7..66
+..7.55.
+.......
+
+frame hit anchor=2,3
+......6
+......6
+..7...6
+..7..66
+..7.55.
+.......
+
+frame tusked-crown anchor=2,3
+......6
+......6
+..7...6
+..7..66
+..7.55.
+.......
+
+frame winged-brow anchor=2,3
+......6
+......6
+..7...6
+..7..66
+..7.55.
+.......
+
+part quadruped/headFeature/horns-h5/small/v0
+frame rest anchor=17,8
+.....44b..........
+..4a33333a4.......
+.322.33333344.....
+....3222222244....
+..332...2222244...
+............2233..
+..............23..
+...............2..
+..................
+
+frame hit anchor=17,8
+.....44b..........
+..4a33333a4.......
+.322.33333344.....
+....3222222244....
+..332...2222244...
+............2233..
+..............23..
+...............2..
+..................
+
+frame tusked-crown anchor=17,8
+.....44b..........
+..4a33333a4.......
+.322.33333344.....
+....3222222244....
+..332...2222244...
+............2233..
+..............23..
+...............2..
+..................
+
+frame winged-brow anchor=17,8
+.....44b..........
+..4a33333a4.......
+.322.33333344.....
+....3222222244....
+..332...2222244...
+............2233..
+..............23..
+...............2..
+..................
+
+part quadruped/headFeature/tusks-h4/small/v0
+frame rest anchor=2,1
+......6
+..7...6
+..7...6
+..7.55.
+.88.5..
+66.....
+
+frame hit anchor=2,1
+......6
+..7...6
+..7...6
+..7.55.
+.88.5..
+66.....
+
+frame tusked-crown anchor=2,1
+......6
+..7...6
+..7...6
+..7.55.
+.88.5..
+66.....
+
+frame winged-brow anchor=2,1
+......6
+..7...6
+..7...6
+..7.55.
+.88.5..
+66.....
+
+part quadruped/headFeature/hornlet-h4/small/v0
+frame rest anchor=0,3
+....o
+...on
+..onm
+.nnm.
+.mm..
+
+frame hit anchor=0,3
+....o
+...on
+..onm
+.nnm.
+.mm..
+
+frame tusked-crown anchor=0,3
+....o
+...on
+..onm
+.nnm.
+.mm..
+
+frame winged-brow anchor=0,3
+....o
+...on
+..onm
+.nnm.
+.mm..
+
+part quadruped/headFeature/horns-h2/small/v0
+frame rest anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.3333333c....
+....3222222334...
+..332...2222244..
+...........2223..
+.............233.
+..............22.
+...............2.
+
+frame hit anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.3333333c....
+....3222222334...
+..332...2222244..
+...........2223..
+.............233.
+..............22.
+...............2.
+
+frame tusked-crown anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.3333333c....
+....3222222334...
+..332...2222244..
+...........2223..
+.............233.
+..............22.
+...............2.
+
+frame winged-brow anchor=16,8
+.....44b.........
+..4a33333a4......
+.322.3333333c....
+....3222222334...
+..332...2222244..
+...........2223..
+.............233.
+..............22.
+...............2.
+

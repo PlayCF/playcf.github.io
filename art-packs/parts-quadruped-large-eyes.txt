@@ -1,0 +1,583 @@
+part quadruped/eyes/pit/large/v0
+frame rest anchor=1,1
+.111.
+1ppp2
+1pp23
+.344.
+
+frame small-pit anchor=0,0
+.1p
+qpq
+.q2
+
+part quadruped/eyes/eye/large/v0
+frame rest anchor=0,0
+..ddd..
+.7ed87.
+66edd87
+66dddd8
+.66ddd7
+..6678.
+
+frame near-hit anchor=0,0
+.ddd
+6d87
+.67.
+
+frame near-faint anchor=0,0
+dddd
+2pp2
+
+frame brow anchor=0,0
+.5
+d7
+.6
+
+frame brow-low anchor=0,0
+.5
+d6
+.5
+
+frame brow-closed anchor=0,0
+.dd
+dd.
+
+frame proof-almond anchor=0,0
+.qqq..
+qe8dd7
+.6dd87
+..776.
+
+frame proof-back anchor=0,0
+.8e
+7d8
+.67
+
+frame proof-crease anchor=0,0
+.qd
+dd.
+
+frame proof-lid anchor=0,0
+...qd
+dddq.
+
+frame proof-low anchor=0,0
+.qqq..
+7edd57
+.6677.
+
+frame proof-sliver anchor=0,0
+e8
+d7
+.6
+
+frame proof-small anchor=0,0
+.e8
+7d7
+.65
+
+frame s106-proof-almond anchor=0,0
+.q55..
+qe8dd7
+.6dd87
+..776.
+
+frame s106-proof-low anchor=0,0
+.q55..
+7edd57
+.6677.
+
+frame swimmer-approach-0 anchor=0,0
+.dd.
+d86d
+d7.d
+.dd.
+
+frame swimmer-approach-1 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-approach-2 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-approach-3 anchor=0,0
+.ddd.
+d886d
+d7.6d
+.d6d.
+
+frame swimmer-approach-4 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-approach-5 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-hit-0 anchor=0,0
+.dd.
+d86d
+d7d.
+
+frame swimmer-hit-1 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-hit-2 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-hit-3 anchor=0,0
+.ddd.
+d886d
+d7.6d
+.d6d.
+
+frame swimmer-hit-4 anchor=0,0
+.dd
+.76
+d.1
+
+frame swimmer-hit-5 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-recover-0 anchor=0,0
+.dd.
+d86d
+d7.d
+.dd.
+
+frame swimmer-recover-1 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-recover-2 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-recover-3 anchor=0,0
+.ddd.
+d886d
+d7.6d
+.d6d.
+
+frame swimmer-recover-4 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-recover-5 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-rest-0 anchor=0,0
+.dd.
+d86d
+d7.d
+.dd.
+
+frame swimmer-rest-1 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-rest-2 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-rest-3 anchor=0,0
+.ddd.
+d886d
+d7.6d
+.d6d.
+
+frame swimmer-rest-4 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-rest-5 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-strike-0 anchor=0,0
+.d6d
+d7.d
+.dd.
+
+frame swimmer-strike-1 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-strike-2 anchor=0,0
+..d
+d86
+d.1
+
+frame swimmer-strike-3 anchor=0,0
+.ddd.
+d886d
+d7.6d
+.d6d.
+
+frame swimmer-strike-4 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-strike-5 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-windup-0 anchor=0,0
+.dd.
+d86d
+d7.d
+.dd.
+
+frame swimmer-windup-1 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-windup-2 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-windup-3 anchor=0,0
+..dd.
+d886d
+d7.6d
+.d6d.
+
+frame swimmer-windup-4 anchor=0,0
+dd
+76
+.1
+
+frame swimmer-windup-5 anchor=0,0
+.dd
+d76
+d..
+
+frame orbit-orb anchor=0,0
+..qqqq.
+.e88dd7
+q8dddd8
+.6ddd76
+..6676.
+
+frame orbit-lens anchor=0,0
+.qp.
+q8d7
+.6d6
+..5.
+
+frame orbit-temple anchor=0,0
+.pp.
+qe87
+6dd7
+.66.
+
+frame orbit-bead anchor=0,0
+.qp
+8dd
+.65
+
+frame orbit-seed anchor=0,0
+7d
+d5
+
+frame orbit-low anchor=0,0
+..qqqq.
+.e8ddd7
+q6ddd76
+..6676.
+
+frame orbit-lid anchor=0,0
+..qqdd
+ddd...
+
+frame orbit-fold anchor=0,0
+.qdd
+dd..
+
+frame orbit-tuck anchor=0,0
+.dd
+dd.
+
+frame stilt-proof-almond anchor=0,0
+.qqq..
+qe8dd7
+.6dd87
+..776.
+
+frame stilt-proof-low anchor=0,0
+.qqq..
+7edd57
+.6677.
+
+frame stilt-proof-lid anchor=0,0
+...qd
+dddq.
+
+part quadruped/eyes/eye-2/large/v0
+frame rest anchor=0,0
+.qe8..
+.8dd8.
+.7dd8.
+..776.
+
+frame proof-almond anchor=0,0
+.qe8..
+.8dd8.
+.7dd8.
+..776.
+
+frame proof-low anchor=0,0
+.qe8..
+.8dd8.
+.6777.
+
+frame proof-lid anchor=0,0
+...qd
+dddq.
+
+frame s106-proof-almond anchor=0,0
+.qe8..
+.8dd8.
+.7dd8.
+..776.
+
+frame s106-proof-low anchor=0,0
+.qe8..
+.8dd8.
+.6777.
+
+frame stilt-proof-almond anchor=0,0
+.qe8..
+.8dd8.
+.7dd8.
+..776.
+
+frame stilt-proof-low anchor=0,0
+.qe8..
+.8dd8.
+.6777.
+
+frame stilt-proof-lid anchor=0,0
+...qd
+dddq.
+
+part quadruped/eyes/eye-4/large/v0
+frame rest anchor=0,0
+..ed..
+..8d..
+..7d..
+..6d..
+
+frame proof-almond anchor=0,0
+..ed..
+..8d..
+..7d..
+..6d..
+
+frame proof-low anchor=0,0
+..ed..
+..8d..
+..6d..
+
+frame proof-lid anchor=0,0
+...qd
+..dq.
+
+frame s106-proof-almond anchor=0,0
+..ed..
+..8d..
+..7d..
+..6d..
+
+frame s106-proof-low anchor=0,0
+..ed..
+..8d..
+..6d..
+
+frame stilt-proof-almond anchor=0,0
+..qqq.
+.qe887
+.8ddd8
+.7ddd7
+..677.
+
+frame stilt-proof-low anchor=0,0
+.qqqq.
+.qedd7
+.7ddd7
+..677.
+
+frame stilt-proof-lid anchor=0,0
+..qqq.
+.qqppq
+..332.
+
+part quadruped/eyes/eye-6/large/v0
+frame rest anchor=0,0
+......
+qe8887
+.7ddd7
+......
+
+frame proof-almond anchor=0,0
+......
+qe8887
+.7ddd7
+......
+
+frame proof-low anchor=0,0
+.qqq..
+qeddd7
+.6777.
+
+frame proof-lid anchor=0,0
+...qq
+dddq.
+
+frame s106-proof-almond anchor=0,0
+......
+qe8887
+.7ddd7
+......
+
+frame s106-proof-low anchor=0,0
+.qqq..
+qeddd7
+.6777.
+
+frame stilt-proof-almond anchor=0,0
+......
+qe8887
+.7ddd7
+......
+
+frame stilt-proof-low anchor=0,0
+.qqq..
+qeddd7
+.6777.
+
+frame stilt-proof-lid anchor=0,0
+...qq
+dddq.
+
+part quadruped/eyes/eye-8/large/v0
+frame rest anchor=0,0
+.q.8..
+qe8787
+.87d86
+..7.6.
+
+frame proof-almond anchor=0,0
+.q.8..
+qe8787
+.87d86
+..7.6.
+
+frame proof-low anchor=0,0
+.q.8..
+qe7d87
+.67.7.
+
+frame proof-lid anchor=0,0
+...qd
+dq.q.
+
+frame s106-proof-almond anchor=0,0
+.q.8..
+qe8787
+.87d86
+..7.6.
+
+frame s106-proof-low anchor=0,0
+.q.8..
+qe7d87
+.67.7.
+
+frame stilt-proof-almond anchor=0,0
+.q.8..
+qe8787
+.87d86
+..7.6.
+
+frame stilt-proof-low anchor=0,0
+.q.8..
+qe7d87
+.67.7.
+
+frame stilt-proof-lid anchor=0,0
+...qd
+dq.q.
+
+part quadruped/eyes/eye-0/large/v0
+frame rest anchor=0,0
+......
+.qpqp.
+.p232.
+......
+
+frame proof-almond anchor=0,0
+......
+.qpqp.
+.p232.
+......
+
+frame proof-low anchor=0,0
+......
+.qpqp.
+.p232.
+
+frame proof-lid anchor=0,0
+...qq
+.qdq.
+
+frame s106-proof-almond anchor=0,0
+......
+.qpqp.
+.p232.
+......
+
+frame s106-proof-low anchor=0,0
+......
+.qpqp.
+.p232.
+
+frame stilt-proof-almond anchor=0,0
+......
+.qpqp.
+.p232.
+......
+
+frame stilt-proof-low anchor=0,0
+......
+.qpqp.
+.p232.
+
+frame stilt-proof-lid anchor=0,0
+...qq
+.qdq.
+

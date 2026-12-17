@@ -1,0 +1,237 @@
+part fish/eyes/eye/medium/v0
+frame clear-eye anchor=0,0
+.qq.
+ed87
+.67.
+
+frame cheek-eye anchor=2,1
+.qqqq.
+qde77q
+q7dddq
+.q66q.
+
+frame lure-eye anchor=2,1
+.qqqq.
+qde77q
+q7dddq
+.q677q
+
+frame near-bead anchor=0,0
+ed
+67
+
+frame far-bead anchor=0,0
+6d
+56
+
+frame small-lid anchor=0,0
+q1
+
+frame rest anchor=0,0
+d
+
+frame socket anchor=0,0
+.dd
+.dd
+.dd
+
+frame glint anchor=0,0
+e
+
+frame dome-eye anchor=1,1
+.qq.
+qedq
+.66.
+
+frame dome-lid anchor=1,0
+qq1
+
+frame bead anchor=0,0
+d
+
+frame flat-eye anchor=0,0
+ed
+dd
+
+frame angler-pupil anchor=1,0
+.dd
+ddd
+.dd
+
+frame round-iris anchor=1,1
+edd
+.dd
+666
+
+frame iris-and-pupil anchor=1,1
+ed.
+.dd
+666
+
+frame hooked-eye anchor=1,1
+e.
+6d
+.6
+
+frame lit-bead anchor=0,1
+n
+d
+
+frame iris-band anchor=0,0
+.dd
+666
+
+frame pupil-pair anchor=0,0
+edd
+.dd
+
+frame brow-open-2-0 anchor=0,0
+.87
+6d.
+
+frame brow-open-2-1 anchor=0,0
+....
+..d7
+.65.
+
+frame brow-lid-2-0 anchor=0,0
+....
+d..q
+
+frame brow-lid-2-1 anchor=0,0
+....
+....
+.ddd
+
+frame far-open-2-0 anchor=0,0
+.87
+7d.
+
+frame far-open-2-1 anchor=0,0
+....
+..d7
+.665
+
+frame far-lid-2-0 anchor=0,0
+....
+d..q
+
+frame far-lid-2-1 anchor=0,0
+....
+....
+.ddd
+
+frame near-open-2-0 anchor=0,0
+.8ee.
+78dd8
+
+frame near-open-2-1 anchor=0,0
+.....
+.....
+6ddd7
+.667.
+
+frame near-lid-2-0 anchor=0,0
+.....
+d...q
+1qd..
+
+frame near-lid-2-1 anchor=0,0
+.....
+.....
+...dd
+.111.
+
+frame far-open-3-0 anchor=0,0
+.87
+7..
+
+frame far-open-3-1 anchor=0,0
+....
+.dd7
+
+frame far-open-3-2 anchor=0,0
+....
+....
+.665
+
+frame far-lid-3-0 anchor=0,0
+.
+d
+
+frame far-lid-3-1 anchor=0,0
+....
+...d
+.d..
+
+frame far-lid-3-2 anchor=0,0
+....
+....
+..dd
+
+frame near-open-3-0 anchor=0,0
+.8ee
+78..
+
+frame near-open-3-1 anchor=0,0
+.....
+..dd8
+6d...
+
+frame near-open-3-2 anchor=0,0
+.....
+.....
+..dd7
+.667.
+
+frame near-lid-3-0 anchor=0,0
+.....
+d...q
+1....
+
+frame near-lid-3-1 anchor=0,0
+....
+....
+.ddd
+
+frame near-lid-3-2 anchor=0,0
+.....
+.....
+....d
+.111.
+
+frame flat-pore-0 anchor=0,0
+q
+
+frame flat-pore-1 anchor=0,0
+q
+
+part fish/eyes/pit/medium/v0
+frame small-lid anchor=1,1
+.1p.
+qdd1
+.34.
+
+frame dome-lid anchor=1,1
+.1p.
+qdd1
+.34.
+
+frame rest anchor=0,0
+q
+
+frame bead anchor=1,1
+.1p.
+qdd1
+.34.
+
+frame flat-pore-0 anchor=2,1
+.1qq.
+4qqp3
+.344.
+
+frame flat-pore-1 anchor=2,1
+.1q4
+3qq3
+..4.
+

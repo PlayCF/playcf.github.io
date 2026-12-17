@@ -1,0 +1,209 @@
+# Gene colours, creature pixel roles and the Civet's natural colours.
+palette
+colour 0 153e36
+colour 1 217856
+colour 2 2fbf6b
+colour 3 92e59b
+colour 4 4a2234
+colour 5 8e2d43
+colour 6 d33b46
+colour 7 ff8874
+colour 8 322454
+colour 9 6143a0
+colour 10 9a6cff
+colour 11 cdaaff
+colour 12 594027
+colour 13 a77532
+colour 14 e7b94a
+colour 15 ffe296
+colour 16 15434e
+colour 17 22838b
+colour 18 36c7c2
+colour 19 9ef0dc
+colour 20 242c58
+colour 21 414db0
+colour 22 5b6cf0
+colour 23 a8baff
+colour 24 572f30
+colour 25 a35832
+colour 26 e08a3c
+colour 27 ffc37b
+colour 28 42252d
+colour 29 793b38
+colour 30 b5503a
+colour 31 e88a61
+colour 32 333d59
+colour 33 607a9d
+colour 34 9fb6d6
+colour 35 d3e5fa
+colour 36 1c1c27
+colour 37 2b2d3a
+colour 38 494c61
+colour 39 81849b
+colour 40 514b51
+colour 41 9e9290
+colour 42 e6e0cf
+colour 43 fff6df
+colour 44 502644
+colour 45 903971
+colour 46 d65bb8
+colour 47 fba3d5
+colour 48 193b43
+colour 49 256d70
+colour 50 2fa89a
+colour 51 7adac0
+colour 52 4e332b
+colour 53 895832
+colour 54 c98a3c
+colour 55 f0bc73
+colour 56 23483c
+colour 57 397b5d
+colour 58 5fbf8a
+colour 59 a8e5af
+colour 60 352139
+colour 61 55335f
+colour 62 7a4d8a
+colour 63 b986b6
+colour 64 34515d
+colour 65 7195aa
+colour 66 bcd6e6
+colour 67 edfbff
+colour 68 607e5e
+colour 69 8dbb75
+colour 70 d8efad
+colour 71 844851
+colour 72 cb816f
+colour 73 ffd2ac
+colour 74 685c7e
+colour 75 ac9ac0
+colour 76 e4d4ef
+colour 77 627c83
+colour 78 a1b7b8
+colour 79 d2e4d7
+colour 80 171923
+colour 81 241921
+colour 82 fff0bf
+colour 83 9ff6e9
+colour 84 584936
+colour 85 887356
+colour 86 b39a70
+colour 87 d5ba8e
+colour 88 2d251f
+colour 89 45382b
+colour 90 634d35
+colour 91 836b4b
+colour 92 74614b
+colour 93 aa9676
+colour 94 d9c7a4
+colour 95 f0e1c3
+colour 96 641903
+colour 97 a04000
+colour 98 e87008
+colour 99 fac14f
+colour 100 643d44
+colour 101 6f4523
+colour 102 cb8d32
+colour 103 fdd97c
+colour 104 b98518
+colour 105 e2ac39
+colour 106 f6c655
+colour 107 ffe898
+colour 108 0e5085
+colour 109 0b7ebd
+colour 110 07b9ff
+colour 111 4fe5ff
+colour 112 805615
+colour 113 c6990e
+colour 114 e2df22
+colour 115 fff246
+colour 116 075e62
+colour 117 07968c
+colour 118 00d3ab
+colour 119 4cffd0
+colour 120 783810
+colour 121 ab5c0e
+colour 122 f2611f
+colour 123 ff952d
+colour 124 306219
+colour 125 66a516
+colour 126 96e128
+colour 127 caff60
+colour 128 4b2684
+colour 129 7f35ce
+colour 130 a350f8
+colour 131 d982ff
+colour 132 8f6012
+colour 133 bc8e00
+colour 134 f4b80e
+colour 135 ffe039
+colour 136 586907
+colour 137 9eb814
+colour 138 c9ed1e
+colour 139 eaff55
+colour 140 801565
+colour 141 c01a9d
+colour 142 ee42bb
+colour 143 ff86ea
+colour 144 244a86
+colour 145 3b63ba
+colour 146 45a0f7
+colour 147 85ccff
+
+ramp c0 0 1 2 3
+ramp c1 4 5 6 7
+ramp c2 8 9 10 11
+ramp c3 12 13 14 15
+ramp c4 16 17 18 19
+ramp c5 20 21 22 23
+ramp c6 96 97 98 99
+ramp c7 28 29 30 31
+ramp c8 32 33 34 35
+ramp c9 36 37 38 39
+ramp c10 40 41 42 43
+ramp c11 44 45 46 47
+ramp c12 48 49 50 51
+ramp c13 100 101 102 103
+ramp c14 56 57 58 59
+ramp c15 60 61 62 63
+ramp c16 64 65 66 67
+
+ramp c0-under 1 68 69 70
+ramp c1-under 4 71 72 73
+ramp c2-under 9 74 75 76
+ramp c3-under 13 55 27 15
+ramp c4-under 17 77 78 19
+ramp c5-under 21 74 75 76
+ramp c6-under 25 55 27 73
+ramp c7-under 29 71 72 73
+ramp c8-under 32 77 78 35
+ramp c9-under 37 38 39 34
+ramp c10-under 40 41 42 43
+ramp c11-under 45 71 47 76
+ramp c12-under 49 77 78 79
+ramp c13-under 53 54 55 15
+ramp c14-under 57 68 69 70
+ramp c15-under 61 74 75 76
+ramp c16-under 65 78 66 67
+
+ramp bone 24 53 27 82
+
+ramp civet 84 85 86 87
+ramp civet-accent 88 89 90 91
+ramp civet-under 92 93 94 95
+
+ramp iris0 104 105 106 107
+ramp iris1 108 109 110 111
+ramp iris2 112 113 114 115
+ramp iris3 116 117 118 119
+ramp iris4 120 121 122 123
+ramp iris5 124 125 126 127
+ramp iris6 128 129 130 131
+ramp iris7 132 133 134 135
+ramp iris8 136 137 138 139
+ramp iris9 140 141 142 143
+ramp iris10 144 145 146 147
+
+outline 80
+eye 81
+eyeHighlight 82
+glow 83

@@ -1,0 +1,1832 @@
+part quadruped/eyes/pit/medium/v0
+frame rest anchor=0,0
+qd.
+ddq
+
+frame far anchor=0,0
+qd.
+ddq
+
+part quadruped/eyes/eye/medium/v0
+
+frame proof-almond anchor=0,0
+.qqq..
+qe8dd7
+.6dd87
+..776.
+
+frame proof-small anchor=0,0
+.e8
+7d7
+.65
+
+frame proof-sliver anchor=0,0
+e8
+d7
+.6
+
+frame proof-back anchor=0,0
+.8e
+7d8
+.67
+
+frame proof-lid anchor=0,0
+...qd
+dddq.
+
+frame proof-crease anchor=0,0
+.qd
+dd.
+
+frame proof-low anchor=0,0
+.qqq..
+7edd57
+.6677.
+frame lid-near anchor=0,0
+...d
+ddd.
+
+frame lid-far anchor=0,0
+..d
+ddd
+
+frame rest anchor=0,0
+.dd.
+87.7
+.dd.
+.77.
+
+frame far anchor=0,0
+pp.
+.8.
+7d7
+
+frame sturdy-near anchor=0,0
+.dd..
+7ed8.
+6ddd7
+.678.
+
+frame sturdy-far anchor=0,0
+.8.
+6d7
+.6.
+
+frame sturdy-lower anchor=0,0
+.dd.
+7ed8
+6dd7
+.67.
+
+frame lower-rest anchor=0,0
+.ddd
+87pq
+6dd7
+.7..
+
+frame lower-far anchor=0,0
+.pp
+.8p
+7d6
+
+frame shut-rest anchor=0,0
+.ddd
+ddqp
+
+frame shut-far anchor=0,0
+.dd
+ddq
+
+frame four-inner anchor=0,0
+..p.
+p87.
+.6d6
+
+frame four-far anchor=0,0
+.r..
+87..
+5d5p
+..p.
+
+frame four-cheek anchor=0,0
+.8.5.
+p6d6p
+.r76p
+..ss.
+
+frame four-front anchor=0,0
+8d5p
+p75p
+.sp.
+
+frame six-rear anchor=0,0
+.s.
+s87
+s5d
+.s6
+
+frame six-inner anchor=0,0
+8d5
+675
+
+frame six-far anchor=0,0
+s..
+8s.
+d5r
+75p
+pp.
+
+frame six-cheek anchor=0,0
+p86..
+p5d7s
+.p66p
+..ss.
+
+frame six-middle anchor=0,0
+s86s
+p5dp
+.s7s
+..s.
+
+frame six-front anchor=0,0
+..p.
+s86p
+p6ds
+.s7s
+..s.
+
+frame eight-rear anchor=0,0
+s8s
+pd5
+p75
+.ps
+
+frame eight-upper anchor=0,0
+p8.
+pd5
+p57
+
+frame eight-inner anchor=0,0
+8.
+d5
+75
+
+frame eight-far anchor=0,0
+s8..
+.d7.
+.65s
+.pp.
+
+frame eight-cheek anchor=0,0
+.p...
+p87..
+q5d5p
+.s65p
+..ss.
+
+frame eight-middle anchor=0,0
+.87.
+p5ds
+.p6p
+..s.
+
+frame eight-outer anchor=0,0
+.87.
+s5dp
+.p6p
+..s.
+
+frame eight-front anchor=0,0
+..p.
+.85.
+p6ds
+.r7s
+
+frame four-inner-rim1 anchor=0,0
+..p.
+p87.
+p6d6
+
+frame four-far-rim1 anchor=0,0
+p...
+87p.
+5d5p
+..q.
+
+frame four-cheek-rim1 anchor=0,0
+.8.5.
+p6d6p
+.p76p
+..qq.
+
+frame four-front-rim1 anchor=0,0
+...p.
+p8d5p
+.p75p
+..q..
+
+frame six-rear-rim1 anchor=0,0
+.pp.
+p87p
+p5dp
+.p6.
+..q.
+
+frame six-far-rim1 anchor=0,0
+p..
+8p.
+d5p
+75p
+.q.
+
+frame six-cheek-rim1 anchor=0,0
+.pp..
+p86..
+p5d7p
+.p66p
+..qq.
+
+frame six-middle-rim1 anchor=0,0
+.86.
+p5dp
+.p7p
+..q.
+
+frame six-front-rim1 anchor=0,0
+..p.
+.86.
+p6dp
+.p7p
+..q.
+
+frame eight-rear-rim1 anchor=0,0
+p8d5p
+p575p
+.qqqq
+
+frame eight-upper-rim1 anchor=0,0
+p8p
+pd5
+p57
+
+frame eight-inner-rim1 anchor=0,0
+p8p.
+.d5p
+.57.
+
+frame eight-far-rim1 anchor=0,0
+8p.
+d5p
+75p
+.q.
+
+frame eight-cheek-rim1 anchor=0,0
+.pp..
+p86p.
+p5d5p
+.p77p
+..qq.
+
+frame eight-middle-rim1 anchor=0,0
+p8p.
+pd5p
+p77p
+.qq.
+
+frame eight-front-rim1 anchor=0,0
+p8p.
+pd7p
+p77p
+
+frame lower-four-inner anchor=0,0
+p..
+85.
+6d6
+.7.
+
+frame lower-four-far anchor=0,0
+8d5p
+676p
+..q.
+
+frame lower-four-cheek anchor=0,0
+p8d6p
+p677p
+
+frame lower-four-front anchor=0,0
+.85p.
+p6d6p
+.p7p.
+
+frame lower-six-rear anchor=0,0
+.ppp
+p8d5
+p676
+.qqq
+
+frame lower-six-inner anchor=0,0
+pp..
+8d5p
+676.
+
+frame lower-six-far anchor=0,0
+8p.
+d6p
+66p
+
+frame lower-six-cheek anchor=0,0
+.ppp.
+p8d6p
+p677p
+...q.
+
+frame lower-six-middle anchor=0,0
+.p...
+p8d5.
+p676p
+.qqq.
+
+frame lower-six-front anchor=0,0
+.8..
+pd6p
+p66p
+
+frame lower-eight-rear anchor=0,0
+p8p.
+pd6p
+p66p
+
+frame lower-eight-upper anchor=0,0
+.p..
+p8p.
+pd6p
+p66p
+.qq.
+
+frame lower-eight-inner anchor=0,0
+.p..
+p8d5
+.p67
+
+frame lower-eight-far anchor=0,0
+8d5p
+.67p
+..q.
+
+frame lower-eight-cheek anchor=0,0
+ppp.
+8d6p
+677p
+
+frame lower-eight-middle anchor=0,0
+.ppp.
+p8d5p
+p676p
+
+frame lower-eight-outer anchor=0,0
+p8p.
+pd6p
+p66.
+.qq.
+
+frame lower-eight-front anchor=0,0
+.p.
+p8p
+pd6
+p66
+.qq
+
+frame lower-four-inner-rim1 anchor=0,0
+..p.
+p85.
+p6d6
+..7.
+
+frame lower-four-far-rim1 anchor=0,0
+..p.
+8d5p
+676p
+..q.
+
+frame lower-four-cheek-rim1 anchor=0,0
+.8d6.
+p677p
+.qqq.
+
+frame lower-four-front-rim1 anchor=0,0
+p85p.
+p6d6p
+.p7..
+..q..
+
+frame lower-six-rear-rim1 anchor=0,0
+.pp.
+p8d5
+p676
+.q..
+
+frame lower-six-inner-rim1 anchor=0,0
+8d5
+676
+
+frame lower-six-far-rim1 anchor=0,0
+p..
+8p.
+d6p
+66p
+.q.
+
+frame lower-six-cheek-rim1 anchor=0,0
+.pp.
+p8d6
+p677
+.qqq
+
+frame lower-six-middle-rim1 anchor=0,0
+.8d5.
+p676p
+.qqq.
+
+frame lower-six-front-rim1 anchor=0,0
+.8..
+pd6p
+p66.
+
+frame lower-eight-rear-rim1 anchor=0,0
+p8p.
+pd6p
+p66p
+.qq.
+
+frame lower-eight-upper-rim1 anchor=0,0
+p8..
+pd6p
+p66.
+.qq.
+
+frame lower-eight-inner-rim1 anchor=0,0
+8d5
+.67
+
+frame lower-eight-far-rim1 anchor=0,0
+8d5.
+.67p
+.qq.
+
+frame lower-eight-cheek-rim1 anchor=0,0
+.ppp.
+p8d6p
+p677p
+.qqq.
+
+frame lower-eight-middle-rim1 anchor=0,0
+.p...
+p8d5p
+p676p
+.qqq.
+
+frame lower-eight-outer-rim1 anchor=0,0
+.8..
+pd6p
+p66p
+.qq.
+
+frame lower-eight-front-rim1 anchor=0,0
+.p..
+.8p.
+pd6p
+p66p
+
+frame lower-four-far-rim2 anchor=0,0
+p.p.
+8d5p
+676p
+..q.
+
+frame lower-six-rear-rim2 anchor=0,0
+.pp.
+p8d5
+p676
+.qq.
+
+frame lower-six-cheek-rim2 anchor=0,0
+.pp..
+p8d6.
+p677p
+.qqq.
+
+frame lower-six-front-rim2 anchor=0,0
+.8p.
+pd6p
+p66p
+.qq.
+
+frame lower-eight-upper-rim2 anchor=0,0
+p8p
+pd6
+p66
+q..
+
+frame lower-eight-inner-rim2 anchor=0,0
+p8d5.
+..67p
+
+frame lower-eight-middle-rim2 anchor=0,0
+p8d5p
+p676p
+.qqq.
+
+frame shut-four-inner anchor=0,0
+.dd
+dd.
+
+frame shut-four-far anchor=0,0
+pddp
+dd..
+
+frame shut-four-cheek anchor=0,0
+.pddp
+pddp.
+
+frame shut-four-front anchor=0,0
+..pp.
+.pddp
+pddp.
+
+frame shut-six-rear anchor=0,0
+.pdd
+pddp
+.qq.
+
+frame shut-six-far anchor=0,0
+pdd.
+.ddp
+
+frame shut-six-front anchor=0,0
+.ddp
+pddp
+.qq.
+
+frame shut-eight-rear anchor=0,0
+.ddp
+pddp
+qqq.
+
+frame shut-eight-upper anchor=0,0
+pdd.
+pddp
+.qq.
+
+frame shut-eight-inner anchor=0,0
+..dd
+pdd.
+
+frame shut-eight-far anchor=0,0
+pdd
+dd.
+
+frame shut-eight-cheek anchor=0,0
+.pp.
+pddp
+ddp.
+
+frame shut-eight-outer anchor=0,0
+pddp
+pddp
+.qq.
+
+frame shut-eight-front anchor=0,0
+pddp
+pdd.
+.qq.
+
+frame four-far-rim2 anchor=0,0
+87.
+5d5
+
+frame four-cheek-rim2 anchor=0,0
+.p...
+s8.5.
+s6d6.
+.s76s
+..ss.
+
+frame four-front-rim2 anchor=0,0
+8d5
+p75
+.ps
+
+frame six-rear-rim2 anchor=0,0
+..s.
+s87s
+s5dp
+.s6s
+..p.
+
+frame six-cheek-rim2 anchor=0,0
+.sp..
+s86..
+s5d7s
+.s66p
+..ss.
+
+frame six-front-rim2 anchor=0,0
+s86
+p6d
+.s7
+
+frame eight-rear-rim2 anchor=0,0
+.8s.
+sd5p
+s75p
+.spp
+
+frame eight-upper-rim2 anchor=0,0
+s8s.
+pd5p
+p57p
+.ps.
+
+frame eight-inner-rim2 anchor=0,0
+p8.
+.d5
+.75
+
+frame eight-far-rim2 anchor=0,0
+8s
+d7
+65
+
+frame eight-cheek-rim2 anchor=0,0
+.ss..
+s87s.
+s5d5q
+.s65s
+..ss.
+
+frame eight-middle-rim2 anchor=0,0
+.pp.
+p87p
+q5dp
+.s6p
+..s.
+
+frame eight-outer-rim1 anchor=0,0
+p87.
+p5dr
+.p6p
+..s.
+
+frame eight-front-rim2 anchor=0,0
+.85.
+r6ds
+.p7p
+
+frame four-far-rim3 anchor=0,0
+87p
+5d5
+
+frame four-cheek-rim3 anchor=0,0
+.p...
+p8.5.
+p6d6p
+.p76p
+..qq.
+
+frame four-front-rim3 anchor=0,0
+p8d5
+.p75
+..qq
+
+frame six-rear-rim3 anchor=0,0
+p87p
+p5dp
+.p6p
+.qq.
+
+frame six-cheek-rim3 anchor=0,0
+.pp..
+p86p.
+p5d7p
+.p66p
+..qq.
+
+frame six-middle-rim2 anchor=0,0
+p86.
+p5dp
+.p7p
+..q.
+
+frame six-front-rim3 anchor=0,0
+.86
+p6d
+.p7
+
+frame eight-rear-rim3 anchor=0,0
+.8d5p
+p575p
+.qqqq
+
+frame eight-upper-rim3 anchor=0,0
+p8p.
+pd5p
+p57p
+qqq.
+
+frame eight-cheek-rim3 anchor=0,0
+.pp..
+p86p.
+p5d5p
+.p77p
+..qqq
+
+frame eight-middle-rim3 anchor=0,0
+.p..
+p8p.
+pd5p
+p77p
+.qq.
+
+frame eight-front-rim3 anchor=0,0
+p8p
+pd7
+p77
+
+frame lower-four-front-rim2 anchor=0,0
+85p
+6d6
+p7.
+
+frame lower-six-far-rim2 anchor=0,0
+8p
+d6
+66
+
+frame lower-six-front-rim3 anchor=0,0
+.8.
+pd6
+p66
+
+frame lower-eight-outer-rim2 anchor=0,0
+p8p
+pd6
+p66
+
+frame lower-eight-front-rim2 anchor=0,0
+.p.
+p8p
+pd6
+p66
+
+frame lower-four-front-rim3 anchor=0,0
+p85.
+p6d6
+..7p
+
+frame lower-six-rear-rim3 anchor=0,0
+...p.
+p8d5p
+p676p
+.qqq.
+
+frame lower-six-far-rim3 anchor=0,0
+8.
+d6
+66
+
+frame lower-six-cheek-rim3 anchor=0,0
+.ppp.
+p8d6p
+p677.
+.qqq.
+
+frame lower-six-front-rim4 anchor=0,0
+.8.
+pd6
+p66
+.q.
+
+frame lower-eight-inner-rim3 anchor=0,0
+..p.
+p8d5
+.p67
+
+frame lower-eight-far-rim2 anchor=0,0
+8d5p
+.67.
+
+frame lower-eight-middle-rim3 anchor=0,0
+.ppp.
+p8d5.
+p676p
+.qqq.
+
+frame lower-eight-front-rim3 anchor=0,0
+8.
+d6
+66
+qq
+
+frame lower-six-middle-rim2 anchor=0,0
+p8d5.
+p676p
+.qqq.
+
+frame lower-eight-upper-rim3 anchor=0,0
+p8p.
+pd6p
+p66p
+qqq.
+
+frame lower-eight-inner-rim4 anchor=0,0
+..p..
+p8d5p
+..67.
+
+frame lower-eight-cheek-rim2 anchor=0,0
+.ppp.
+p8d6p
+p677p
+.qqqq
+
+frame lower-eight-middle-rim4 anchor=0,0
+.pp..
+p8d5p
+p676p
+.qqq.
+
+frame shut-four-front-rim1 anchor=0,0
+.pp
+pdd
+dd.
+
+frame shut-six-far-rim1 anchor=0,0
+pdd
+.dd
+
+frame shut-six-front-rim1 anchor=0,0
+.dd
+pdd
+.qq
+
+frame shut-eight-front-rim1 anchor=0,0
+pdd
+pdd
+.qq
+
+frame eight-far-rim3 anchor=0,0
+s8s.
+.d7.
+.65s
+.pp.
+
+frame four-inner-rim2 anchor=0,0
+87.
+6d6
+
+frame four-far-rim4 anchor=0,0
+r87s.
+.5d5p
+
+frame four-cheek-rim4 anchor=0,0
+8.5.
+6d6.
+s76s
+.ss.
+
+frame four-front-rim4 anchor=0,0
+8d5.
+.75s
+.ps.
+
+frame six-rear-rim4 anchor=0,0
+s87
+s5d
+..6
+
+frame six-inner-rim1 anchor=0,0
+8d5.
+675s
+
+frame six-far-rim2 anchor=0,0
+p8s
+sd5
+.75
+
+frame six-cheek-rim4 anchor=0,0
+.86..
+s5d7.
+.s66s
+..ss.
+
+frame six-middle-rim3 anchor=0,0
+86.
+5dp
+s7s
+.s.
+
+frame six-front-rim4 anchor=0,0
+.86p
+p6ds
+.s7s
+..s.
+
+frame eight-rear-rim4 anchor=0,0
+.8.
+pd5
+s75
+.r.
+
+frame eight-upper-rim4 anchor=0,0
+8.
+d5
+57
+
+frame eight-far-rim4 anchor=0,0
+s8..
+pd7.
+.65s
+
+frame eight-cheek-rim4 anchor=0,0
+.p...
+s87..
+q5d5p
+.s65s
+..ss.
+
+frame eight-middle-rim4 anchor=0,0
+r87.
+p5dp
+.s6s
+..s.
+
+frame eight-outer-rim2 anchor=0,0
+.87.
+p5ds
+.s6s
+..s.
+
+frame eight-front-rim4 anchor=0,0
+..s.
+.85.
+s6dp
+.s7.
+
+frame four-inner-rim3 anchor=0,0
+p87.
+.6d6
+
+frame four-far-rim5 anchor=0,0
+p87p.
+.5d5p
+
+frame four-cheek-rim5 anchor=0,0
+8.5.
+6d6p
+p76p
+.qq.
+
+frame four-front-rim5 anchor=0,0
+8d5.
+.75p
+.qq.
+
+frame six-rear-rim5 anchor=0,0
+.87
+p5d
+.p6
+
+frame six-inner-rim2 anchor=0,0
+8d5.
+675p
+
+frame six-far-rim3 anchor=0,0
+p8p
+pd5
+.75
+
+frame six-cheek-rim5 anchor=0,0
+.86..
+p5d7.
+.p66p
+..qq.
+
+frame six-middle-rim4 anchor=0,0
+86p
+5dp
+p7p
+.q.
+
+frame six-front-rim5 anchor=0,0
+.86p
+p6dp
+.p7p
+..q.
+
+frame eight-rear-rim5 anchor=0,0
+p8d5p
+p575.
+.qqq.
+
+frame eight-inner-rim3 anchor=0,0
+p8.
+.d5
+.57
+
+frame eight-inner-rim4 anchor=0,0
+8p.
+d5p
+57p
+
+frame eight-cheek-rim5 anchor=0,0
+.p...
+p86..
+p5d5p
+.p77p
+..qq.
+
+frame eight-middle-rim5 anchor=0,0
+p8..
+pd5p
+p77p
+.qq.
+
+frame eight-front-rim5 anchor=0,0
+p8p
+pd7
+p77
+.q.
+
+frame lower-four-inner-rim2 anchor=0,0
+85.
+6d6
+.7.
+
+frame lower-six-inner-rim2 anchor=0,0
+p...
+8d5p
+676.
+
+frame lower-four-inner-rim3 anchor=0,0
+p85.
+p6d6
+..7.
+
+frame lower-four-cheek-rim2 anchor=0,0
+8d6
+677
+qqq
+
+frame lower-four-front-rim4 anchor=0,0
+85..
+6d6p
+p7p.
+
+frame lower-six-rear-rim4 anchor=0,0
+p8d5
+p676
+.q..
+
+frame lower-six-inner-rim3 anchor=0,0
+8d5.
+676p
+
+frame lower-six-far-rim4 anchor=0,0
+p8.
+.d6
+.66
+..q
+
+frame lower-six-cheek-rim4 anchor=0,0
+.8d6
+p677
+.qqq
+
+frame lower-six-middle-rim3 anchor=0,0
+8d5.
+676p
+qqq.
+
+frame lower-eight-rear-rim2 anchor=0,0
+.8p
+pd6
+p66
+.q.
+
+frame lower-eight-upper-rim4 anchor=0,0
+p8.
+.d6
+.66
+
+frame lower-eight-inner-rim5 anchor=0,0
+p8d5.
+..67p
+...q.
+
+frame lower-eight-cheek-rim3 anchor=0,0
+.p...
+p8d6.
+p677p
+.qqq.
+
+frame lower-eight-middle-rim5 anchor=0,0
+.8d5p
+p676p
+.qqq.
+
+frame lower-eight-front-rim4 anchor=0,0
+.8p.
+pd6p
+p66.
+
+frame lower-four-inner-rim4 anchor=0,0
+p85.
+.6d6
+..7.
+
+frame lower-four-far-rim3 anchor=0,0
+p8d5.
+.676p
+
+frame lower-four-cheek-rim3 anchor=0,0
+8d6.
+677p
+qqq.
+
+frame lower-four-front-rim5 anchor=0,0
+.85..
+p6d6p
+.p7p.
+..q..
+
+frame lower-six-rear-rim5 anchor=0,0
+.8d5
+p676
+.q..
+
+frame lower-six-far-rim5 anchor=0,0
+p8p
+pd6
+.66
+
+frame lower-eight-inner-rim6 anchor=0,0
+8d5.
+.67p
+..q.
+
+frame lower-eight-far-rim3 anchor=0,0
+8d5
+p67
+.qq
+
+frame lower-eight-outer-rim3 anchor=0,0
+p8..
+pd6p
+p66p
+.qq.
+
+frame lower-eight-front-rim5 anchor=0,0
+p8p
+pd6
+p66
+.q.
+
+frame stilt-near-normal anchor=0,0
+edd8
+6ddd
+.678
+
+frame stilt-far-normal anchor=0,1
+p.
+7d
+.6
+
+frame stilt-near-lower anchor=0,0
+....
+6edd
+.678
+
+frame stilt-far-lower anchor=0,1
+p.
+7d
+6d
+.6
+
+frame stilt-near-shut anchor=0,0
+....
+d..d
+dddd
+
+frame stilt-far-shut anchor=0,0
+..
+dd
+dd
+
+frame fourwinged-near-normal anchor=0,0
+.dd..
+8ed8.
+7ddd8
+.788.
+
+frame fourwinged-far-normal anchor=0,0
+.8.
+7d7
+.6.
+
+frame fourwinged-near-lower anchor=0,0
+.....
+8ed8.
+7ddd8
+.788.
+
+frame fourwinged-far-lower anchor=0,0
+7d.
+6d7
+.6.
+
+frame fourwinged-near-shut anchor=0,0
+.....
+d...d
+ddddd
+
+frame fourwinged-far-shut anchor=0,0
+...
+d.d
+ddd
+
+frame horned-near-normal anchor=0,0
+.ddd.
+8edd8
+6ddd7
+.678.
+
+frame horned-far-normal anchor=0,0
+.8d
+6d7
+.6.
+
+frame horned-near-lower anchor=0,0
+.....
+8edd8
+6ddd7
+.678.
+
+frame horned-far-lower anchor=0,0
+.8d
+6d7
+.6.
+
+frame horned-near-shut anchor=0,0
+.....
+d...d
+ddddd
+
+frame horned-far-shut anchor=0,0
+...
+d.d
+ddd
+
+frame spindly-near-normal anchor=0,0
+.dd.
+8e7.
+.6d8
+
+frame spindly-far-normal anchor=0,1
+p.
+5d
+.7
+
+frame spindly-near-lower anchor=0,0
+....
+8e7.
+.6d8
+
+frame spindly-far-lower anchor=0,1
+p.
+7d
+6d
+.6
+
+frame spindly-near-shut anchor=0,0
+....
+d..d
+dddd
+
+frame spindly-far-shut anchor=0,0
+..
+dd
+dd
+
+frame membranous-near-normal anchor=0,0
+.dd..
+8ed8.
+7ddd8
+.788.
+
+frame membranous-far-normal anchor=0,0
+.8.
+7d7
+.6.
+
+frame membranous-near-lower anchor=0,0
+.....
+8ed8.
+7ddd8
+.788.
+
+frame membranous-far-lower anchor=0,0
+7d.
+6d7
+.6.
+
+frame membranous-near-shut anchor=0,0
+.....
+d...d
+ddddd
+
+frame membranous-far-shut anchor=0,0
+...
+d.d
+ddd
+
+frame tusked-near-normal anchor=0,0
+.ddd..
+8edd8.
+76dd88
+..788.
+
+frame tusked-far-normal anchor=0,0
+.8.
+6d7
+.6.
+
+frame tusked-near-lower anchor=0,0
+......
+8edd8.
+76dd88
+..788.
+
+frame tusked-far-lower anchor=0,0
+7d.
+6d7
+.6.
+
+frame tusked-near-shut anchor=0,0
+.ddd
+ddqp
+
+frame tusked-far-shut anchor=0,0
+.dd
+ddq
+
+frame shelled-near-normal anchor=0,0
+.dd..
+8ed8.
+7ddd8
+.788.
+
+frame shelled-far-normal anchor=0,0
+.8.
+7d7
+.6.
+
+frame shelled-near-lower anchor=0,0
+.....
+8ed8.
+7ddd8
+.788.
+
+frame shelled-far-lower anchor=0,0
+7d.
+6d7
+.6.
+
+frame shelled-near-shut anchor=0,0
+.....
+d...d
+ddddd
+
+frame shelled-far-shut anchor=0,0
+...
+d.d
+ddd
+
+frame crystalline-near-normal anchor=0,0
+.dd..
+8ed8.
+7ddd8
+.788.
+
+frame crystalline-far-normal anchor=0,0
+.8.
+7d7
+.6.
+
+frame crystalline-near-lower anchor=0,0
+.....
+8ed8.
+7ddd8
+.788.
+
+frame crystalline-far-lower anchor=0,0
+7d.
+6d7
+.6.
+
+frame crystalline-near-shut anchor=0,0
+.....
+d...d
+ddddd
+
+frame crystalline-far-shut anchor=0,0
+...
+d.d
+ddd
+
+frame squat-near-normal anchor=0,0
+.dd..
+8ed8.
+7ddd8
+.788.
+
+frame squat-far-normal anchor=0,0
+.8.
+7d7
+.6.
+
+frame squat-near-lower anchor=0,0
+.....
+8ed8.
+7ddd8
+.788.
+
+frame squat-far-lower anchor=0,0
+7d.
+6d7
+.6.
+
+frame squat-near-shut anchor=0,0
+.....
+d...d
+ddddd
+
+frame squat-far-shut anchor=0,0
+...
+d.d
+ddd
+
+frame s106-proof-almond anchor=0,0
+.q55..
+qe8dd7
+.6dd87
+..776.
+
+frame s106-proof-low anchor=0,0
+.q55..
+7edd57
+.6677.
+
+frame s61-proof-back anchor=0,0
+.88
+7d8
+.67
+
+frame s61-proof-sliver anchor=0,0
+88
+d7
+.6
+
+frame s61-proof-small anchor=0,0
+.88
+7d7
+.65
+
+frame s61-proof-almond anchor=0,0
+.q55..
+qe8dd7
+.6dd87
+..776.
+
+frame s61-proof-low anchor=0,0
+.q55..
+7edd57
+.6677.
+
+frame swimmer-rest-0 anchor=0,0
+.dd.
+d86d
+d7.d
+.dd.
+
+frame swimmer-rest-1 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-rest-2 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-rest-3 anchor=0,0
+.ddd.
+d886d
+d7.6d
+.d6d.
+
+frame swimmer-rest-4 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-rest-5 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-approach-0 anchor=0,0
+.dd.
+d86d
+d7.d
+.dd.
+
+frame swimmer-approach-1 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-approach-2 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-approach-3 anchor=0,0
+.ddd.
+d886d
+d7.6d
+.d6d.
+
+frame swimmer-approach-4 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-approach-5 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-windup-0 anchor=0,0
+.dd.
+d86d
+d7.d
+.dd.
+
+frame swimmer-windup-1 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-windup-2 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-windup-3 anchor=0,0
+..dd.
+d886d
+d7.6d
+.d6d.
+
+frame swimmer-windup-4 anchor=0,0
+dd
+76
+.1
+
+frame swimmer-windup-5 anchor=0,0
+.dd
+d76
+d..
+
+frame swimmer-strike-0 anchor=0,0
+.d6d
+d7.d
+.dd.
+
+frame swimmer-strike-1 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-strike-2 anchor=0,0
+..d
+d86
+d.1
+
+frame swimmer-strike-3 anchor=0,0
+.ddd.
+d886d
+d7.6d
+.d6d.
+
+frame swimmer-strike-4 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-strike-5 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-recover-0 anchor=0,0
+.dd.
+d86d
+d7.d
+.dd.
+
+frame swimmer-recover-1 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-recover-2 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-recover-3 anchor=0,0
+.ddd.
+d886d
+d7.6d
+.d6d.
+
+frame swimmer-recover-4 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-recover-5 anchor=0,0
+.dd
+d76
+d.1
+
+frame swimmer-hit-0 anchor=0,0
+.dd.
+d86d
+d7d.
+
+frame swimmer-hit-1 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-hit-2 anchor=0,0
+.dd
+d86
+d.1
+
+frame swimmer-hit-3 anchor=0,0
+.ddd.
+d886d
+d7.6d
+.d6d.
+
+frame swimmer-hit-4 anchor=0,0
+.dd
+.76
+d.1
+
+frame swimmer-hit-5 anchor=0,0
+.dd
+d76
+d.1
+
+part quadruped/eyes/eye-2/medium/v0
+frame proof-almond anchor=0,0
+.qqq.
+qe887
+78dd8
+.787.
+
+frame proof-low anchor=0,0
+.qqq.
+qed87
+.677.
+
+frame proof-lid anchor=0,0
+.qqq.
+qdddq
+
+frame s106-proof-almond anchor=0,0
+.qqq.
+qe887
+78dd8
+.787.
+
+frame s106-proof-low anchor=0,0
+.qqq.
+qed87
+.677.
+
+
+part quadruped/eyes/eye-4/medium/v0
+frame proof-almond anchor=0,0
+.qd.
+e8d7
+78d6
+.6d.
+
+frame proof-low anchor=0,0
+.qd.
+e8d7
+.6d.
+
+frame proof-lid anchor=0,0
+.qq.
+.dq.
+..dq
+
+frame s106-proof-almond anchor=0,0
+.qd.
+e8d7
+78d6
+.6d.
+
+frame s106-proof-low anchor=0,0
+.qd.
+e8d7
+.6d.
+
+
+part quadruped/eyes/eye-6/medium/v0
+frame proof-almond anchor=0,0
+qe887
+7ddd7
+.677.
+
+frame proof-low anchor=0,0
+qedd7
+.677.
+
+frame proof-lid anchor=0,0
+qdddq
+
+frame s106-proof-almond anchor=0,0
+qe887
+7ddd7
+.677.
+
+frame s106-proof-low anchor=0,0
+qedd7
+.677.
+
+
+part quadruped/eyes/eye-8/medium/v0
+frame proof-almond anchor=0,0
+q7.87
+e8878
+78d87
+.76.6
+
+frame proof-low anchor=0,0
+q7.87
+e8d78
+.76.6
+
+frame proof-lid anchor=0,0
+qq.qq
+ddqdd
+
+frame s106-proof-almond anchor=0,0
+q7.87
+e8878
+78d87
+.76.6
+
+frame s106-proof-low anchor=0,0
+q7.87
+e8d78
+.76.6
+
+
+part quadruped/eyes/eye-0/medium/v0
+frame proof-almond anchor=0,0
+qppq
+.pq2
+
+frame proof-low anchor=0,0
+qppq
+.pq2
+
+frame proof-lid anchor=0,0
+qddq
+.22.
+
+frame s106-proof-almond anchor=0,0
+qppq
+.pq2
+
+frame s106-proof-low anchor=0,0
+qppq
+.pq2

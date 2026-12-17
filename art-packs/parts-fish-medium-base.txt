@@ -1,0 +1,1315 @@
+part fish/torso/fallback/medium/v0
+frame rest anchor=11,5
+...........44...........
+.3........3443..........
+.33.....344444333.......
+..33..34443333333333....
+..2333333333333333333ed.
+...233333333333333333dd3
+..2232222222222222233332
+.222...8888888888882222.
+.22......2222222211.....
+.............221........
+
+fallback fish fish/torso/fallback/medium/v0
+
+scaffold fish/fusiform/medium origin=48,32
+pose rest
+entry bodyFeature 0 rest 0 0
+entry back 0 rest 0 0
+entry headFeature 0 fusiform-rest -4 0
+entry torso 0 rest 0 0
+entry head 0 fusiform 0 0
+entry tail 0 fusiform 0 0
+entry eyes 0 iris-band 0 0 eyes=2
+entry eyes 1 pupil-pair 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 cheek-eye 0 0 eyes=1
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose approach
+entry bodyFeature 0 approach 0 0
+entry back 0 approach 0 0
+entry headFeature 0 fusiform-approach -4 0
+entry torso 0 approach 1 0
+entry head 0 fusiform 0 0
+entry tail 0 fusiform-swim 0 0
+entry eyes 0 iris-band 0 0 eyes=2
+entry eyes 1 pupil-pair 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 cheek-eye 0 0 eyes=1
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose windup
+entry bodyFeature 0 windup 0 0
+entry back 0 windup 0 0
+entry headFeature 0 fusiform-windup -4 0
+entry torso 0 windup -2 1
+entry head 0 fusiform 0 0
+entry tail 0 fusiform-swim 0 0
+entry eyes 0 iris-band 0 0 eyes=2
+entry eyes 1 pupil-pair 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 cheek-eye 0 0 eyes=1
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose strike contact=93,31
+entry bodyFeature 0 strike 0 0
+entry back 0 strike 0 0
+entry headFeature 0 fusiform-strike -4 0
+entry torso 0 strike 2 -1
+entry head 0 fusiform 0 0
+entry tail 0 fusiform-swim 0 0
+entry eyes 0 iris-band 0 0 eyes=2
+entry eyes 1 pupil-pair 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 cheek-eye 0 0 eyes=1
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose recover
+entry bodyFeature 0 recover 0 0
+entry back 0 recover 0 0
+entry headFeature 0 fusiform-recover -4 0
+entry torso 0 recover 0 1
+entry head 0 fusiform 0 0
+entry tail 0 fusiform-swim 0 0
+entry eyes 0 iris-band 0 0 eyes=2
+entry eyes 1 pupil-pair 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 cheek-eye 0 0 eyes=1
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose hit
+entry bodyFeature 0 hit 0 0
+entry back 0 hit 0 0
+entry headFeature 0 fusiform-hit -4 0
+entry torso 0 hit -2 -2
+entry head 0 fusiform 0 0
+entry tail 0 fusiform-swim 0 0
+entry eyes 0 iris-band 0 0 eyes=2
+entry eyes 1 pupil-pair 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 cheek-eye 0 0 eyes=1
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose faint
+entry bodyFeature 0 faint 0 0
+entry back 0 faint 0 0
+entry headFeature 0 fusiform-faint -4 0
+entry torso 0 faint -1 9
+entry head 0 fusiform 0 0
+entry tail 0 fusiform-faint 0 0
+entry eyes 0 dome-lid 0 0 eyes=2
+entry eyes 1 dome-lid 0 0 eyes=2
+entry eyes 0 small-lid 0 0
+entry eyes 0 near-lid-3-0 0 0 eyes=8
+entry eyes 1 small-lid 0 0
+entry eyes 2 small-lid 0 0
+entry eyes 3 small-lid 0 0
+entry eyes 4 small-lid 0 0
+entry eyes 5 small-lid 0 0
+entry eyes 6 small-lid 0 0
+entry eyes 7 small-lid 0 0
+entry eyes 0 dome-lid 0 0 eyes=1
+entry eyes 0 near-lid-2-0 0 0 eyes=4
+entry eyes 1 near-lid-2-1 0 0 eyes=4
+entry eyes 2 far-lid-2-0 0 0 eyes=4
+entry eyes 3 far-lid-2-1 0 0 eyes=4
+entry eyes 0 near-lid-3-0 0 0 eyes=6
+entry eyes 1 near-lid-3-1 0 0 eyes=6
+entry eyes 2 near-lid-3-2 0 0 eyes=6
+entry eyes 3 far-lid-3-0 0 0 eyes=6
+entry eyes 4 far-lid-3-1 0 0 eyes=6
+entry eyes 5 far-lid-3-2 0 0 eyes=6
+entry eyes 1 near-lid-3-1 0 0 eyes=8
+entry eyes 2 near-lid-3-2 0 0 eyes=8
+entry eyes 3 far-lid-3-0 0 0 eyes=8
+entry eyes 4 far-lid-3-1 0 0 eyes=8
+entry eyes 5 far-lid-3-2 0 0 eyes=8
+entry eyes 6 brow-lid-2-0 0 0 eyes=8
+entry eyes 7 brow-lid-2-1 0 0 eyes=8
+
+scaffold fish/shark/medium origin=48,32
+pose rest
+entry bodyFeature 0 rest 0 0
+entry back 0 rest 0 0
+entry headFeature 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 shark 0 0
+entry tail 0 shark 0 0
+entry eyes 0 iris-band 0 0 eyes=2
+entry eyes 1 pupil-pair 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 bead 0 0
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 bead 0 0
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 bead 0 0
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 bead 0 0
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 bead 0 0
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 bead 0 0
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+
+pose approach
+entry bodyFeature 0 approach 0 0
+entry back 0 approach 0 0
+entry headFeature 0 approach 0 0
+entry torso 0 approach 1 0
+entry head 0 shark-swim 0 0
+entry tail 0 shark 0 0
+entry eyes 0 iris-band 0 0 eyes=2
+entry eyes 1 pupil-pair 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 bead 0 0
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 bead 0 0
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 bead 0 0
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 bead 0 0
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 bead 0 0
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 bead 0 0
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+
+pose windup
+entry bodyFeature 0 windup 0 0
+entry back 0 windup 0 0
+entry headFeature 0 windup 0 0
+entry torso 0 windup -2 1
+entry head 0 shark-swim 0 0
+entry tail 0 shark 0 0
+entry eyes 0 iris-band 0 0 eyes=2
+entry eyes 1 pupil-pair 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 bead 0 0
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 bead 0 0
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 bead 0 0
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 bead 0 0
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 bead 0 0
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 bead 0 0
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+
+pose strike contact=93,30
+entry bodyFeature 0 strike 0 0
+entry back 0 strike 0 0
+entry headFeature 0 strike 0 0
+entry torso 0 strike 2 -1
+entry head 0 shark-swim 0 0
+entry tail 0 shark 0 0
+entry eyes 0 iris-band 0 0 eyes=2
+entry eyes 1 pupil-pair 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 bead 0 0
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 bead 0 0
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 bead 0 0
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 bead 0 0
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 bead 0 0
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 bead 0 0
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+
+pose recover
+entry bodyFeature 0 recover 0 0
+entry back 0 recover 0 0
+entry headFeature 0 recover 0 0
+entry torso 0 recover 0 1
+entry head 0 shark-swim 0 0
+entry tail 0 shark 0 0
+entry eyes 0 iris-band 0 0 eyes=2
+entry eyes 1 pupil-pair 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 bead 0 0
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 bead 0 0
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 bead 0 0
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 bead 0 0
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 bead 0 0
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 bead 0 0
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+
+pose hit
+entry bodyFeature 0 hit 0 0
+entry back 0 hit 0 0
+entry headFeature 0 hit 0 0
+entry torso 0 hit -2 -2
+entry head 0 shark-swim 0 0
+entry tail 0 shark 0 0
+entry eyes 0 iris-band 0 0 eyes=2
+entry eyes 1 pupil-pair 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 bead 0 0
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 bead 0 0
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 bead 0 0
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 bead 0 0
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 bead 0 0
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 bead 0 0
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+
+pose faint
+entry bodyFeature 0 faint 0 0
+entry back 0 faint 0 0
+entry headFeature 0 faint 0 0
+entry torso 0 faint -1 8
+entry head 0 shark-swim 0 0
+entry tail 0 shark-faint 0 0
+entry eyes 0 dome-lid 0 0 eyes=2
+entry eyes 1 dome-lid 0 0 eyes=2
+entry eyes 0 small-lid 0 0
+entry eyes 0 near-lid-3-0 0 0 eyes=8
+entry eyes 1 small-lid 0 0
+entry eyes 1 near-lid-3-1 0 0 eyes=8
+entry eyes 2 small-lid 0 0
+entry eyes 2 near-lid-3-2 0 0 eyes=8
+entry eyes 3 small-lid 0 0
+entry eyes 3 far-lid-3-0 0 0 eyes=8
+entry eyes 4 small-lid 0 0
+entry eyes 4 far-lid-3-1 0 0 eyes=8
+entry eyes 5 small-lid 0 0
+entry eyes 5 far-lid-3-2 0 0 eyes=8
+entry eyes 6 small-lid 0 0
+entry eyes 6 brow-lid-2-0 0 0 eyes=8
+entry eyes 7 small-lid 0 0
+entry eyes 7 brow-lid-2-1 0 0 eyes=8
+entry eyes 0 dome-lid 0 0 eyes=1
+entry eyes 0 near-lid-2-0 0 0 eyes=4
+entry eyes 1 near-lid-2-1 0 0 eyes=4
+entry eyes 2 far-lid-2-0 0 0 eyes=4
+entry eyes 3 far-lid-2-1 0 0 eyes=4
+entry eyes 0 near-lid-3-0 0 0 eyes=6
+entry eyes 1 near-lid-3-1 0 0 eyes=6
+entry eyes 2 near-lid-3-2 0 0 eyes=6
+entry eyes 3 far-lid-3-0 0 0 eyes=6
+entry eyes 4 far-lid-3-1 0 0 eyes=6
+entry eyes 5 far-lid-3-2 0 0 eyes=6
+
+scaffold fish/sturgeon/medium origin=48,32
+pose rest
+entry bodyFeature 0 rest 0 0
+entry back 0 rest 0 0
+entry headFeature 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 sturgeon 0 0
+entry tail 0 sturgeon 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 glint 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 bead 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose approach
+entry bodyFeature 0 approach 0 0
+entry back 0 approach 0 0
+entry headFeature 0 approach -2 0
+entry torso 0 approach 1 0
+entry head 0 sturgeon 0 0
+entry tail 0 sturgeon-swim 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 glint 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 bead 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose windup
+entry bodyFeature 0 windup 0 0
+entry back 0 windup 0 0
+entry headFeature 0 windup 0 0
+entry torso 0 windup -2 1
+entry head 0 sturgeon 0 0
+entry tail 0 sturgeon-swim 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 glint 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 bead 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose strike contact=94,33
+entry bodyFeature 0 strike 0 0
+entry back 0 strike 0 0
+entry headFeature 0 strike -2 0
+entry torso 0 strike 2 -1
+entry head 0 sturgeon 0 0
+entry tail 0 sturgeon-swim 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 glint 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 bead 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose recover
+entry bodyFeature 0 recover 0 0
+entry back 0 recover 0 0
+entry headFeature 0 recover 0 0
+entry torso 0 recover 0 1
+entry head 0 sturgeon 0 0
+entry tail 0 sturgeon-swim 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 glint 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 bead 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose hit
+entry bodyFeature 0 hit 0 0
+entry back 0 hit 0 0
+entry headFeature 0 hit 0 0
+entry torso 0 hit -2 -2
+entry head 0 sturgeon 0 0
+entry tail 0 sturgeon-swim 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 glint 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 bead 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose faint
+entry bodyFeature 0 faint 0 0
+entry back 0 faint 0 0
+entry headFeature 0 faint 0 0
+entry torso 0 faint -1 10
+entry head 0 sturgeon 0 0
+entry tail 0 sturgeon-faint 0 0
+entry eyes 0 dome-lid 0 0 eyes=2
+entry eyes 1 small-lid 2 0 eyes=2
+entry eyes 0 small-lid 0 0
+entry eyes 0 near-lid-3-0 0 0 eyes=8
+entry eyes 0 near-lid-2-0 0 0 eyes=4
+entry eyes 1 small-lid 0 0
+entry eyes 2 small-lid 0 0
+entry eyes 3 small-lid 0 0
+entry eyes 4 small-lid 0 0
+entry eyes 5 small-lid 0 0
+entry eyes 6 small-lid 0 0
+entry eyes 7 small-lid 0 0
+entry eyes 0 dome-lid 0 0 eyes=1
+entry eyes 1 near-lid-2-1 0 0 eyes=4
+entry eyes 2 far-lid-2-0 0 0 eyes=4
+entry eyes 3 far-lid-2-1 0 0 eyes=4
+entry eyes 0 near-lid-3-0 0 0 eyes=6
+entry eyes 1 near-lid-3-1 0 0 eyes=6
+entry eyes 2 near-lid-3-2 0 0 eyes=6
+entry eyes 3 far-lid-3-0 0 0 eyes=6
+entry eyes 4 far-lid-3-1 0 0 eyes=6
+entry eyes 5 far-lid-3-2 0 0 eyes=6
+entry eyes 1 near-lid-3-1 0 0 eyes=8
+entry eyes 2 near-lid-3-2 0 0 eyes=8
+entry eyes 3 far-lid-3-0 0 0 eyes=8
+entry eyes 4 far-lid-3-1 0 0 eyes=8
+entry eyes 5 far-lid-3-2 0 0 eyes=8
+entry eyes 6 brow-lid-2-0 0 0 eyes=8
+entry eyes 7 brow-lid-2-1 0 0 eyes=8
+
+scaffold fish/flat/medium origin=48,32
+pose rest
+entry bodyFeature 0 rest 0 0
+entry back 0 rest 0 0
+entry headFeature 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 flat 0 0
+entry tail 0 flat 0 0
+entry eyes 0 flat-eye 0 0 eyes=2
+entry eyes 1 flat-eye 0 0 eyes=2
+entry eyes 0 flat-pore-0 0 0
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 1 flat-pore-1 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose approach
+entry bodyFeature 0 approach 0 0
+entry back 0 approach 0 0
+entry headFeature 0 approach 0 0
+entry torso 0 approach 1 0
+entry head 0 flat-swim 0 0
+entry tail 0 flat-swim 0 0
+entry eyes 0 flat-eye 0 0 eyes=2
+entry eyes 1 flat-eye 0 0 eyes=2
+entry eyes 0 flat-pore-0 0 0
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 1 flat-pore-1 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose windup
+entry bodyFeature 0 windup 0 0
+entry back 0 windup 0 0
+entry headFeature 0 windup 0 0
+entry torso 0 windup -2 1
+entry head 0 flat-swim 0 0
+entry tail 0 flat-swim 0 0
+entry eyes 0 flat-eye 0 0 eyes=2
+entry eyes 1 flat-eye 0 0 eyes=2
+entry eyes 0 flat-pore-0 0 0
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 1 flat-pore-1 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose strike contact=93,33
+entry bodyFeature 0 strike 0 0
+entry back 0 strike 0 0
+entry headFeature 0 strike 0 0
+entry torso 0 strike 2 -1
+entry head 0 flat-swim 0 0
+entry tail 0 flat-swim 0 0
+entry eyes 0 flat-eye 0 0 eyes=2
+entry eyes 1 flat-eye 0 0 eyes=2
+entry eyes 0 flat-pore-0 0 0
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 1 flat-pore-1 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose recover
+entry bodyFeature 0 recover 0 0
+entry back 0 recover 0 0
+entry headFeature 0 recover 0 0
+entry torso 0 recover 0 1
+entry head 0 flat-swim 0 0
+entry tail 0 flat-swim 0 0
+entry eyes 0 flat-eye 0 0 eyes=2
+entry eyes 1 flat-eye 0 0 eyes=2
+entry eyes 0 flat-pore-0 0 0
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 1 flat-pore-1 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose hit
+entry bodyFeature 0 hit 0 0
+entry back 0 hit 0 0
+entry headFeature 0 hit 0 0
+entry torso 0 hit -2 -2
+entry head 0 flat-swim 0 0
+entry tail 0 flat-swim 0 0
+entry eyes 0 flat-eye 0 0 eyes=2
+entry eyes 1 flat-eye 0 0 eyes=2
+entry eyes 0 flat-pore-0 0 0
+entry eyes 0 clear-eye 0 0 eyes=1
+entry eyes 1 flat-pore-1 0 0
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+
+pose faint
+entry bodyFeature 0 faint 0 0
+entry back 0 faint 0 0
+entry headFeature 0 faint 0 0
+entry torso 0 faint -1 10
+entry head 0 flat-swim 0 0
+entry tail 0 flat-faint 0 0
+entry eyes 0 dome-lid 0 0 eyes=2
+entry eyes 1 dome-lid 0 0 eyes=2
+entry eyes 0 flat-pore-0 0 0
+entry eyes 0 dome-lid 0 0 eyes=1
+entry eyes 1 flat-pore-1 0 0
+entry eyes 2 small-lid 0 0
+entry eyes 3 small-lid 0 0
+entry eyes 4 small-lid 0 0
+entry eyes 5 small-lid 0 0
+entry eyes 6 small-lid 0 0
+entry eyes 7 small-lid 0 0
+entry eyes 0 near-lid-2-0 0 0 eyes=4
+entry eyes 1 near-lid-2-1 0 0 eyes=4
+entry eyes 2 far-lid-2-0 0 0 eyes=4
+entry eyes 3 far-lid-2-1 0 0 eyes=4
+entry eyes 0 near-lid-3-0 0 0 eyes=6
+entry eyes 1 near-lid-3-1 0 0 eyes=6
+entry eyes 2 near-lid-3-2 0 0 eyes=6
+entry eyes 3 far-lid-3-0 0 0 eyes=6
+entry eyes 4 far-lid-3-1 0 0 eyes=6
+entry eyes 5 far-lid-3-2 0 0 eyes=6
+entry eyes 0 near-lid-3-0 0 0 eyes=8
+entry eyes 1 near-lid-3-1 0 0 eyes=8
+entry eyes 2 near-lid-3-2 0 0 eyes=8
+entry eyes 3 far-lid-3-0 0 0 eyes=8
+entry eyes 4 far-lid-3-1 0 0 eyes=8
+entry eyes 5 far-lid-3-2 0 0 eyes=8
+entry eyes 6 brow-lid-2-0 0 0 eyes=8
+entry eyes 7 brow-lid-2-1 0 0 eyes=8
+
+scaffold fish/angler/medium origin=48,32
+pose rest
+entry bodyFeature 0 rest 0 0
+entry back 0 rest 0 0
+entry headFeature 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 angler-rest 0 0
+entry tail 0 angler 0 0
+entry eyes 0 angler-pupil 0 0 eyes=2
+entry eyes 1 glint 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 bead 0 0
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 bead 0 0
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 bead 0 0
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 bead 0 0
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 bead 0 0
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 bead 0 0
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+entry eyes 0 lure-eye 0 0 eyes=1
+
+pose approach
+entry bodyFeature 0 approach 0 0
+entry back 0 approach 0 0
+entry headFeature 0 approach 0 0
+entry torso 0 approach 1 0
+entry head 0 angler-approach 0 0
+entry tail 0 angler 0 0
+entry eyes 0 angler-pupil 0 0 eyes=2
+entry eyes 1 glint 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 bead 0 0
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 bead 0 0
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 bead 0 0
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 bead 0 0
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 bead 0 0
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 bead 0 0
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+entry eyes 0 lure-eye 0 0 eyes=1
+
+pose windup
+entry bodyFeature 0 windup 0 0
+entry back 0 windup 0 0
+entry headFeature 0 windup 0 0
+entry torso 0 windup -2 1
+entry head 0 angler-windup 0 0
+entry tail 0 angler 0 0
+entry eyes 0 angler-pupil 0 0 eyes=2
+entry eyes 1 glint 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 bead 0 0
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 bead 0 0
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 bead 0 0
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 bead 0 0
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 bead 0 0
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 bead 0 0
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+entry eyes 0 lure-eye 0 0 eyes=1
+
+pose strike contact=87,33
+entry bodyFeature 0 strike 0 0
+entry back 0 strike 0 0
+entry headFeature 0 strike 0 0
+entry torso 0 strike 2 -1
+entry head 0 angler-strike 0 0
+entry tail 0 angler 0 0
+entry eyes 0 angler-pupil 0 0 eyes=2
+entry eyes 1 glint 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 bead 0 0
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 bead 0 0
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 bead 0 0
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 bead 0 0
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 bead 0 0
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 bead 0 0
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+entry eyes 0 lure-eye 0 0 eyes=1
+
+pose recover
+entry bodyFeature 0 recover 0 0
+entry back 0 recover 0 0
+entry headFeature 0 recover 0 0
+entry torso 0 recover 0 1
+entry head 0 angler-recover 0 0
+entry tail 0 angler 0 0
+entry eyes 0 angler-pupil 0 0 eyes=2
+entry eyes 1 glint 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 bead 0 0
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 bead 0 0
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 bead 0 0
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 bead 0 0
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 bead 0 0
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 bead 0 0
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+entry eyes 0 lure-eye 0 0 eyes=1
+
+pose hit
+entry bodyFeature 0 hit 0 0
+entry back 0 hit 0 0
+entry headFeature 0 hit 0 0
+entry torso 0 hit -2 -2
+entry head 0 angler-hit 0 0
+entry tail 0 angler 0 0
+entry eyes 0 angler-pupil 0 0 eyes=2
+entry eyes 1 glint 0 0 eyes=2
+entry eyes 0 bead 0 0
+entry eyes 0 near-open-2-0 0 0 eyes=4
+entry eyes 0 near-open-3-0 0 0 eyes=6
+entry eyes 0 near-open-3-0 0 0 eyes=8
+entry eyes 1 bead 0 0
+entry eyes 1 near-open-2-1 0 0 eyes=4
+entry eyes 1 near-open-3-1 0 0 eyes=6
+entry eyes 1 near-open-3-1 0 0 eyes=8
+entry eyes 2 bead 0 0
+entry eyes 2 far-open-2-0 0 0 eyes=4
+entry eyes 2 near-open-3-2 0 0 eyes=6
+entry eyes 2 near-open-3-2 0 0 eyes=8
+entry eyes 3 bead 0 0
+entry eyes 3 far-open-2-1 0 0 eyes=4
+entry eyes 3 far-open-3-0 0 0 eyes=6
+entry eyes 3 far-open-3-0 0 0 eyes=8
+entry eyes 4 bead 0 0
+entry eyes 4 far-open-3-1 0 0 eyes=6
+entry eyes 4 far-open-3-1 0 0 eyes=8
+entry eyes 5 bead 0 0
+entry eyes 5 far-open-3-2 0 0 eyes=6
+entry eyes 5 far-open-3-2 0 0 eyes=8
+entry eyes 6 bead 0 0
+entry eyes 6 brow-open-2-0 0 0 eyes=8
+entry eyes 7 bead 0 0
+entry eyes 7 brow-open-2-1 0 0 eyes=8
+entry eyes 0 lure-eye 0 0 eyes=1
+
+pose faint
+entry bodyFeature 0 faint 0 0
+entry back 0 faint 0 0
+entry headFeature 0 faint 0 0
+entry torso 0 faint -1 2
+entry head 0 angler-faint 0 0
+entry tail 0 angler-faint 0 0
+entry eyes 0 dome-lid 0 0 eyes=2
+entry eyes 1 small-lid 2 0 eyes=2
+entry eyes 0 small-lid 0 0
+entry eyes 0 near-lid-2-0 0 0 eyes=4
+entry eyes 0 near-lid-3-0 0 0 eyes=6
+entry eyes 0 near-lid-3-0 0 0 eyes=8
+entry eyes 1 small-lid 0 0
+entry eyes 1 near-lid-2-1 0 0 eyes=4
+entry eyes 1 near-lid-3-1 0 0 eyes=6
+entry eyes 1 near-lid-3-1 0 0 eyes=8
+entry eyes 2 small-lid 0 0
+entry eyes 2 far-lid-2-0 0 0 eyes=4
+entry eyes 2 near-lid-3-2 0 0 eyes=6
+entry eyes 2 near-lid-3-2 0 0 eyes=8
+entry eyes 3 small-lid 0 0
+entry eyes 3 far-lid-2-1 0 0 eyes=4
+entry eyes 3 far-lid-3-0 0 0 eyes=6
+entry eyes 3 far-lid-3-0 0 0 eyes=8
+entry eyes 4 small-lid 0 0
+entry eyes 4 far-lid-3-1 0 0 eyes=6
+entry eyes 4 far-lid-3-1 0 0 eyes=8
+entry eyes 5 small-lid 0 0
+entry eyes 5 far-lid-3-2 0 0 eyes=6
+entry eyes 5 far-lid-3-2 0 0 eyes=8
+entry eyes 6 small-lid 0 0
+entry eyes 6 brow-lid-2-0 0 0 eyes=8
+entry eyes 7 small-lid 0 0
+entry eyes 7 brow-lid-2-1 0 0 eyes=8
+entry eyes 0 dome-lid 0 0 eyes=1
+

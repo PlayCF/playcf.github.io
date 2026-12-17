@@ -1,0 +1,58 @@
+part growth/back/fruit/small/v0
+frame rest anchor=1,1
+86
+65
+
+part growth/back/fruit/medium/v0
+frame rest anchor=2,2
+.86.
+8765
+.665
+..5.
+
+part growth/back/fruit/large/v0
+frame rest anchor=3,2
+..76..
+.88765
+877665
+.66655
+..655.
+
+part growth/back/flower/small/v0
+frame rest anchor=1,1
+.8.
+767
+.7.
+
+part growth/back/flower/medium/v0
+frame rest anchor=2,2
+.8.7.
+.8877
+77667
+.75..
+
+part growth/back/flower/large/v0
+frame rest anchor=3,2
+.88..7.
+.88777.
+7786877
+.76677.
+..75.7.
+
+part growth/back/spore/small/v0
+frame rest anchor=1,1
+87.
+.65
+
+part growth/back/spore/medium/v0
+frame rest anchor=2,1
+..87
+8766
+.655
+
+part growth/back/spore/large/v0
+frame rest anchor=3,2
+...887
+887766
+.7665.
+..55..

@@ -1,0 +1,631 @@
+part quadruped/headFeature/hornlet-h7/large/v0
+frame sturdy-rest anchor=0,6
+.......oo
+......ooo
+......oon
+....oonnn
+....nnmmm
+....nnmmm
+...nnmmmm
+
+frame sturdy-approach anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame sturdy-windup anchor=2,6
+........oo...
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame sturdy-strike anchor=2,6
+..........oo.
+.........ooo.
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame sturdy-recover anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame sturdy-hit anchor=2,6
+........oo...
+.......ooo...
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame sturdy-faint anchor=3,5
+.........oo....
+........ooo....
+......oonnn....
+.......nnmmm...
+.......nnmmm...
+......nnmmmm...
+
+frame crystalline-rest anchor=0,6
+.......oo
+......ooo
+......oon
+....oonnn
+....nnmmm
+....nnmmm
+...nnmmmm
+
+frame crystalline-approach anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame crystalline-windup anchor=2,6
+........oo...
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame crystalline-strike anchor=2,6
+..........oo.
+.........ooo.
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame crystalline-recover anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame crystalline-hit anchor=2,6
+........oo...
+.......ooo...
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame crystalline-faint anchor=3,5
+.........oo....
+........ooo....
+......oonnn....
+.......nnmmm...
+.......nnmmm...
+......nnmmmm...
+
+frame fourwinged-rest anchor=0,6
+.......oo
+......ooo
+......oon
+....oonnn
+....nnmmm
+....nnmmm
+...nnmmmm
+
+frame fourwinged-approach anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame fourwinged-windup anchor=2,6
+........oo...
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame fourwinged-strike anchor=2,6
+..........oo.
+.........ooo.
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame fourwinged-recover anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame fourwinged-hit anchor=2,6
+........oo...
+.......ooo...
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame fourwinged-faint anchor=3,5
+.........oo....
+........ooo....
+......oonnn....
+.......nnmmm...
+.......nnmmm...
+......nnmmmm...
+
+frame horned-rest anchor=0,6
+.......oo
+......ooo
+......oon
+....oonnn
+....nnmmm
+....nnmmm
+...nnmmmm
+
+frame horned-approach anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame horned-windup anchor=2,6
+........oo...
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame horned-strike anchor=2,6
+..........oo.
+.........ooo.
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame horned-recover anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame horned-hit anchor=2,6
+........oo...
+.......ooo...
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame horned-faint anchor=3,5
+.........oo....
+........ooo....
+......oonnn....
+.......nnmmm...
+.......nnmmm...
+......nnmmmm...
+
+frame shelled-rest anchor=0,6
+.......oo
+......ooo
+......oon
+....oonnn
+....nnmmm
+....nnmmm
+...nnmmmm
+
+frame shelled-approach anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame shelled-windup anchor=2,6
+........oo...
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame shelled-strike anchor=2,6
+..........oo.
+.........ooo.
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame shelled-recover anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame shelled-hit anchor=2,6
+........oo...
+.......ooo...
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame shelled-faint anchor=3,5
+.........oo....
+........ooo....
+......oonnn....
+.......nnmmm...
+.......nnmmm...
+......nnmmmm...
+
+frame spindly-rest anchor=0,6
+.......oo
+......ooo
+......oon
+....oonnn
+....nnmmm
+....nnmmm
+...nnmmmm
+
+frame spindly-approach anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame spindly-windup anchor=2,6
+........oo...
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame spindly-strike anchor=2,6
+..........oo.
+.........ooo.
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame spindly-recover anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame spindly-hit anchor=2,6
+........oo...
+.......ooo...
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame spindly-faint anchor=3,5
+.........oo....
+........ooo....
+......oonnn....
+.......nnmmm...
+.......nnmmm...
+......nnmmmm...
+
+frame squat-rest anchor=0,6
+.......oo
+......ooo
+......oon
+....oonnn
+....nnmmm
+....nnmmm
+...nnmmmm
+
+frame squat-approach anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame squat-windup anchor=2,6
+........oo...
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame squat-strike anchor=2,6
+..........oo.
+.........ooo.
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame squat-recover anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame squat-hit anchor=2,6
+........oo...
+.......ooo...
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame squat-faint anchor=3,5
+.........oo....
+........ooo....
+......oonnn....
+.......nnmmm...
+.......nnmmm...
+......nnmmmm...
+
+frame tusked-rest anchor=0,6
+.......oo
+......ooo
+......oon
+....oonnn
+....nnmmm
+....nnmmm
+...nnmmmm
+
+frame rest anchor=0,6
+.......oo
+......ooo
+......oon
+....oonnn
+....nnmmm
+....nnmmm
+...nnmmmm
+
+frame tusked-approach anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame tusked-windup anchor=2,6
+........oo...
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame tusked-strike anchor=2,6
+..........oo.
+.........ooo.
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame tusked-recover anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame tusked-hit anchor=2,6
+........oo...
+.......ooo...
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame tusked-faint anchor=3,5
+.........oo....
+........ooo....
+......oonnn....
+.......nnmmm...
+.......nnmmm...
+......nnmmmm...
+
+frame membranous-rest anchor=0,6
+.......oo
+......ooo
+......oon
+....oonnn
+....nnmmm
+....nnmmm
+...nnmmmm
+
+frame membranous-approach anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame membranous-windup anchor=2,6
+........oo...
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame membranous-strike anchor=2,6
+..........oo.
+.........ooo.
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame membranous-recover anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame membranous-hit anchor=2,6
+........oo...
+.......ooo...
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame membranous-faint anchor=3,5
+.........oo....
+........ooo....
+......oonnn....
+.......nnmmm...
+.......nnmmm...
+......nnmmmm...
+
+frame stilt-rest anchor=0,6
+.......oo
+......ooo
+......oon
+....oonnn
+....nnmmm
+....nnmmm
+...nnmmmm
+
+frame stilt-approach anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame stilt-windup anchor=2,6
+........oo...
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame stilt-strike anchor=2,6
+..........oo.
+.........ooo.
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame stilt-recover anchor=2,6
+.........oo..
+........ooo..
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame stilt-hit anchor=2,6
+........oo...
+.......ooo...
+........oon..
+......oonnn..
+......nnmmm..
+......nnmmm..
+.....nnmmmm..
+
+frame stilt-faint anchor=3,5
+.........oo....
+........ooo....
+......oonnn....
+.......nnmmm...
+.......nnmmm...
+......nnmmmm...
+
+

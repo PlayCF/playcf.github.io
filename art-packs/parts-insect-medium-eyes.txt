@@ -1,0 +1,326 @@
+part insect/eyes/eye/medium/v0
+frame rest anchor=1,1
+..qq..
+.e887.
+68dd75
+.6dd75
+..655.
+
+frame rest-blink anchor=1,1
+..qq..
+.7667.
+66dd75
+.6dd75
+..655.
+
+frame rest-shut anchor=1,1
+......
+....qq
+..ddd.
+qq....
+
+frame far anchor=0,0
+.87
+6d7
+.65
+
+frame far-blink anchor=0,0
+.67
+6d7
+.65
+
+frame far-shut anchor=0,0
+..d
+.dd
+dd.
+
+frame pearl anchor=0,0
+.87.
+6dd7
+.65.
+
+frame pearl-blink anchor=0,0
+.67.
+6dd7
+.65.
+
+frame pearl-shut anchor=0,0
+...q
+.ddq
+qq..
+
+frame slit anchor=0,0
+.87
+6d7
+.5.
+
+frame slit-blink anchor=0,0
+.67
+6d7
+.5.
+
+frame slit-shut anchor=0,0
+..d
+.dd
+dd.
+
+frame pin anchor=0,0
+.8
+7d
+65
+
+frame pin-blink anchor=0,0
+.6
+7d
+65
+
+frame pin-shut anchor=0,0
+.d
+dd
+d.
+
+frame cheek anchor=1,1
+..qq.
+.e887
+68dd7
+.6d75
+..65.
+
+frame cheek-blink anchor=1,1
+..qq.
+.7667
+66dd7
+.6d75
+..65.
+
+frame cheek-shut anchor=1,1
+.....
+...qq
+.ddd.
+qq...
+
+frame small anchor=0,0
+.87.
+6dd7
+..65
+
+frame small-blink anchor=0,0
+.67.
+6dd7
+..65
+
+frame small-shut anchor=0,0
+...q
+.ddq
+qq..
+
+frame back anchor=0,0
+..8
+.7d
+65.
+
+frame back-blink anchor=0,0
+..6
+.7d
+65.
+
+frame back-shut anchor=0,0
+..d
+.dd
+dd.
+
+frame beetle-eye anchor=0,1
+.....
+.555.
+6edd5
+.5dd.
+.55..
+
+frame beetle-eye-blink anchor=0,1
+.....
+.555.
+55dd5
+.5dd.
+.55..
+
+frame beetle-eye-shut anchor=0,1
+.....
+.qqq.
+qpppq
+.ppr.
+.rr..
+
+frame mantis-eye anchor=0,0
+.76
+65d
+5dd
+.55
+...
+
+frame mantis-eye-blink anchor=0,0
+.55
+55d
+5dd
+.55
+...
+
+frame mantis-eye-shut anchor=0,0
+.qq
+qpp
+rpp
+.rr
+...
+
+frame generic-eye anchor=1,0
+......
+..6655
+..5dd5
+...5d.
+......
+
+frame generic-eye-blink anchor=1,0
+......
+..5555
+..5dd5
+...5d.
+......
+
+frame generic-eye-shut anchor=1,0
+......
+..qqqq
+..rppr
+...rr.
+......
+frame beetle-cut-rest anchor=2,1
+.ddd.
+d8e7d
+d65d.
+.dd..
+frame beetle-cut-rest-far anchor=1,0
+d5
+d8
+frame beetle-cut-approach anchor=2,1
+.ddd.
+d8e7d
+d65d.
+.dd..
+frame beetle-cut-approach-far anchor=1,0
+d5
+d8
+frame beetle-cut-windup anchor=2,1
+.ddd.
+d8e7d
+d65d.
+.dd..
+frame beetle-cut-windup-far anchor=1,0
+d5
+d8
+frame beetle-cut-strike anchor=2,1
+.ddd.
+d8e7d
+d65d.
+.dd..
+frame beetle-cut-strike-far anchor=1,0
+d5
+d8
+frame beetle-cut-recover anchor=2,1
+.ddd.
+d8e7d
+d65d.
+.dd..
+frame beetle-cut-recover-far anchor=1,0
+d5
+d8
+frame beetle-cut-hit anchor=2,1
+.ddd.
+.666d
+d65d.
+.dd..
+frame beetle-cut-hit-far anchor=1,0
+d5
+d6
+frame beetle-cut-faint anchor=1,0
+dddd
+frame beetle-cut-faint-far anchor=1,0
+.dd
+dd.
+
+frame compound anchor=0,0
+d8
+56
+
+frame compound-blink anchor=0,0
+.67.
+6dd6
+.65.
+
+frame compound-shut anchor=0,0
+dd
+55
+
+part insect/eyes/pit/medium/v0
+frame rest anchor=0,0
+5d
+d.
+
+frame pit anchor=0,0
+5d
+d.
+
+frame pitfar anchor=0,0
+d5
+.d
+frame mantis-cut-rest anchor=0,0
+.d
+dd
+frame mantis-cut-rest-far anchor=0,0
+dd
+.d
+frame mantis-cut-approach anchor=0,0
+.d
+dd
+frame mantis-cut-approach-far anchor=0,0
+dd
+.d
+frame mantis-cut-windup anchor=0,0
+.d
+dd
+frame mantis-cut-windup-far anchor=0,0
+dd
+.d
+frame mantis-cut-strike anchor=0,0
+.d
+dd
+frame mantis-cut-strike-far anchor=0,0
+dd
+.d
+frame mantis-cut-recover anchor=0,0
+.d
+dd
+frame mantis-cut-recover-far anchor=0,0
+dd
+.d
+frame mantis-cut-hit anchor=0,0
+.d
+dd
+frame mantis-cut-hit-far anchor=0,0
+dd
+.d
+frame mantis-cut-faint anchor=0,0
+.d
+dd
+frame mantis-cut-faint-far anchor=0,0
+dd
+.d
+
+frame ant-pit anchor=1,1
+.qq.
+qdd2
+qd23
+.33.
+
+frame ant-far-pit anchor=1,1
+.q2
+qd2
+dd3
+

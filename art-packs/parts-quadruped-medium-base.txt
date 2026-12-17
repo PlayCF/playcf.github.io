@@ -1,0 +1,3619 @@
+# Medium quadruped family. Format 2, first variants.
+
+part quadruped/torso/fallback/medium/v0
+frame rest anchor=17,8
+........................4444444.....
+......................4444444444....
+........4...........4444444444444...
+......34444444444444444444443333333.
+...33444444444444444444333333333333.
+...34444444444444444433333333333333.
+..444333333333333343333333333333233.
+.33333333333333333333333333333322a2.
+33333333333333333333333333333322aaa2
+.333333333333233333333333333322aaaa.
+.2333333333332222333333333332aabaaa.
+..3333333333322222233333332aaabbaa..
+..333333333222a2222222232aaabbbbaa..
+..23333333aaaaaaaaaaaaaaaabbbbaa....
+....333332aaabbbbbbbbbbbbbbbbaa.....
+.....222222aaaabbbbbbbbbbbbbaa......
+......2.......aaabbbbbbbaaa.........
+................aaaaaaaa............
+
+scaffold quadruped/sturdy/medium origin=46,37
+
+pose rest
+entry nearWings 0 rest 0 0
+entry torso 0 rest 1 0
+entry head 0 settled 0 0
+entry tail 0 settled 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 sturdy-near 0 0 eyes=2
+entry eyes 1 sturdy-far 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry farLimbs 0 set 2 0
+entry farLimbs 1 set 0 0
+entry farLimbs 2 gather 2 -1
+entry farLimbs 3 gather 2 -3
+entry nearLimbs 0 planted 0 0
+entry nearLimbs 1 weighted 0 2
+entry nearLimbs 2 gather 0 0
+entry nearLimbs 3 gather -4 0
+entry back 0 rest 0 0
+entry farLimbs 0 set 4 0 legs=2
+entry nearLimbs 0 weighted 0 2 legs=2
+
+pose approach
+entry nearWings 0 stride 0 0
+entry torso 0 stride 3 0
+entry head 0 rest 0 0
+entry tail 0 rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 sturdy-near 0 0 eyes=2
+entry eyes 1 sturdy-far 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry farLimbs 0 set 0 0
+entry farLimbs 1 rest 1 -2
+entry farLimbs 2 rest 0 0
+entry farLimbs 3 rest 0 -1
+entry nearLimbs 0 reach 0 0
+entry nearLimbs 1 drive 0 0
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 3 rest 0 -1
+entry back 0 stride 0 0
+entry farLimbs 0 rest 4 0 legs=2
+entry nearLimbs 0 drive 0 2 legs=2
+
+pose windup
+entry nearWings 0 crouch 0 0
+entry torso 0 crouch -2 5
+entry head 0 lowered -2 0
+entry tail 0 rest 0 -3
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 sturdy-lower 0 0 eyes=2
+entry eyes 1 sturdy-far 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry farLimbs 0 coil 0 0
+entry farLimbs 1 coil 0 0
+entry farLimbs 2 coil 0 0
+entry farLimbs 3 coil 0 0
+entry nearLimbs 0 coil 0 0
+entry nearLimbs 1 coil 0 0
+entry nearLimbs 2 coil 0 -1
+entry nearLimbs 3 coil 0 -1
+entry back 0 crouch 0 0
+entry farLimbs 0 coil 4 0 legs=2
+entry nearLimbs 0 coil 0 -1 legs=2
+
+pose strike contact=87,39
+entry nearWings 0 lunge 0 0
+entry torso 0 lunge 6 0
+entry head 0 open 0 0
+entry tail 0 rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 sturdy-lower 0 0 eyes=2
+entry eyes 1 sturdy-far 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry back 0 lunge 0 0
+entry farLimbs 0 plant 0 0
+entry farLimbs 1 plant 0 0
+entry nearLimbs 0 plant 0 0
+entry nearLimbs 1 plant 0 0
+entry farLimbs 1 plant -2 0 legs=6
+entry farLimbs 2 plant 2 -1
+entry nearLimbs 2 plant 0 -1
+entry farLimbs 1 plant -2 0 legs=8
+entry farLimbs 2 plant 3 -1 legs=8
+entry farLimbs 3 plant -2 0
+entry nearLimbs 2 plant 4 -1 legs=8
+entry nearLimbs 3 plant -1 0
+entry farLimbs 0 plant 4 -2 legs=2
+entry nearLimbs 0 plant 0 -2 legs=2
+
+pose recover
+entry nearWings 0 brake 0 0
+entry torso 0 brake 2 0
+entry head 0 rest -1 -1
+entry tail 0 rest 0 -2
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 sturdy-near 0 0 eyes=2
+entry eyes 1 sturdy-far 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry farLimbs 0 rest -1 -1
+entry farLimbs 1 coil 3 2
+entry farLimbs 2 coil 0 4
+entry farLimbs 3 coil 3 3
+entry nearLimbs 0 set 0 -1
+entry nearLimbs 1 coil 0 2
+entry nearLimbs 2 coil 0 4
+entry nearLimbs 3 coil 0 3
+entry back 0 brake 0 0
+entry farLimbs 0 coil 4 4 legs=2
+entry nearLimbs 0 coil 0 4 legs=2
+
+pose hit
+entry nearWings 0 recoil 0 0
+entry torso 0 recoil -3 0
+entry head 0 rest -2 -2
+entry tail 0 rest 0 1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 sturdy-lower 0 0 eyes=2
+entry eyes 1 sturdy-far 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry farLimbs 0 rest 0 3
+entry farLimbs 1 drive 0 -1
+entry farLimbs 2 rest 0 0
+entry farLimbs 3 rest 0 -2
+entry nearLimbs 0 tuck 0 0
+entry nearLimbs 1 drive 0 -1
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 3 rest 0 -2
+entry back 0 recoil 0 0
+entry farLimbs 0 drive 4 2 legs=2
+entry nearLimbs 0 drive 0 2 legs=2
+
+pose faint
+entry nearWings 0 down 0 0
+entry torso 0 down -1 12
+entry head 0 faint 0 0
+entry headFeature 0 folded 0 0
+entry tail 0 relaxed 0 -2
+entry eyes 1 far 0 0
+entry eyes 0 proof-lid 0 0 eyes=1
+entry eyes 0 lid-near 0 1 eyes=2
+entry eyes 1 lid-far 0 1 eyes=2
+entry eyes 0 proof-crease 0 0 eyes=4
+entry eyes 1 proof-crease 0 0 eyes=4
+entry eyes 2 proof-lid 0 0 eyes=4
+entry eyes 3 proof-crease 0 0 eyes=4
+entry eyes 0 proof-crease 0 0 eyes=6
+entry eyes 1 proof-crease 0 0 eyes=6
+entry eyes 2 proof-crease 0 0 eyes=6
+entry eyes 3 proof-lid 0 0 eyes=6
+entry eyes 4 proof-crease 0 0 eyes=6
+entry eyes 5 proof-crease 0 0 eyes=6
+entry eyes 0 proof-crease 0 0 eyes=8
+entry eyes 1 proof-crease 0 0 eyes=8
+entry eyes 2 proof-crease 0 0 eyes=8
+entry eyes 3 proof-crease 0 0 eyes=8
+entry eyes 4 proof-lid 0 0 eyes=8
+entry eyes 5 proof-crease 0 0 eyes=8
+entry eyes 6 proof-crease 0 0 eyes=8
+entry eyes 7 proof-crease 0 0 eyes=8
+entry farLimbs 0 folded 0 0
+entry farLimbs 1 tuck 0 -3
+entry farLimbs 2 folded 0 0
+entry farLimbs 3 tuck -3 -3
+entry nearLimbs 0 folded 0 -1
+entry nearLimbs 1 tuck 0 -4
+entry nearLimbs 2 folded 0 -1
+entry nearLimbs 3 tuck 0 -4
+entry back 0 down 0 0
+entry farLimbs 0 tuck 4 -3 legs=2
+entry nearLimbs 0 tuck 0 -3 legs=2
+
+scaffold quadruped/shelled/medium origin=46,42
+
+pose rest
+entry nearWings 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 shelled-settled 0 0
+entry tail 0 shelled-settled 0 -4
+entry eyes 1 far 0 0
+entry eyes 0 s106-proof-almond 0 0 eyes=1
+entry eyes 0 shelled-near-normal 0 0 eyes=2
+entry eyes 1 shelled-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 rest 0 -2 legs=3
+entry torso 0 rest 0 -1 legs=6
+entry torso 0 rest 0 -1 legs=8
+entry bodyFeature 0 rest 0 0
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-three 0 0 legs=3
+entry farLimbs 0 rest-six 0 0 legs=6
+entry farLimbs 0 rest-six 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-six 0 0 legs=6
+entry farLimbs 1 rest-six -4 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-six 2 0 legs=6
+entry farLimbs 2 rest-six 2 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-six 0 0 legs=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-three 0 0 legs=3
+entry nearLimbs 0 rest-six 0 0 legs=6
+entry nearLimbs 0 rest-six 0 0 legs=8
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 1 rest-three 0 0 legs=3
+entry nearLimbs 1 rest-six 0 0 legs=6
+entry nearLimbs 1 rest-six 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-six 0 0 legs=6
+entry nearLimbs 2 rest-six 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-six 0 0 legs=8
+entry back 0 rest 0 0
+
+pose approach
+entry nearWings 0 stride 0 0
+entry torso 0 stride 1 1
+entry head 0 shelled-rest 1 0
+entry tail 0 shelled-rest 0 -3
+entry eyes 1 far 0 0
+entry eyes 0 s106-proof-almond 0 0 eyes=1
+entry eyes 0 shelled-near-normal 0 0 eyes=2
+entry eyes 1 shelled-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 stride 1 -1 legs=3
+entry torso 0 stride 1 0 legs=6
+entry torso 0 stride 1 0 legs=8
+entry bodyFeature 0 stride 0 0
+entry farLimbs 0 stride 0 0
+entry farLimbs 0 stride 0 0 legs=2
+entry farLimbs 0 stride-three 0 0 legs=3
+entry farLimbs 0 stride-six 0 0 legs=6
+entry farLimbs 0 stride-six 0 0 legs=8
+entry farLimbs 1 stride 0 0
+entry farLimbs 1 stride-six 0 0 legs=6
+entry farLimbs 1 stride-six -4 0 legs=8
+entry farLimbs 2 stride 0 0
+entry farLimbs 2 stride-six 0 0 legs=6
+entry farLimbs 2 stride-six 0 0 legs=8
+entry farLimbs 3 stride 0 0
+entry farLimbs 3 stride-six 0 0 legs=8
+entry nearLimbs 0 stride 0 0
+entry nearLimbs 0 stride 0 0 legs=2
+entry nearLimbs 0 stride-three 0 0 legs=3
+entry nearLimbs 0 stride-six 0 0 legs=6
+entry nearLimbs 0 stride-six 0 0 legs=8
+entry nearLimbs 1 stride 0 0
+entry nearLimbs 1 stride-three 0 0 legs=3
+entry nearLimbs 1 stride-six 0 0 legs=6
+entry nearLimbs 1 stride-six 0 0 legs=8
+entry nearLimbs 2 stride 0 0
+entry nearLimbs 2 stride-six 0 0 legs=6
+entry nearLimbs 2 stride-six 0 0 legs=8
+entry nearLimbs 3 stride 0 0
+entry nearLimbs 3 stride-six 0 0 legs=8
+entry back 0 stride 0 0
+
+pose windup
+entry nearWings 0 crouch 0 0
+entry torso 0 crouch -2 2
+entry head 0 shelled-lowered -2 -1
+entry tail 0 shelled-rest 0 -3
+entry eyes 1 far 0 0
+entry eyes 0 s106-proof-low 0 0 eyes=1
+entry eyes 0 shelled-near-lower 0 0 eyes=2
+entry eyes 1 shelled-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 crouch -2 0 legs=3
+entry torso 0 crouch -2 1 legs=6
+entry torso 0 crouch -2 1 legs=8
+entry bodyFeature 0 crouch 0 0
+entry farLimbs 0 crouch 0 0
+entry farLimbs 0 crouch 0 0 legs=2
+entry farLimbs 0 crouch-three 0 0 legs=3
+entry farLimbs 0 crouch-six 0 0 legs=6
+entry farLimbs 0 crouch-six 0 0 legs=8
+entry farLimbs 1 crouch 0 0
+entry farLimbs 1 crouch-six 0 0 legs=6
+entry farLimbs 1 crouch-six -7 0 legs=8
+entry farLimbs 2 crouch 0 0
+entry farLimbs 2 crouch-six 3 0 legs=6
+entry farLimbs 2 crouch-six 3 0 legs=8
+entry farLimbs 3 crouch 0 0
+entry farLimbs 3 crouch-six 0 0 legs=8
+entry nearLimbs 0 crouch 0 0
+entry nearLimbs 0 crouch 0 0 legs=2
+entry nearLimbs 0 crouch-three 0 0 legs=3
+entry nearLimbs 0 crouch-six 0 0 legs=6
+entry nearLimbs 0 crouch-six 0 0 legs=8
+entry nearLimbs 1 crouch 0 0
+entry nearLimbs 1 crouch-three 0 0 legs=3
+entry nearLimbs 1 crouch-six 0 0 legs=6
+entry nearLimbs 1 crouch-six 0 0 legs=8
+entry nearLimbs 2 crouch 0 0
+entry nearLimbs 2 crouch-six 0 0 legs=6
+entry nearLimbs 2 crouch-six 0 0 legs=8
+entry nearLimbs 3 crouch 0 0
+entry nearLimbs 3 crouch-six 0 0 legs=8
+entry back 0 crouch 0 0
+
+pose strike contact=86,38
+entry nearWings 0 lunge 0 0
+entry torso 0 lunge 2 0
+entry head 0 shelled-open 1 1
+entry tail 0 shelled-rest 0 -3
+entry eyes 1 far 0 0
+entry eyes 0 s106-proof-low 0 0 eyes=1
+entry eyes 0 shelled-near-lower 0 0 eyes=2
+entry eyes 1 shelled-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 lunge 2 -2 legs=3
+entry torso 0 lunge 2 -1 legs=6
+entry torso 0 lunge 2 -1 legs=8
+entry bodyFeature 0 lunge 0 0
+entry farLimbs 0 lunge 0 0
+entry farLimbs 0 lunge 0 0 legs=2
+entry farLimbs 0 lunge-three 0 0 legs=3
+entry farLimbs 0 lunge-six 0 0 legs=6
+entry farLimbs 0 lunge-six 0 0 legs=8
+entry farLimbs 1 lunge 0 0
+entry farLimbs 1 lunge-six 0 0 legs=6
+entry farLimbs 1 lunge-six 3 0 legs=8
+entry farLimbs 2 lunge 0 0
+entry farLimbs 2 lunge-six 0 0 legs=6
+entry farLimbs 2 lunge-six 0 0 legs=8
+entry farLimbs 3 lunge 0 0
+entry farLimbs 3 lunge-six 0 0 legs=8
+entry nearLimbs 0 lunge 0 0
+entry nearLimbs 0 lunge 0 0 legs=2
+entry nearLimbs 0 lunge-three 0 0 legs=3
+entry nearLimbs 0 lunge-six 0 0 legs=6
+entry nearLimbs 0 lunge-six 0 0 legs=8
+entry nearLimbs 1 lunge 0 0
+entry nearLimbs 1 lunge-three 0 0 legs=3
+entry nearLimbs 1 lunge-six 0 0 legs=6
+entry nearLimbs 1 lunge-six 0 0 legs=8
+entry nearLimbs 2 lunge 0 0
+entry nearLimbs 2 lunge-six 0 0 legs=6
+entry nearLimbs 2 lunge-six 0 0 legs=8
+entry nearLimbs 3 lunge 0 0
+entry nearLimbs 3 lunge-six 0 0 legs=8
+entry back 0 lunge 0 0
+
+pose recover
+entry nearWings 0 brake 0 0
+entry torso 0 brake 1 0
+entry head 0 shelled-rest 1 0
+entry tail 0 shelled-rest 0 -3
+entry eyes 1 far 0 0
+entry eyes 0 s106-proof-almond 0 0 eyes=1
+entry eyes 0 shelled-near-normal 0 0 eyes=2
+entry eyes 1 shelled-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 brake 1 -2 legs=3
+entry torso 0 brake 1 -1 legs=6
+entry torso 0 brake 1 -1 legs=8
+entry bodyFeature 0 brake 0 0
+entry farLimbs 0 brake 0 0
+entry farLimbs 0 brake 0 0 legs=2
+entry farLimbs 0 brake-three 0 0 legs=3
+entry farLimbs 0 brake-six 0 0 legs=6
+entry farLimbs 0 brake-six 0 0 legs=8
+entry farLimbs 1 brake 0 0
+entry farLimbs 1 brake-six 0 0 legs=6
+entry farLimbs 1 brake-six -6 0 legs=8
+entry farLimbs 2 brake 0 0
+entry farLimbs 2 brake-six 3 0 legs=6
+entry farLimbs 2 brake-six 3 0 legs=8
+entry farLimbs 3 brake 0 0
+entry farLimbs 3 brake-six 0 0 legs=8
+entry nearLimbs 0 brake 0 0
+entry nearLimbs 0 brake 0 0 legs=2
+entry nearLimbs 0 brake-three 0 0 legs=3
+entry nearLimbs 0 brake-six 0 0 legs=6
+entry nearLimbs 0 brake-six 0 0 legs=8
+entry nearLimbs 1 brake 0 0
+entry nearLimbs 1 brake-three 0 0 legs=3
+entry nearLimbs 1 brake-six 0 0 legs=6
+entry nearLimbs 1 brake-six 0 0 legs=8
+entry nearLimbs 2 brake 0 0
+entry nearLimbs 2 brake-six 0 0 legs=6
+entry nearLimbs 2 brake-six 0 0 legs=8
+entry nearLimbs 3 brake 0 0
+entry nearLimbs 3 brake-six 0 0 legs=8
+entry back 0 brake 0 0
+
+pose hit
+entry nearWings 0 recoil 0 0
+entry torso 0 recoil -2 0
+entry head 0 shelled-rest -2 -1
+entry tail 0 shelled-rest 0 -3
+entry eyes 1 far 0 0
+entry eyes 0 s106-proof-low 0 0 eyes=1
+entry eyes 0 shelled-near-lower 0 0 eyes=2
+entry eyes 1 shelled-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 recoil -2 -2 legs=3
+entry torso 0 recoil -2 -1 legs=6
+entry torso 0 recoil -2 -1 legs=8
+entry bodyFeature 0 recoil 0 0
+entry farLimbs 0 recoil 0 0
+entry farLimbs 0 recoil 0 0 legs=2
+entry farLimbs 0 recoil-three 0 0 legs=3
+entry farLimbs 0 recoil-six 0 0 legs=6
+entry farLimbs 0 recoil-six 0 0 legs=8
+entry farLimbs 1 recoil 0 0
+entry farLimbs 1 recoil-six 0 0 legs=6
+entry farLimbs 1 recoil-six -6 0 legs=8
+entry farLimbs 2 recoil 0 0
+entry farLimbs 2 recoil-six 0 0 legs=6
+entry farLimbs 2 recoil-six 0 0 legs=8
+entry farLimbs 3 recoil 0 0
+entry farLimbs 3 recoil-six 0 0 legs=8
+entry nearLimbs 0 recoil 0 0
+entry nearLimbs 0 recoil 0 0 legs=2
+entry nearLimbs 0 recoil-three 0 0 legs=3
+entry nearLimbs 0 recoil-six 0 0 legs=6
+entry nearLimbs 0 recoil-six 0 0 legs=8
+entry nearLimbs 1 recoil 0 0
+entry nearLimbs 1 recoil-three 0 0 legs=3
+entry nearLimbs 1 recoil-six 0 0 legs=6
+entry nearLimbs 1 recoil-six 0 0 legs=8
+entry nearLimbs 2 recoil 0 0
+entry nearLimbs 2 recoil-six 0 0 legs=6
+entry nearLimbs 2 recoil-six 0 0 legs=8
+entry nearLimbs 3 recoil 0 0
+entry nearLimbs 3 recoil-six 0 0 legs=8
+entry back 0 recoil 0 0
+
+pose faint
+entry nearWings 0 down 0 0
+entry torso 0 down 0 5
+entry head 0 shelled-faint 1 2
+entry headFeature 0 folded 0 0
+entry tail 0 shelled-relaxed 0 -4
+entry eyes 1 far 0 0
+entry eyes 0 proof-lid 0 0 eyes=1
+entry eyes 0 lid-near 0 1 eyes=2
+entry eyes 1 lid-far 0 1 eyes=2
+entry eyes 0 proof-crease 0 0 eyes=4
+entry eyes 1 proof-crease 0 0 eyes=4
+entry eyes 2 proof-lid 0 0 eyes=4
+entry eyes 3 proof-crease 0 0 eyes=4
+entry eyes 0 proof-crease 0 0 eyes=6
+entry eyes 1 proof-crease 0 0 eyes=6
+entry eyes 2 proof-crease 0 0 eyes=6
+entry eyes 3 proof-lid 0 0 eyes=6
+entry eyes 4 proof-crease 0 0 eyes=6
+entry eyes 5 proof-crease 0 0 eyes=6
+entry eyes 0 proof-crease 0 0 eyes=8
+entry eyes 1 proof-crease 0 0 eyes=8
+entry eyes 2 proof-crease 0 0 eyes=8
+entry eyes 3 proof-crease 0 0 eyes=8
+entry eyes 4 proof-lid 0 0 eyes=8
+entry eyes 5 proof-crease 0 0 eyes=8
+entry eyes 6 proof-crease 0 0 eyes=8
+entry eyes 7 proof-crease 0 0 eyes=8
+entry torso 0 down 0 3 legs=3
+entry torso 0 down 0 4 legs=6
+entry torso 0 down 0 4 legs=8
+entry bodyFeature 0 down 0 0
+entry farLimbs 0 down 0 0
+entry farLimbs 0 down 0 0 legs=2
+entry farLimbs 0 down-three 0 0 legs=3
+entry farLimbs 0 down-six 0 0 legs=6
+entry farLimbs 0 down-six 0 0 legs=8
+entry farLimbs 1 down 0 0
+entry farLimbs 1 down-six 0 0 legs=6
+entry farLimbs 1 down-six -4 0 legs=8
+entry farLimbs 2 down 0 0
+entry farLimbs 2 down-six 0 0 legs=6
+entry farLimbs 2 down-six 0 0 legs=8
+entry farLimbs 3 down 0 0
+entry farLimbs 3 down-six 0 0 legs=8
+entry nearLimbs 0 down 0 0
+entry nearLimbs 0 down 0 0 legs=2
+entry nearLimbs 0 down-three 0 0 legs=3
+entry nearLimbs 0 down-six 0 0 legs=6
+entry nearLimbs 0 down-six 0 0 legs=8
+entry nearLimbs 1 down 0 0
+entry nearLimbs 1 down-three 0 0 legs=3
+entry nearLimbs 1 down-six 0 0 legs=6
+entry nearLimbs 1 down-six 0 0 legs=8
+entry nearLimbs 2 down 0 0
+entry nearLimbs 2 down-six 0 0 legs=6
+entry nearLimbs 2 down-six 0 0 legs=8
+entry nearLimbs 3 down 0 0
+entry nearLimbs 3 down-six 0 0 legs=8
+entry back 0 down 0 0
+
+scaffold quadruped/stilt/medium origin=46,29
+
+pose rest
+entry nearWings 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 stilt-settled 0 0
+entry tail 0 stilt-settled 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 stilt-near-normal 0 0 eyes=2
+entry eyes 1 stilt-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry back 0 rest 0 0
+entry farLimbs 0 rest 3 0
+entry farLimbs 0 rest 3 0 legs=2
+entry farLimbs 1 rest 3 0
+entry farLimbs 2 rest 3 0
+entry farLimbs 3 rest 3 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 3 rest 0 0
+
+pose approach
+entry nearWings 0 stride 0 0
+entry torso 0 stride 1 1
+entry head 0 stilt-rest 1 0
+entry tail 0 stilt-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 stilt-near-normal 0 0 eyes=2
+entry eyes 1 stilt-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry back 0 stride 0 0
+entry farLimbs 0 stride 3 0
+entry farLimbs 0 stride 6 0 legs=4
+entry farLimbs 0 stride 3 1 legs=2
+entry farLimbs 1 stride 3 0
+entry farLimbs 2 stride 3 0
+entry farLimbs 3 stride 3 0
+entry nearLimbs 0 stride 0 0
+entry nearLimbs 0 stride 0 1 legs=2
+entry nearLimbs 1 stride 0 0
+entry nearLimbs 2 stride 0 0
+entry nearLimbs 3 stride 0 0
+
+pose windup
+entry nearWings 0 crouch 0 0
+entry torso 0 crouch -2 2
+entry head 0 stilt-lowered -2 -1
+entry tail 0 stilt-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 stilt-near-lower 0 0 eyes=2
+entry eyes 1 stilt-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry back 0 crouch 0 0
+entry farLimbs 0 crouch 3 0
+entry farLimbs 0 crouch 3 -1 legs=2
+entry farLimbs 1 crouch 3 0
+entry farLimbs 2 crouch 3 0
+entry farLimbs 3 crouch 3 1
+entry nearLimbs 0 crouch 0 0
+entry nearLimbs 0 crouch 0 -1 legs=2
+entry nearLimbs 1 crouch 0 0
+entry nearLimbs 2 crouch 0 0
+entry nearLimbs 3 crouch 0 1
+
+pose strike contact=86,20
+entry nearWings 0 lunge 0 0
+entry torso 0 lunge 2 0
+entry head 0 stilt-open 2 1
+entry tail 0 stilt-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 stilt-near-lower 0 0 eyes=2
+entry eyes 1 stilt-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry back 0 lunge 0 0
+entry farLimbs 0 lunge 0 0
+entry farLimbs 0 lunge 1 0 legs=4
+entry farLimbs 1 lunge -1 0
+entry nearLimbs 0 lunge 0 0
+entry nearLimbs 1 lunge 0 0
+entry farLimbs 1 lunge -4 0 legs=6
+entry farLimbs 2 lunge 2 -1
+entry nearLimbs 2 lunge 0 -1
+entry farLimbs 1 lunge -4 0 legs=8
+entry farLimbs 3 lunge -2 0
+entry nearLimbs 2 lunge 3 -1 legs=8
+entry nearLimbs 3 lunge -1 0
+entry farLimbs 0 lunge 4 -1 legs=2
+entry nearLimbs 0 lunge 0 -1 legs=2
+
+pose recover
+entry nearWings 0 brake 0 0
+entry torso 0 brake 1 0
+entry head 0 stilt-rest 1 0
+entry tail 0 stilt-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 stilt-near-normal 0 0 eyes=2
+entry eyes 1 stilt-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry back 0 brake 0 0
+entry farLimbs 0 brake 3 0
+entry farLimbs 0 brake 3 1 legs=2
+entry farLimbs 1 brake 3 0
+entry farLimbs 2 brake 3 0
+entry farLimbs 3 brake 3 0
+entry nearLimbs 0 brake 0 0
+entry nearLimbs 0 brake 0 1 legs=2
+entry nearLimbs 1 brake 0 0
+entry nearLimbs 2 brake 0 0
+entry nearLimbs 3 brake 0 0
+
+pose hit
+entry nearWings 0 recoil 0 0
+entry torso 0 recoil -2 -1
+entry head 0 stilt-rest -2 -1
+entry tail 0 stilt-rest 0 1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 stilt-near-lower 0 0 eyes=2
+entry eyes 1 stilt-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry back 0 recoil 0 0
+entry farLimbs 0 recoil 3 0
+entry farLimbs 0 recoil 3 0 legs=2
+entry farLimbs 1 recoil 3 0
+entry farLimbs 2 recoil 3 0
+entry farLimbs 3 recoil 3 -1
+entry nearLimbs 0 recoil 0 0
+entry nearLimbs 0 recoil 0 0 legs=2
+entry nearLimbs 1 recoil 0 0
+entry nearLimbs 2 recoil 0 0
+entry nearLimbs 3 recoil 0 -1
+
+pose faint
+entry nearWings 0 down 0 0
+entry torso 0 down 0 17
+entry head 0 stilt-faint 1 2
+entry headFeature 0 folded 0 0
+entry tail 0 stilt-relaxed -1 -2
+entry eyes 1 far 0 0
+entry eyes 0 proof-lid 0 0 eyes=1
+entry eyes 0 lid-near 0 1 eyes=2
+entry eyes 1 lid-far 0 1 eyes=2
+entry eyes 0 proof-crease 0 0 eyes=4
+entry eyes 1 proof-crease 0 0 eyes=4
+entry eyes 2 proof-lid 0 0 eyes=4
+entry eyes 3 proof-crease 0 0 eyes=4
+entry eyes 0 proof-crease 0 0 eyes=6
+entry eyes 1 proof-crease 0 0 eyes=6
+entry eyes 2 proof-crease 0 0 eyes=6
+entry eyes 3 proof-lid 0 0 eyes=6
+entry eyes 4 proof-crease 0 0 eyes=6
+entry eyes 5 proof-crease 0 0 eyes=6
+entry eyes 0 proof-crease 0 0 eyes=8
+entry eyes 1 proof-crease 0 0 eyes=8
+entry eyes 2 proof-crease 0 0 eyes=8
+entry eyes 3 proof-crease 0 0 eyes=8
+entry eyes 4 proof-lid 0 0 eyes=8
+entry eyes 5 proof-crease 0 0 eyes=8
+entry eyes 6 proof-crease 0 0 eyes=8
+entry eyes 7 proof-crease 0 0 eyes=8
+entry back 0 down 0 0
+entry farLimbs 0 down 3 0
+entry farLimbs 0 down 3 0 legs=2
+entry farLimbs 1 down 3 0
+entry farLimbs 2 down 3 0
+entry farLimbs 3 down 3 0
+entry nearLimbs 0 down 0 0
+entry nearLimbs 0 down 0 0 legs=2
+entry nearLimbs 1 down 0 0
+entry nearLimbs 2 down 0 0
+entry nearLimbs 3 down 0 0
+entry farLimbs 1 down 5 0 legs=8
+
+scaffold quadruped/tusked/medium origin=46,39
+
+pose rest
+entry nearWings 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 tusked-settled 0 0
+entry tail 0 tusked-settled 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 tusked-near-normal 0 0 eyes=2
+entry eyes 1 tusked-far-normal 0 -2 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry headFeature 0 tusked-rest -1 1
+entry back 0 rest 0 0
+entry farLimbs 0 rest 5 0
+entry farLimbs 0 rest 5 0 legs=2
+entry farLimbs 1 rest 5 0
+entry farLimbs 2 rest 5 0
+entry farLimbs 3 rest 5 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 3 rest 0 0
+entry farLimbs 3 rest 4 0 legs=8
+
+pose approach
+entry headFeature 1 stride 0 0
+entry nearWings 0 stride 0 0
+entry torso 0 stride 1 1
+entry head 0 tusked-rest 1 0
+entry tail 0 tusked-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 tusked-near-normal 0 0 eyes=2
+entry eyes 1 tusked-far-normal 0 -2 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry headFeature 0 tusked-rest -1 1
+entry back 0 stride 0 0
+entry farLimbs 0 stride 5 0
+entry farLimbs 0 stride 5 -1 legs=2
+entry farLimbs 1 stride 5 0
+entry farLimbs 2 stride 5 0
+entry farLimbs 3 stride 5 0
+entry nearLimbs 0 stride 0 0
+entry nearLimbs 0 stride 0 -1 legs=2
+entry nearLimbs 1 stride 0 0
+entry nearLimbs 2 stride 0 0
+entry nearLimbs 3 stride 0 0
+entry farLimbs 2 stride 4 0 legs=6
+entry farLimbs 2 stride 4 0 legs=8
+
+pose windup
+entry headFeature 1 crouch 0 0
+entry nearWings 0 crouch 0 0
+entry torso 0 crouch -2 2
+entry head 0 tusked-lowered -2 0
+entry tail 0 tusked-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 tusked-near-lower 0 0 eyes=2
+entry eyes 1 tusked-far-lower 0 -2 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry headFeature 0 tusked-rest -1 1
+entry back 0 crouch 0 0
+entry farLimbs 0 crouch 5 0
+entry farLimbs 0 crouch 5 -1 legs=2
+entry farLimbs 1 crouch 5 0
+entry farLimbs 2 crouch 5 0
+entry farLimbs 3 crouch 5 1
+entry nearLimbs 0 crouch 0 0
+entry nearLimbs 0 crouch 0 -1 legs=2
+entry nearLimbs 1 crouch 0 0
+entry nearLimbs 2 crouch 0 0
+entry nearLimbs 3 crouch 0 1
+entry farLimbs 3 crouch 3 1 legs=8
+
+pose strike contact=89,39
+entry headFeature 1 lunge 0 0
+entry nearWings 0 lunge 0 0
+entry torso 0 lunge 2 0
+entry head 0 tusked-open 2 2
+entry tail 0 tusked-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 tusked-near-lower 0 0 eyes=2
+entry eyes 1 tusked-far-lower 0 -2 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry headFeature 0 tusked-rest -1 1
+entry back 0 lunge 0 0
+entry farLimbs 0 lunge 6 0
+entry farLimbs 1 lunge 0 0
+entry nearLimbs 0 lunge 0 0
+entry nearLimbs 1 lunge 0 0
+entry farLimbs 1 lunge -3 0 legs=6
+entry farLimbs 2 lunge 2 -1
+entry nearLimbs 2 lunge 0 -1
+entry farLimbs 1 lunge -3 0 legs=8
+entry farLimbs 2 lunge 3 -1 legs=8
+entry farLimbs 3 lunge -1 1
+entry nearLimbs 2 lunge 4 -1 legs=8
+entry nearLimbs 3 lunge 0 1
+entry farLimbs 0 lunge 4 -1 legs=2
+entry nearLimbs 0 lunge 0 -1 legs=2
+
+pose recover
+entry headFeature 1 brake 0 0
+entry nearWings 0 brake 0 0
+entry torso 0 brake 1 0
+entry head 0 tusked-rest 1 0
+entry tail 0 tusked-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 tusked-near-normal 0 0 eyes=2
+entry eyes 1 tusked-far-normal 0 -2 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry headFeature 0 tusked-rest -1 1
+entry back 0 brake 0 0
+entry farLimbs 0 brake 5 0
+entry farLimbs 0 brake 5 0 legs=2
+entry farLimbs 1 brake 5 0
+entry farLimbs 2 brake 5 0
+entry farLimbs 3 brake 5 0
+entry nearLimbs 0 brake 0 0
+entry nearLimbs 0 brake 0 0 legs=2
+entry nearLimbs 1 brake 0 0
+entry nearLimbs 2 brake 0 0
+entry nearLimbs 3 brake 0 0
+entry farLimbs 3 brake 4 0 legs=8
+
+pose hit
+entry headFeature 1 recoil 0 0
+entry nearWings 0 recoil 0 0
+entry torso 0 recoil -2 -1
+entry head 0 tusked-rest -2 -1
+entry tail 0 tusked-rest 0 1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 tusked-near-lower 0 0 eyes=2
+entry eyes 1 tusked-far-lower 0 -2 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry headFeature 0 tusked-rest -1 1
+entry back 0 recoil 0 0
+entry farLimbs 0 recoil 5 0
+entry farLimbs 0 recoil 5 0 legs=2
+entry farLimbs 1 recoil 5 0
+entry farLimbs 2 recoil 5 0
+entry farLimbs 3 recoil 5 -1
+entry nearLimbs 0 recoil 0 0
+entry nearLimbs 0 recoil 0 0 legs=2
+entry nearLimbs 1 recoil 0 0
+entry nearLimbs 2 recoil 0 0
+entry nearLimbs 3 recoil 0 -1
+entry farLimbs 3 recoil 7 -1 legs=8
+
+pose faint
+entry nearWings 0 down 0 0
+entry torso 0 down 0 6
+entry head 0 tusked-faint 1 2
+entry headFeature 1 folded 0 0
+entry tail 0 tusked-relaxed -1 -2
+entry eyes 1 far 0 0
+entry eyes 0 proof-lid 0 0 eyes=1
+entry eyes 0 lid-near 0 1 eyes=2
+entry eyes 1 lid-far 0 -1 eyes=2
+entry eyes 0 proof-crease 0 0 eyes=4
+entry eyes 1 proof-crease 0 0 eyes=4
+entry eyes 2 proof-lid 0 0 eyes=4
+entry eyes 3 proof-crease 0 0 eyes=4
+entry eyes 0 proof-crease 0 0 eyes=6
+entry eyes 1 proof-crease 0 0 eyes=6
+entry eyes 2 proof-crease 0 0 eyes=6
+entry eyes 3 proof-lid 0 0 eyes=6
+entry eyes 4 proof-crease 0 0 eyes=6
+entry eyes 5 proof-crease 0 0 eyes=6
+entry eyes 0 proof-crease 0 0 eyes=8
+entry eyes 1 proof-crease 0 0 eyes=8
+entry eyes 2 proof-crease 0 0 eyes=8
+entry eyes 3 proof-crease 0 0 eyes=8
+entry eyes 4 proof-lid 0 0 eyes=8
+entry eyes 5 proof-crease 0 0 eyes=8
+entry eyes 6 proof-crease 0 0 eyes=8
+entry eyes 7 proof-crease 0 0 eyes=8
+entry headFeature 0 tusked-rest -1 1
+entry back 0 down 0 0
+entry farLimbs 0 down 5 0
+entry farLimbs 0 down 5 0 legs=2
+entry farLimbs 1 down 5 0
+entry farLimbs 2 down 5 0
+entry farLimbs 3 down 5 1
+entry nearLimbs 0 down 0 0
+entry nearLimbs 0 down 0 0 legs=2
+entry nearLimbs 1 down 0 0
+entry nearLimbs 2 down 0 0
+entry nearLimbs 3 down 0 1
+entry farLimbs 3 down 3 1 legs=8
+entry farLimbs 1 down 5 -1 legs=8
+entry farLimbs 2 down 8 0 legs=8
+
+scaffold quadruped/horned/medium origin=46,38
+
+pose rest
+entry nearWings 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 horned-settled 0 -3
+entry tail 0 horned-settled 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 horned-near-normal 0 0 eyes=2
+entry eyes 1 horned-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry headFeature 0 horned-swept 0 0
+entry back 0 rest 0 0
+entry farLimbs 0 rest 4 0
+entry farLimbs 0 rest 4 0 legs=2
+entry farLimbs 1 rest 4 0
+entry farLimbs 2 rest 4 0
+entry farLimbs 3 rest 4 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 3 rest 0 0
+
+pose approach
+entry nearWings 0 stride 0 0
+entry torso 0 stride 1 1
+entry head 0 horned-rest 1 -3
+entry tail 0 horned-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 horned-near-normal 0 0 eyes=2
+entry eyes 1 horned-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry headFeature 0 horned-swept 0 0
+entry back 0 stride 0 0
+entry farLimbs 0 stride 4 0
+entry farLimbs 0 stride 4 1 legs=2
+entry farLimbs 1 stride 4 0
+entry farLimbs 2 stride 4 0
+entry farLimbs 3 stride 4 0
+entry nearLimbs 0 stride 0 0
+entry nearLimbs 0 stride 0 1 legs=2
+entry nearLimbs 1 stride 0 0
+entry nearLimbs 2 stride 0 0
+entry nearLimbs 3 stride 0 0
+
+pose windup
+entry nearWings 0 crouch 0 0
+entry torso 0 crouch -2 2
+entry head 0 horned-lowered -2 -1
+entry tail 0 horned-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 horned-near-lower 0 0 eyes=2
+entry eyes 1 horned-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry headFeature 0 horned-swept 0 0
+entry back 0 crouch 0 0
+entry farLimbs 0 crouch 4 0
+entry farLimbs 0 crouch 4 0 legs=2
+entry farLimbs 1 crouch 4 0
+entry farLimbs 2 crouch 4 0
+entry farLimbs 3 crouch 4 0
+entry nearLimbs 0 crouch 0 0
+entry nearLimbs 0 crouch 0 0 legs=2
+entry nearLimbs 1 crouch 0 0
+entry nearLimbs 2 crouch 0 0
+entry nearLimbs 3 crouch 0 0
+
+pose strike contact=85,33
+entry nearWings 0 lunge 0 0
+entry torso 0 lunge 2 0
+entry head 0 horned-open 2 1
+entry tail 0 horned-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 horned-near-lower 0 0 eyes=2
+entry eyes 1 horned-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry headFeature 0 horned-swept 0 0
+entry back 0 lunge 0 0
+entry farLimbs 0 lunge 1 0
+entry farLimbs 1 lunge 0 0
+entry nearLimbs 0 lunge 0 0
+entry nearLimbs 1 lunge 0 0
+entry farLimbs 1 lunge -2 0 legs=6
+entry farLimbs 2 lunge 2 -1
+entry nearLimbs 2 lunge 0 -1
+entry farLimbs 1 lunge -2 0 legs=8
+entry farLimbs 2 lunge 4 -1 legs=8
+entry farLimbs 3 lunge 0 0
+entry nearLimbs 2 lunge 5 -1 legs=8
+entry nearLimbs 3 lunge 1 0
+entry farLimbs 0 lunge 4 -1 legs=2
+entry nearLimbs 0 lunge 0 -1 legs=2
+
+pose recover
+entry nearWings 0 brake 0 0
+entry torso 0 brake 1 0
+entry head 0 horned-rest 1 -3
+entry tail 0 horned-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 horned-near-normal 0 0 eyes=2
+entry eyes 1 horned-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry headFeature 0 horned-swept 0 0
+entry back 0 brake 0 0
+entry farLimbs 0 brake 4 0
+entry farLimbs 0 brake 4 0 legs=2
+entry farLimbs 1 brake 4 0
+entry farLimbs 2 brake 4 1
+entry farLimbs 3 brake 4 0
+entry nearLimbs 0 brake 0 0
+entry nearLimbs 0 brake 0 0 legs=2
+entry nearLimbs 1 brake 0 0
+entry nearLimbs 2 brake 0 1
+entry nearLimbs 3 brake 0 0
+entry farLimbs 2 brake 3 1 legs=6
+entry farLimbs 2 brake 3 1 legs=8
+
+pose hit
+entry nearWings 0 recoil 0 0
+entry torso 0 recoil -2 -1
+entry head 0 horned-rest -2 -4
+entry tail 0 horned-rest 0 1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 horned-near-lower 0 0 eyes=2
+entry eyes 1 horned-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry headFeature 0 horned-rest 0 0
+entry back 0 recoil 0 0
+entry farLimbs 0 recoil 4 0
+entry farLimbs 0 recoil 4 0 legs=2
+entry farLimbs 1 recoil 4 0
+entry farLimbs 2 recoil 4 1
+entry farLimbs 3 recoil 4 0
+entry nearLimbs 0 recoil 0 0
+entry nearLimbs 0 recoil 0 0 legs=2
+entry nearLimbs 1 recoil 0 0
+entry nearLimbs 2 recoil 0 1
+entry nearLimbs 3 recoil 0 0
+entry farLimbs 3 recoil 2 0 legs=8
+entry farLimbs 1 recoil 5 0 legs=8
+
+pose faint
+entry nearWings 0 down 0 0
+entry torso 0 down 0 7
+entry head 0 horned-faint 1 0
+entry tail 0 horned-relaxed -1 -2
+entry eyes 1 far 0 0
+entry eyes 0 proof-lid 0 0 eyes=1
+entry eyes 0 lid-near 0 1 eyes=2
+entry eyes 1 lid-far 0 1 eyes=2
+entry eyes 0 proof-crease 0 0 eyes=4
+entry eyes 1 proof-crease 0 0 eyes=4
+entry eyes 2 proof-lid 0 0 eyes=4
+entry eyes 3 proof-crease 0 0 eyes=4
+entry eyes 0 proof-crease 0 0 eyes=6
+entry eyes 1 proof-crease 0 0 eyes=6
+entry eyes 2 proof-crease 0 0 eyes=6
+entry eyes 3 proof-lid 0 0 eyes=6
+entry eyes 4 proof-crease 0 0 eyes=6
+entry eyes 5 proof-crease 0 0 eyes=6
+entry eyes 0 proof-crease 0 0 eyes=8
+entry eyes 1 proof-crease 0 0 eyes=8
+entry eyes 2 proof-crease 0 0 eyes=8
+entry eyes 3 proof-crease 0 0 eyes=8
+entry eyes 4 proof-lid 0 0 eyes=8
+entry eyes 5 proof-crease 0 0 eyes=8
+entry eyes 6 proof-crease 0 0 eyes=8
+entry eyes 7 proof-crease 0 0 eyes=8
+entry headFeature 0 horned-folded 0 0
+entry back 0 down 0 0
+entry farLimbs 0 down 4 0
+entry farLimbs 0 down 4 0 legs=2
+entry farLimbs 1 down 4 0
+entry farLimbs 2 down 4 0
+entry farLimbs 3 down 4 0
+entry nearLimbs 0 down 0 0
+entry nearLimbs 0 down 0 0 legs=2
+entry nearLimbs 1 down 0 0
+entry nearLimbs 2 down 0 0
+entry nearLimbs 3 down 0 0
+entry farLimbs 3 down 3 0 legs=8
+entry farLimbs 1 down 4 -1 legs=8
+
+scaffold quadruped/squat/medium origin=46,42
+
+pose rest
+entry nearWings 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 squat-settled 0 0
+entry tail 0 squat-settled 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 squat-near-normal 0 0 eyes=2
+entry eyes 1 squat-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry back 0 rest 0 0
+entry farLimbs 0 rest 6 0
+entry farLimbs 0 rest 6 0 legs=2
+entry farLimbs 1 rest 6 0
+entry farLimbs 2 rest 6 0
+entry farLimbs 3 rest 6 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 3 rest 0 0
+entry farLimbs 3 rest 3 0 legs=8
+entry farLimbs 1 rest 5 0 legs=8
+
+pose approach
+entry nearWings 0 stride 0 0
+entry torso 0 stride 1 1
+entry head 0 squat-rest 1 0
+entry tail 0 squat-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 squat-near-normal 0 0 eyes=2
+entry eyes 1 squat-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry back 0 stride 0 0
+entry farLimbs 0 stride 6 0
+entry farLimbs 0 stride 6 0 legs=2
+entry farLimbs 1 stride 6 0
+entry farLimbs 2 stride 6 -1
+entry farLimbs 3 stride 6 0
+entry nearLimbs 0 stride 0 0
+entry nearLimbs 0 stride 0 0 legs=2
+entry nearLimbs 1 stride 0 0
+entry nearLimbs 2 stride 0 -1
+entry nearLimbs 3 stride 0 0
+entry farLimbs 2 stride 10 -1 legs=6
+entry farLimbs 2 stride 10 -1 legs=8
+entry farLimbs 1 stride 4 0 legs=8
+
+pose windup
+entry nearWings 0 crouch 0 0
+entry torso 0 crouch -2 2
+entry head 0 squat-lowered -2 -1
+entry tail 0 squat-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 squat-near-lower 0 0 eyes=2
+entry eyes 1 squat-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry back 0 crouch 0 0
+entry farLimbs 0 crouch 6 0
+entry farLimbs 0 crouch 6 -1 legs=2
+entry farLimbs 1 crouch 6 0
+entry farLimbs 2 crouch 6 0
+entry farLimbs 3 crouch 6 0
+entry nearLimbs 0 crouch 0 0
+entry nearLimbs 0 crouch 0 -1 legs=2
+entry nearLimbs 1 crouch 0 0
+entry nearLimbs 2 crouch 0 0
+entry nearLimbs 3 crouch 0 0
+entry farLimbs 3 crouch 3 0 legs=8
+entry farLimbs 1 crouch 4 0 legs=8
+
+pose strike contact=87,40
+entry nearWings 0 lunge 0 0
+entry torso 0 lunge 2 0
+entry head 0 squat-open 2 1
+entry tail 0 squat-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 squat-near-lower 0 0 eyes=2
+entry eyes 1 squat-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry back 0 lunge 0 0
+entry farLimbs 0 lunge 6 0
+entry farLimbs 1 lunge -1 0
+entry nearLimbs 0 lunge 0 0
+entry nearLimbs 1 lunge 0 0
+entry farLimbs 1 lunge 0 0 legs=6
+entry farLimbs 2 lunge 2 -1
+entry nearLimbs 2 lunge 0 -1
+entry farLimbs 1 lunge 0 0 legs=8
+entry farLimbs 2 lunge 4 -1 legs=8
+entry farLimbs 3 lunge 1 0
+entry nearLimbs 2 lunge 5 -1 legs=8
+entry nearLimbs 3 lunge 2 0
+entry farLimbs 0 lunge 4 -1 legs=2
+entry nearLimbs 0 lunge 0 -1 legs=2
+
+pose recover
+entry nearWings 0 brake 0 0
+entry torso 0 brake 1 0
+entry head 0 squat-rest 1 0
+entry tail 0 squat-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 squat-near-normal 0 0 eyes=2
+entry eyes 1 squat-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry back 0 brake 0 0
+entry farLimbs 0 brake 6 0
+entry farLimbs 0 brake 6 0 legs=2
+entry farLimbs 1 brake 6 0
+entry farLimbs 2 brake 6 1
+entry farLimbs 3 brake 6 0
+entry nearLimbs 0 brake 0 0
+entry nearLimbs 0 brake 0 0 legs=2
+entry nearLimbs 1 brake 0 0
+entry nearLimbs 2 brake 0 1
+entry nearLimbs 3 brake 0 0
+entry farLimbs 2 brake 7 1 legs=6
+entry farLimbs 3 brake 3 0 legs=8
+entry farLimbs 2 brake 7 1 legs=8
+entry farLimbs 1 brake 3 0 legs=8
+
+pose hit
+entry nearWings 0 recoil 0 0
+entry torso 0 recoil -2 -1
+entry head 0 squat-rest -2 -1
+entry tail 0 squat-rest 0 1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 squat-near-lower 0 0 eyes=2
+entry eyes 1 squat-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry back 0 recoil 0 0
+entry farLimbs 0 recoil 6 0
+entry farLimbs 0 recoil 6 1 legs=2
+entry farLimbs 1 recoil 6 0
+entry farLimbs 2 recoil 6 0
+entry farLimbs 3 recoil 6 0
+entry nearLimbs 0 recoil 0 0
+entry nearLimbs 0 recoil 0 1 legs=2
+entry nearLimbs 1 recoil 0 0
+entry nearLimbs 2 recoil 0 0
+entry nearLimbs 3 recoil 0 0
+entry farLimbs 3 recoil 1 0 legs=8
+entry farLimbs 1 recoil 7 0 legs=8
+
+pose faint
+entry nearWings 0 down 0 0
+entry torso 0 down 0 4
+entry head 0 squat-faint 1 2
+entry headFeature 0 folded 0 0
+entry tail 0 squat-relaxed -1 -2
+entry eyes 1 far 0 0
+entry eyes 0 proof-lid 0 0 eyes=1
+entry eyes 0 lid-near 0 1 eyes=2
+entry eyes 1 lid-far 0 1 eyes=2
+entry eyes 0 proof-crease 0 0 eyes=4
+entry eyes 1 proof-crease 0 0 eyes=4
+entry eyes 2 proof-lid 0 0 eyes=4
+entry eyes 3 proof-crease 0 0 eyes=4
+entry eyes 0 proof-crease 0 0 eyes=6
+entry eyes 1 proof-crease 0 0 eyes=6
+entry eyes 2 proof-crease 0 0 eyes=6
+entry eyes 3 proof-lid 0 0 eyes=6
+entry eyes 4 proof-crease 0 0 eyes=6
+entry eyes 5 proof-crease 0 0 eyes=6
+entry eyes 0 proof-crease 0 0 eyes=8
+entry eyes 1 proof-crease 0 0 eyes=8
+entry eyes 2 proof-crease 0 0 eyes=8
+entry eyes 3 proof-crease 0 0 eyes=8
+entry eyes 4 proof-lid 0 0 eyes=8
+entry eyes 5 proof-crease 0 0 eyes=8
+entry eyes 6 proof-crease 0 0 eyes=8
+entry eyes 7 proof-crease 0 0 eyes=8
+entry back 0 down 0 0
+entry farLimbs 0 down 6 0
+entry farLimbs 0 down 6 -1 legs=2
+entry farLimbs 1 down 6 0
+entry farLimbs 2 down 6 0
+entry farLimbs 3 down 6 0
+entry nearLimbs 0 down 0 0
+entry nearLimbs 0 down 0 -1 legs=2
+entry nearLimbs 1 down 0 0
+entry nearLimbs 2 down 0 0
+entry nearLimbs 3 down 0 0
+entry farLimbs 3 down 3 0 legs=8
+entry farLimbs 1 down 4 0 legs=8
+entry farLimbs 2 down 7 0 legs=6
+entry farLimbs 2 down 7 0 legs=8
+
+scaffold quadruped/crystalline/medium origin=46,40
+
+pose rest
+entry back 0 rest 0 0
+entry nearWings 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 crystalline-settled 0 0
+entry tail 0 crystalline-settled 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 crystalline-near-normal 0 0 eyes=2
+entry eyes 1 crystalline-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 rest 0 -2 legs=3
+entry torso 0 rest 0 -1 legs=6
+entry torso 0 rest 0 -1 legs=8
+entry bodyFeature 0 rest 0 0
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-three 0 0 legs=3
+entry farLimbs 0 rest-six 0 0 legs=6
+entry farLimbs 0 rest-six 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-six 0 0 legs=6
+entry farLimbs 1 rest-six 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-six 0 0 legs=6
+entry farLimbs 2 rest-six 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-six 0 0 legs=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-three 0 0 legs=3
+entry nearLimbs 0 rest-six 0 0 legs=6
+entry nearLimbs 0 rest-six 0 0 legs=8
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 1 rest-three 0 0 legs=3
+entry nearLimbs 1 rest-six 0 0 legs=6
+entry nearLimbs 1 rest-six 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-six 0 0 legs=6
+entry nearLimbs 2 rest-six 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-six 0 0 legs=8
+
+pose approach
+entry back 0 stride 0 0
+entry nearWings 0 stride 0 0
+entry torso 0 stride 1 1
+entry head 0 crystalline-rest 1 0
+entry tail 0 crystalline-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 crystalline-near-normal 0 0 eyes=2
+entry eyes 1 crystalline-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 stride 1 -1 legs=3
+entry torso 0 stride 1 0 legs=6
+entry torso 0 stride 1 0 legs=8
+entry bodyFeature 0 stride 0 0
+entry farLimbs 0 stride 0 0
+entry farLimbs 0 stride 0 0 legs=2
+entry farLimbs 0 stride-three 0 0 legs=3
+entry farLimbs 0 stride-six 0 0 legs=6
+entry farLimbs 0 stride-six 0 0 legs=8
+entry farLimbs 1 stride 0 0
+entry farLimbs 1 stride-six 0 0 legs=6
+entry farLimbs 1 stride-six 3 0 legs=8
+entry farLimbs 2 stride 0 0
+entry farLimbs 2 stride-six 0 0 legs=6
+entry farLimbs 2 stride-six 0 0 legs=8
+entry farLimbs 3 stride 0 0
+entry farLimbs 3 stride-six 0 0 legs=8
+entry nearLimbs 0 stride 0 0
+entry nearLimbs 0 stride 0 0 legs=2
+entry nearLimbs 0 stride-three 0 0 legs=3
+entry nearLimbs 0 stride-six 0 0 legs=6
+entry nearLimbs 0 stride-six 0 0 legs=8
+entry nearLimbs 1 stride 0 0
+entry nearLimbs 1 stride-three 0 0 legs=3
+entry nearLimbs 1 stride-six 0 0 legs=6
+entry nearLimbs 1 stride-six 0 0 legs=8
+entry nearLimbs 2 stride 0 0
+entry nearLimbs 2 stride-six 0 0 legs=6
+entry nearLimbs 2 stride-six 0 0 legs=8
+entry nearLimbs 3 stride 0 0
+entry nearLimbs 3 stride-six 0 0 legs=8
+
+pose windup
+entry back 0 crouch 0 0
+entry nearWings 0 crouch 0 0
+entry torso 0 crouch -2 2
+entry head 0 crystalline-lowered -2 -1
+entry tail 0 crystalline-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 crystalline-near-lower 0 0 eyes=2
+entry eyes 1 crystalline-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 crouch -2 0 legs=3
+entry torso 0 crouch -2 1 legs=6
+entry torso 0 crouch -2 1 legs=8
+entry bodyFeature 0 crouch 0 0
+entry farLimbs 0 crouch 0 0
+entry farLimbs 0 crouch 0 0 legs=2
+entry farLimbs 0 crouch-three 0 0 legs=3
+entry farLimbs 0 crouch-six 0 0 legs=6
+entry farLimbs 0 crouch-six 0 0 legs=8
+entry farLimbs 1 crouch 0 0
+entry farLimbs 1 crouch-six 0 0 legs=6
+entry farLimbs 1 crouch-six -4 0 legs=8
+entry farLimbs 2 crouch 0 0
+entry farLimbs 2 crouch-six 0 0 legs=6
+entry farLimbs 2 crouch-six 0 0 legs=8
+entry farLimbs 3 crouch 0 0
+entry farLimbs 3 crouch-six 0 0 legs=8
+entry nearLimbs 0 crouch 0 0
+entry nearLimbs 0 crouch 0 0 legs=2
+entry nearLimbs 0 crouch-three 0 0 legs=3
+entry nearLimbs 0 crouch-six 0 0 legs=6
+entry nearLimbs 0 crouch-six 0 0 legs=8
+entry nearLimbs 1 crouch 0 0
+entry nearLimbs 1 crouch-three 0 0 legs=3
+entry nearLimbs 1 crouch-six 0 0 legs=6
+entry nearLimbs 1 crouch-six 0 0 legs=8
+entry nearLimbs 2 crouch 0 0
+entry nearLimbs 2 crouch-six 0 0 legs=6
+entry nearLimbs 2 crouch-six 0 0 legs=8
+entry nearLimbs 3 crouch 0 0
+entry nearLimbs 3 crouch-six 0 0 legs=8
+
+pose strike contact=86,38
+entry back 0 lunge 0 0
+entry nearWings 0 lunge 0 0
+entry torso 0 lunge 2 0
+entry head 0 crystalline-open 1 1
+entry tail 0 crystalline-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 crystalline-near-lower 0 0 eyes=2
+entry eyes 1 crystalline-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 lunge 2 -2 legs=3
+entry torso 0 lunge 2 -1 legs=6
+entry torso 0 lunge 2 -1 legs=8
+entry bodyFeature 0 lunge 0 0
+entry farLimbs 0 lunge 0 0
+entry farLimbs 0 lunge 0 0 legs=2
+entry farLimbs 0 lunge-three 0 0 legs=3
+entry farLimbs 0 lunge-six 0 0 legs=6
+entry farLimbs 0 lunge-six 0 0 legs=8
+entry farLimbs 1 lunge 0 0
+entry farLimbs 1 lunge-six 0 0 legs=6
+entry farLimbs 1 lunge-six 0 0 legs=8
+entry farLimbs 2 lunge 0 0
+entry farLimbs 2 lunge-six 0 0 legs=6
+entry farLimbs 2 lunge-six 0 0 legs=8
+entry farLimbs 3 lunge 0 0
+entry farLimbs 3 lunge-six 0 0 legs=8
+entry nearLimbs 0 lunge 0 0
+entry nearLimbs 0 lunge 0 0 legs=2
+entry nearLimbs 0 lunge-three 0 0 legs=3
+entry nearLimbs 0 lunge-six 0 0 legs=6
+entry nearLimbs 0 lunge-six 0 0 legs=8
+entry nearLimbs 1 lunge 0 0
+entry nearLimbs 1 lunge-three 0 0 legs=3
+entry nearLimbs 1 lunge-six 0 0 legs=6
+entry nearLimbs 1 lunge-six 0 0 legs=8
+entry nearLimbs 2 lunge 0 0
+entry nearLimbs 2 lunge-six 0 0 legs=6
+entry nearLimbs 2 lunge-six 0 0 legs=8
+entry nearLimbs 3 lunge 0 0
+entry nearLimbs 3 lunge-six 0 0 legs=8
+
+pose recover
+entry back 0 brake 0 0
+entry nearWings 0 brake 0 0
+entry torso 0 brake 1 0
+entry head 0 crystalline-rest 1 0
+entry tail 0 crystalline-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 crystalline-near-normal 0 0 eyes=2
+entry eyes 1 crystalline-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 brake 1 -2 legs=3
+entry torso 0 brake 1 -1 legs=6
+entry torso 0 brake 1 -1 legs=8
+entry bodyFeature 0 brake 0 0
+entry farLimbs 0 brake 0 0
+entry farLimbs 0 brake 0 0 legs=2
+entry farLimbs 0 brake-three 0 0 legs=3
+entry farLimbs 0 brake-six 0 0 legs=6
+entry farLimbs 0 brake-six 0 0 legs=8
+entry farLimbs 1 brake 0 0
+entry farLimbs 1 brake-six 0 0 legs=6
+entry farLimbs 1 brake-six -3 0 legs=8
+entry farLimbs 2 brake 0 0
+entry farLimbs 2 brake-six 0 0 legs=6
+entry farLimbs 2 brake-six 0 0 legs=8
+entry farLimbs 3 brake 0 0
+entry farLimbs 3 brake-six 0 0 legs=8
+entry nearLimbs 0 brake 0 0
+entry nearLimbs 0 brake 0 0 legs=2
+entry nearLimbs 0 brake-three 0 0 legs=3
+entry nearLimbs 0 brake-six 0 0 legs=6
+entry nearLimbs 0 brake-six 0 0 legs=8
+entry nearLimbs 1 brake 0 0
+entry nearLimbs 1 brake-three 0 0 legs=3
+entry nearLimbs 1 brake-six 0 0 legs=6
+entry nearLimbs 1 brake-six 0 0 legs=8
+entry nearLimbs 2 brake 0 0
+entry nearLimbs 2 brake-six 0 0 legs=6
+entry nearLimbs 2 brake-six 0 0 legs=8
+entry nearLimbs 3 brake 0 0
+entry nearLimbs 3 brake-six 0 0 legs=8
+
+pose hit
+entry back 0 recoil 0 0
+entry nearWings 0 recoil 0 0
+entry torso 0 recoil -2 0
+entry head 0 crystalline-rest -2 -1
+entry tail 0 crystalline-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 crystalline-near-lower 0 0 eyes=2
+entry eyes 1 crystalline-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 recoil -2 -2 legs=3
+entry torso 0 recoil -2 -1 legs=6
+entry torso 0 recoil -2 -1 legs=8
+entry bodyFeature 0 recoil 0 0
+entry farLimbs 0 recoil 0 0
+entry farLimbs 0 recoil 0 0 legs=2
+entry farLimbs 0 recoil-three 0 0 legs=3
+entry farLimbs 0 recoil-six 0 0 legs=6
+entry farLimbs 0 recoil-six 0 0 legs=8
+entry farLimbs 1 recoil 0 0
+entry farLimbs 1 recoil-six 0 0 legs=6
+entry farLimbs 1 recoil-six -2 0 legs=8
+entry farLimbs 2 recoil 0 0
+entry farLimbs 2 recoil-six 0 0 legs=6
+entry farLimbs 2 recoil-six 0 0 legs=8
+entry farLimbs 3 recoil 0 0
+entry farLimbs 3 recoil-six 0 0 legs=8
+entry nearLimbs 0 recoil 0 0
+entry nearLimbs 0 recoil 0 0 legs=2
+entry nearLimbs 0 recoil-three 0 0 legs=3
+entry nearLimbs 0 recoil-six 0 0 legs=6
+entry nearLimbs 0 recoil-six 0 0 legs=8
+entry nearLimbs 1 recoil 0 0
+entry nearLimbs 1 recoil-three 0 0 legs=3
+entry nearLimbs 1 recoil-six 0 0 legs=6
+entry nearLimbs 1 recoil-six 0 0 legs=8
+entry nearLimbs 2 recoil 0 0
+entry nearLimbs 2 recoil-six 0 0 legs=6
+entry nearLimbs 2 recoil-six 0 0 legs=8
+entry nearLimbs 3 recoil 0 0
+entry nearLimbs 3 recoil-six 0 0 legs=8
+
+pose faint
+entry back 0 down 0 0
+entry nearWings 0 down 0 0
+entry torso 0 down 0 7
+entry head 0 crystalline-faint 1 2
+entry headFeature 0 folded 0 0
+entry tail 0 crystalline-relaxed 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-lid 0 0 eyes=1
+entry eyes 0 lid-near 0 1 eyes=2
+entry eyes 1 lid-far 0 1 eyes=2
+entry eyes 0 proof-crease 0 0 eyes=4
+entry eyes 1 proof-crease 0 0 eyes=4
+entry eyes 2 proof-lid 0 0 eyes=4
+entry eyes 3 proof-crease 0 0 eyes=4
+entry eyes 0 proof-crease 0 0 eyes=6
+entry eyes 1 proof-crease 0 0 eyes=6
+entry eyes 2 proof-crease 0 0 eyes=6
+entry eyes 3 proof-lid 0 0 eyes=6
+entry eyes 4 proof-crease 0 0 eyes=6
+entry eyes 5 proof-crease 0 0 eyes=6
+entry eyes 0 proof-crease 0 0 eyes=8
+entry eyes 1 proof-crease 0 0 eyes=8
+entry eyes 2 proof-crease 0 0 eyes=8
+entry eyes 3 proof-crease 0 0 eyes=8
+entry eyes 4 proof-lid 0 0 eyes=8
+entry eyes 5 proof-crease 0 0 eyes=8
+entry eyes 6 proof-crease 0 0 eyes=8
+entry eyes 7 proof-crease 0 0 eyes=8
+entry torso 0 down 0 5 legs=3
+entry torso 0 down 0 6 legs=6
+entry torso 0 down 0 6 legs=8
+entry bodyFeature 0 down 0 0
+entry farLimbs 0 down 0 0
+entry farLimbs 0 down 0 0 legs=2
+entry farLimbs 0 down-three 0 0 legs=3
+entry farLimbs 0 down-six 0 0 legs=6
+entry farLimbs 0 down-six 0 0 legs=8
+entry farLimbs 1 down 0 0
+entry farLimbs 1 down-six 0 0 legs=6
+entry farLimbs 1 down-six 0 0 legs=8
+entry farLimbs 2 down 0 0
+entry farLimbs 2 down-six 0 0 legs=6
+entry farLimbs 2 down-six 0 0 legs=8
+entry farLimbs 3 down 0 0
+entry farLimbs 3 down-six 0 0 legs=8
+entry nearLimbs 0 down 0 0
+entry nearLimbs 0 down 0 0 legs=2
+entry nearLimbs 0 down-three 0 0 legs=3
+entry nearLimbs 0 down-six 0 0 legs=6
+entry nearLimbs 0 down-six 0 0 legs=8
+entry nearLimbs 1 down 0 0
+entry nearLimbs 1 down-three 0 0 legs=3
+entry nearLimbs 1 down-six 0 0 legs=6
+entry nearLimbs 1 down-six 0 0 legs=8
+entry nearLimbs 2 down 0 0
+entry nearLimbs 2 down-six 0 0 legs=6
+entry nearLimbs 2 down-six 0 0 legs=8
+entry nearLimbs 3 down 0 0
+entry nearLimbs 3 down-six 0 0 legs=8
+
+scaffold quadruped/spindly/medium origin=46,23
+
+pose rest
+entry back 0 rest 0 0
+entry nearWings 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 spindly-settled 0 0
+entry tail 0 spindly-settled 0 0
+entry headFeature 0 spindly 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 spindly-near-normal 0 0 eyes=2
+entry eyes 1 spindly-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 rest 0 -2 legs=3
+entry torso 0 rest 0 -1 legs=6
+entry torso 0 rest 0 -1 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-three 0 0 legs=3
+entry farLimbs 0 rest-six 0 0 legs=6
+entry farLimbs 0 rest-six 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-six 0 0 legs=6
+entry farLimbs 1 rest-six 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-six 0 0 legs=6
+entry farLimbs 2 rest-six 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-six 0 0 legs=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-three 0 0 legs=3
+entry nearLimbs 0 rest-six 0 0 legs=6
+entry nearLimbs 0 rest-six 0 0 legs=8
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 1 rest-three 0 0 legs=3
+entry nearLimbs 1 rest-six 0 0 legs=6
+entry nearLimbs 1 rest-six 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-six 0 0 legs=6
+entry nearLimbs 2 rest-six 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-six 0 0 legs=8
+
+pose approach
+entry back 0 stride 0 0
+entry nearWings 0 stride 0 0
+entry torso 0 stride 1 1
+entry head 0 spindly-rest 1 0
+entry tail 0 spindly-rest 0 -1
+entry headFeature 0 spindly 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 spindly-near-normal 0 0 eyes=2
+entry eyes 1 spindly-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 stride 1 -1 legs=3
+entry torso 0 stride 1 0 legs=6
+entry torso 0 stride 1 0 legs=8
+entry farLimbs 0 stride 0 0
+entry farLimbs 0 stride 0 0 legs=2
+entry farLimbs 0 stride-three 0 0 legs=3
+entry farLimbs 0 stride-six 0 0 legs=6
+entry farLimbs 0 stride-six 0 0 legs=8
+entry farLimbs 1 stride 0 0
+entry farLimbs 1 stride-six 0 0 legs=6
+entry farLimbs 1 stride-six 0 0 legs=8
+entry farLimbs 2 stride 0 0
+entry farLimbs 2 stride-six 0 0 legs=6
+entry farLimbs 2 stride-six 0 0 legs=8
+entry farLimbs 3 stride 0 0
+entry farLimbs 3 stride-six 0 0 legs=8
+entry nearLimbs 0 stride 0 0
+entry nearLimbs 0 stride 0 0 legs=2
+entry nearLimbs 0 stride-three 0 0 legs=3
+entry nearLimbs 0 stride-six 0 0 legs=6
+entry nearLimbs 0 stride-six 0 0 legs=8
+entry nearLimbs 1 stride 0 0
+entry nearLimbs 1 stride-three 0 0 legs=3
+entry nearLimbs 1 stride-six 0 0 legs=6
+entry nearLimbs 1 stride-six 0 0 legs=8
+entry nearLimbs 2 stride 0 0
+entry nearLimbs 2 stride-six 0 0 legs=6
+entry nearLimbs 2 stride-six 0 0 legs=8
+entry nearLimbs 3 stride 0 0
+entry nearLimbs 3 stride-six 0 0 legs=8
+
+pose windup
+entry back 0 crouch 0 0
+entry nearWings 0 crouch 0 0
+entry torso 0 crouch -2 2
+entry head 0 spindly-lowered -2 -1
+entry tail 0 spindly-rest 0 -1
+entry headFeature 0 spindly 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 spindly-near-lower 0 0 eyes=2
+entry eyes 1 spindly-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 crouch -2 0 legs=3
+entry torso 0 crouch -2 1 legs=6
+entry torso 0 crouch -2 1 legs=8
+entry farLimbs 0 crouch 0 0
+entry farLimbs 0 crouch 0 0 legs=2
+entry farLimbs 0 crouch-three 0 0 legs=3
+entry farLimbs 0 crouch-six 0 0 legs=6
+entry farLimbs 0 crouch-six 0 0 legs=8
+entry farLimbs 1 crouch 0 0
+entry farLimbs 1 crouch-six 0 0 legs=6
+entry farLimbs 1 crouch-six 0 0 legs=8
+entry farLimbs 2 crouch 0 0
+entry farLimbs 2 crouch-six 0 0 legs=6
+entry farLimbs 2 crouch-six 0 0 legs=8
+entry farLimbs 3 crouch 0 0
+entry farLimbs 3 crouch-six 0 0 legs=8
+entry nearLimbs 0 crouch 0 0
+entry nearLimbs 0 crouch 0 0 legs=2
+entry nearLimbs 0 crouch-three 0 0 legs=3
+entry nearLimbs 0 crouch-six 0 0 legs=6
+entry nearLimbs 0 crouch-six 0 0 legs=8
+entry nearLimbs 1 crouch 0 0
+entry nearLimbs 1 crouch-three 0 0 legs=3
+entry nearLimbs 1 crouch-six 0 0 legs=6
+entry nearLimbs 1 crouch-six 0 0 legs=8
+entry nearLimbs 2 crouch 0 0
+entry nearLimbs 2 crouch-six 0 0 legs=6
+entry nearLimbs 2 crouch-six 0 0 legs=8
+entry nearLimbs 3 crouch 0 0
+entry nearLimbs 3 crouch-six 0 0 legs=8
+
+pose strike contact=83,18
+entry back 0 lunge 0 0
+entry nearWings 0 lunge 0 0
+entry torso 0 lunge 2 0
+entry head 0 spindly-open 1 1
+entry tail 0 spindly-rest 0 0
+entry headFeature 0 spindly 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 spindly-near-lower 0 0 eyes=2
+entry eyes 1 spindly-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 lunge 2 -2 legs=3
+entry torso 0 lunge 2 -1 legs=6
+entry torso 0 lunge 2 -1 legs=8
+entry farLimbs 0 lunge 0 0
+entry farLimbs 0 lunge 0 0 legs=2
+entry farLimbs 0 lunge-three 0 0 legs=3
+entry farLimbs 0 lunge-six 0 0 legs=6
+entry farLimbs 0 lunge-six 0 0 legs=8
+entry farLimbs 1 lunge 0 0
+entry farLimbs 1 lunge-six 0 0 legs=6
+entry farLimbs 1 lunge-six 0 0 legs=8
+entry farLimbs 2 lunge 0 0
+entry farLimbs 2 lunge-six 0 0 legs=6
+entry farLimbs 2 lunge-six 0 0 legs=8
+entry farLimbs 3 lunge 0 0
+entry farLimbs 3 lunge-six 0 0 legs=8
+entry nearLimbs 0 lunge 0 0
+entry nearLimbs 0 lunge 0 0 legs=2
+entry nearLimbs 0 lunge-three 0 0 legs=3
+entry nearLimbs 0 lunge-six 0 0 legs=6
+entry nearLimbs 0 lunge-six 0 0 legs=8
+entry nearLimbs 1 lunge 0 0
+entry nearLimbs 1 lunge-three 0 0 legs=3
+entry nearLimbs 1 lunge-six 0 0 legs=6
+entry nearLimbs 1 lunge-six 0 0 legs=8
+entry nearLimbs 2 lunge 0 0
+entry nearLimbs 2 lunge-six 0 0 legs=6
+entry nearLimbs 2 lunge-six 0 0 legs=8
+entry nearLimbs 3 lunge 0 0
+entry nearLimbs 3 lunge-six 0 0 legs=8
+
+pose recover
+entry back 0 brake 0 0
+entry nearWings 0 brake 0 0
+entry torso 0 brake 1 0
+entry head 0 spindly-rest 1 0
+entry tail 0 spindly-rest 0 0
+entry headFeature 0 spindly 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 spindly-near-normal 0 0 eyes=2
+entry eyes 1 spindly-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 brake 1 -2 legs=3
+entry torso 0 brake 1 -1 legs=6
+entry torso 0 brake 1 -1 legs=8
+entry farLimbs 0 brake 0 0
+entry farLimbs 0 brake 0 0 legs=2
+entry farLimbs 0 brake-three 0 0 legs=3
+entry farLimbs 0 brake-six 0 0 legs=6
+entry farLimbs 0 brake-six 0 0 legs=8
+entry farLimbs 1 brake 0 0
+entry farLimbs 1 brake-six 0 0 legs=6
+entry farLimbs 1 brake-six 0 0 legs=8
+entry farLimbs 2 brake 0 0
+entry farLimbs 2 brake-six 0 0 legs=6
+entry farLimbs 2 brake-six 0 0 legs=8
+entry farLimbs 3 brake 0 0
+entry farLimbs 3 brake-six 0 0 legs=8
+entry nearLimbs 0 brake 0 0
+entry nearLimbs 0 brake 0 0 legs=2
+entry nearLimbs 0 brake-three 0 0 legs=3
+entry nearLimbs 0 brake-six 0 0 legs=6
+entry nearLimbs 0 brake-six 0 0 legs=8
+entry nearLimbs 1 brake 0 0
+entry nearLimbs 1 brake-three 0 0 legs=3
+entry nearLimbs 1 brake-six 0 0 legs=6
+entry nearLimbs 1 brake-six 0 0 legs=8
+entry nearLimbs 2 brake 0 0
+entry nearLimbs 2 brake-six 0 0 legs=6
+entry nearLimbs 2 brake-six 0 0 legs=8
+entry nearLimbs 3 brake 0 0
+entry nearLimbs 3 brake-six 0 0 legs=8
+
+pose hit
+entry back 0 recoil 0 0
+entry nearWings 0 recoil 0 0
+entry torso 0 recoil -2 0
+entry head 0 spindly-rest -2 -1
+entry tail 0 spindly-rest 0 1
+entry headFeature 0 spindly 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 spindly-near-lower 0 0 eyes=2
+entry eyes 1 spindly-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 recoil -2 -2 legs=3
+entry torso 0 recoil -2 -1 legs=6
+entry torso 0 recoil -2 -1 legs=8
+entry farLimbs 0 recoil 0 0
+entry farLimbs 0 recoil 0 0 legs=2
+entry farLimbs 0 recoil-three 0 0 legs=3
+entry farLimbs 0 recoil-six 0 0 legs=6
+entry farLimbs 0 recoil-six 0 0 legs=8
+entry farLimbs 1 recoil 0 0
+entry farLimbs 1 recoil-six 0 0 legs=6
+entry farLimbs 1 recoil-six 0 0 legs=8
+entry farLimbs 2 recoil 0 0
+entry farLimbs 2 recoil-six 0 0 legs=6
+entry farLimbs 2 recoil-six 0 0 legs=8
+entry farLimbs 3 recoil 0 0
+entry farLimbs 3 recoil-six 0 0 legs=8
+entry nearLimbs 0 recoil 0 0
+entry nearLimbs 0 recoil 0 0 legs=2
+entry nearLimbs 0 recoil-three 0 0 legs=3
+entry nearLimbs 0 recoil-six 0 0 legs=6
+entry nearLimbs 0 recoil-six 0 0 legs=8
+entry nearLimbs 1 recoil 0 0
+entry nearLimbs 1 recoil-three 0 0 legs=3
+entry nearLimbs 1 recoil-six 0 0 legs=6
+entry nearLimbs 1 recoil-six 0 0 legs=8
+entry nearLimbs 2 recoil 0 0
+entry nearLimbs 2 recoil-six 0 0 legs=6
+entry nearLimbs 2 recoil-six 0 0 legs=8
+entry nearLimbs 3 recoil 0 0
+entry nearLimbs 3 recoil-six 0 0 legs=8
+
+pose faint
+entry back 0 down 0 0
+entry nearWings 0 down 0 0
+entry torso 0 down 0 23
+entry head 0 spindly-faint 1 2
+entry tail 0 spindly-relaxed 0 -2
+entry headFeature 0 folded 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-lid 0 0 eyes=1
+entry eyes 0 lid-near 0 1 eyes=2
+entry eyes 1 lid-far 0 1 eyes=2
+entry eyes 0 proof-crease 0 0 eyes=4
+entry eyes 1 proof-crease 0 0 eyes=4
+entry eyes 2 proof-lid 0 0 eyes=4
+entry eyes 3 proof-crease 0 0 eyes=4
+entry eyes 0 proof-crease 0 0 eyes=6
+entry eyes 1 proof-crease 0 0 eyes=6
+entry eyes 2 proof-crease 0 0 eyes=6
+entry eyes 3 proof-lid 0 0 eyes=6
+entry eyes 4 proof-crease 0 0 eyes=6
+entry eyes 5 proof-crease 0 0 eyes=6
+entry eyes 0 proof-crease 0 0 eyes=8
+entry eyes 1 proof-crease 0 0 eyes=8
+entry eyes 2 proof-crease 0 0 eyes=8
+entry eyes 3 proof-crease 0 0 eyes=8
+entry eyes 4 proof-lid 0 0 eyes=8
+entry eyes 5 proof-crease 0 0 eyes=8
+entry eyes 6 proof-crease 0 0 eyes=8
+entry eyes 7 proof-crease 0 0 eyes=8
+entry torso 0 down 0 21 legs=3
+entry torso 0 down 0 22 legs=6
+entry torso 0 down 0 22 legs=8
+entry farLimbs 0 down 0 0
+entry farLimbs 0 down 0 0 legs=2
+entry farLimbs 0 down-three 0 0 legs=3
+entry farLimbs 0 down-six 0 0 legs=6
+entry farLimbs 0 down-six 0 0 legs=8
+entry farLimbs 1 down 0 0
+entry farLimbs 1 down-six 0 0 legs=6
+entry farLimbs 1 down-six 0 0 legs=8
+entry farLimbs 2 down 0 0
+entry farLimbs 2 down-six 0 0 legs=6
+entry farLimbs 2 down-six 0 0 legs=8
+entry farLimbs 3 down 0 0
+entry farLimbs 3 down-six 0 0 legs=8
+entry nearLimbs 0 down 0 0
+entry nearLimbs 0 down 0 0 legs=2
+entry nearLimbs 0 down-three 0 0 legs=3
+entry nearLimbs 0 down-six 0 0 legs=6
+entry nearLimbs 0 down-six 0 0 legs=8
+entry nearLimbs 1 down 0 0
+entry nearLimbs 1 down-three 0 0 legs=3
+entry nearLimbs 1 down-six 0 0 legs=6
+entry nearLimbs 1 down-six 0 0 legs=8
+entry nearLimbs 2 down 0 0
+entry nearLimbs 2 down-six 0 0 legs=6
+entry nearLimbs 2 down-six 0 0 legs=8
+entry nearLimbs 3 down 0 0
+entry nearLimbs 3 down-six 0 0 legs=8
+
+scaffold quadruped/membranous/medium origin=46,42
+
+pose rest
+entry back 0 rest 0 0
+entry bodyFeature 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 membranous-settled 0 0
+entry tail 0 membranous-settled 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 membranous-near-normal 0 0 eyes=2
+entry eyes 1 membranous-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 swimmer-rest-0 0 0 eyes=6
+entry eyes 1 swimmer-rest-1 0 0 eyes=6
+entry eyes 2 swimmer-rest-2 0 0 eyes=6
+entry eyes 3 swimmer-rest-3 0 0 eyes=6
+entry eyes 4 swimmer-rest-4 0 0 eyes=6
+entry eyes 5 swimmer-rest-5 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 rest 0 -2 legs=3
+entry torso 0 rest 0 -1 legs=6
+entry torso 0 rest 0 -1 legs=8
+entry farWings 0 rest 0 0
+entry nearWings 0 rest 0 0
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-three 0 0 legs=3
+entry farLimbs 0 rest-six 0 0 legs=6
+entry farLimbs 0 rest-six 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-six 0 0 legs=6
+entry farLimbs 1 rest-six -1 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-six 0 0 legs=6
+entry farLimbs 2 rest-six 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-six 0 0 legs=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-three 0 0 legs=3
+entry nearLimbs 0 rest-six 0 0 legs=6
+entry nearLimbs 0 rest-six 0 0 legs=8
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 1 rest-three 0 0 legs=3
+entry nearLimbs 1 rest-six 0 0 legs=6
+entry nearLimbs 1 rest-six 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-six 0 0 legs=6
+entry nearLimbs 2 rest-six 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-six 0 0 legs=8
+
+pose approach
+entry back 0 stride 0 0
+entry bodyFeature 0 stride 0 0
+entry torso 0 stride 1 1
+entry head 0 membranous-rest 1 0
+entry tail 0 membranous-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 membranous-near-normal 0 0 eyes=2
+entry eyes 1 membranous-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 swimmer-approach-0 0 0 eyes=6
+entry eyes 1 swimmer-approach-1 0 0 eyes=6
+entry eyes 2 swimmer-approach-2 0 0 eyes=6
+entry eyes 3 swimmer-approach-3 0 0 eyes=6
+entry eyes 4 swimmer-approach-4 0 0 eyes=6
+entry eyes 5 swimmer-approach-5 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 stride 1 -1 legs=3
+entry torso 0 stride 1 0 legs=6
+entry torso 0 stride 1 0 legs=8
+entry farWings 0 stride 0 0
+entry nearWings 0 stride 0 0
+entry farLimbs 0 stride 0 0
+entry farLimbs 0 stride 0 0 legs=2
+entry farLimbs 0 stride-three 0 0 legs=3
+entry farLimbs 0 stride-six 0 0 legs=6
+entry farLimbs 0 stride-six 0 0 legs=8
+entry farLimbs 1 stride 0 0
+entry farLimbs 1 stride-six 0 0 legs=6
+entry farLimbs 1 stride-six -2 0 legs=8
+entry farLimbs 2 stride 0 0
+entry farLimbs 2 stride-six 0 0 legs=6
+entry farLimbs 2 stride-six 0 0 legs=8
+entry farLimbs 3 stride 0 0
+entry farLimbs 3 stride-six 0 0 legs=8
+entry nearLimbs 0 stride 0 0
+entry nearLimbs 0 stride 0 0 legs=2
+entry nearLimbs 0 stride-three 0 0 legs=3
+entry nearLimbs 0 stride-six 0 0 legs=6
+entry nearLimbs 0 stride-six 0 0 legs=8
+entry nearLimbs 1 stride 0 0
+entry nearLimbs 1 stride-three 0 0 legs=3
+entry nearLimbs 1 stride-six 0 0 legs=6
+entry nearLimbs 1 stride-six 0 0 legs=8
+entry nearLimbs 2 stride 0 0
+entry nearLimbs 2 stride-six 0 0 legs=6
+entry nearLimbs 2 stride-six 0 0 legs=8
+entry nearLimbs 3 stride 0 0
+entry nearLimbs 3 stride-six 0 0 legs=8
+
+pose windup
+entry back 0 crouch 0 0
+entry bodyFeature 0 crouch 0 0
+entry torso 0 crouch -2 2
+entry head 0 membranous-lowered -2 -1
+entry tail 0 membranous-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 membranous-near-lower 0 0 eyes=2
+entry eyes 1 membranous-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 swimmer-windup-0 0 0 eyes=6
+entry eyes 1 swimmer-windup-1 0 0 eyes=6
+entry eyes 2 swimmer-windup-2 0 0 eyes=6
+entry eyes 3 swimmer-windup-3 0 0 eyes=6
+entry eyes 4 swimmer-windup-4 0 0 eyes=6
+entry eyes 5 swimmer-windup-5 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 crouch -2 0 legs=3
+entry torso 0 crouch -2 1 legs=6
+entry torso 0 crouch -2 1 legs=8
+entry farWings 0 crouch 0 0
+entry nearWings 0 crouch 0 0
+entry farLimbs 0 crouch 0 0
+entry farLimbs 0 crouch 0 0 legs=2
+entry farLimbs 0 crouch-three 0 0 legs=3
+entry farLimbs 0 crouch-six 0 0 legs=6
+entry farLimbs 0 crouch-six 0 0 legs=8
+entry farLimbs 1 crouch 0 0
+entry farLimbs 1 crouch-six 0 0 legs=6
+entry farLimbs 1 crouch-six -8 0 legs=8
+entry farLimbs 2 crouch 0 0
+entry farLimbs 2 crouch-six 0 0 legs=6
+entry farLimbs 2 crouch-six 0 0 legs=8
+entry farLimbs 3 crouch 0 0
+entry farLimbs 3 crouch-six 0 0 legs=8
+entry nearLimbs 0 crouch 0 0
+entry nearLimbs 0 crouch 0 0 legs=2
+entry nearLimbs 0 crouch-three 0 0 legs=3
+entry nearLimbs 0 crouch-six 0 0 legs=6
+entry nearLimbs 0 crouch-six 0 0 legs=8
+entry nearLimbs 1 crouch 0 0
+entry nearLimbs 1 crouch-three 0 0 legs=3
+entry nearLimbs 1 crouch-six 0 0 legs=6
+entry nearLimbs 1 crouch-six 0 0 legs=8
+entry nearLimbs 2 crouch 0 0
+entry nearLimbs 2 crouch-six 0 0 legs=6
+entry nearLimbs 2 crouch-six 0 0 legs=8
+entry nearLimbs 3 crouch 0 0
+entry nearLimbs 3 crouch-six 0 0 legs=8
+
+pose strike contact=86,38
+entry back 0 lunge 0 0
+entry bodyFeature 0 lunge 0 0
+entry torso 0 lunge 2 0
+entry head 0 membranous-open 1 1
+entry tail 0 membranous-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 membranous-near-lower 0 0 eyes=2
+entry eyes 1 membranous-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 swimmer-strike-0 0 0 eyes=6
+entry eyes 1 swimmer-strike-1 0 0 eyes=6
+entry eyes 2 swimmer-strike-2 0 0 eyes=6
+entry eyes 3 swimmer-strike-3 0 0 eyes=6
+entry eyes 4 swimmer-strike-4 0 0 eyes=6
+entry eyes 5 swimmer-strike-5 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 lunge 2 -2 legs=3
+entry torso 0 lunge 2 -1 legs=6
+entry torso 0 lunge 2 -1 legs=8
+entry farWings 0 lunge 0 0
+entry nearWings 0 lunge 0 0
+entry farLimbs 0 lunge 0 0
+entry farLimbs 0 lunge 0 0 legs=2
+entry farLimbs 0 lunge-three 0 0 legs=3
+entry farLimbs 0 lunge-six 0 0 legs=6
+entry farLimbs 0 lunge-six 0 0 legs=8
+entry farLimbs 1 lunge 0 0
+entry farLimbs 1 lunge-six 0 0 legs=6
+entry farLimbs 1 lunge-six -1 0 legs=8
+entry farLimbs 2 lunge 0 0
+entry farLimbs 2 lunge-six 0 0 legs=6
+entry farLimbs 2 lunge-six 0 0 legs=8
+entry farLimbs 3 lunge 0 0
+entry farLimbs 3 lunge-six 0 0 legs=8
+entry nearLimbs 0 lunge 0 0
+entry nearLimbs 0 lunge 0 0 legs=2
+entry nearLimbs 0 lunge-three 0 0 legs=3
+entry nearLimbs 0 lunge-six 0 0 legs=6
+entry nearLimbs 0 lunge-six 0 0 legs=8
+entry nearLimbs 1 lunge 0 0
+entry nearLimbs 1 lunge-three 0 0 legs=3
+entry nearLimbs 1 lunge-six 0 0 legs=6
+entry nearLimbs 1 lunge-six 0 0 legs=8
+entry nearLimbs 2 lunge 0 0
+entry nearLimbs 2 lunge-six 0 0 legs=6
+entry nearLimbs 2 lunge-six 0 0 legs=8
+entry nearLimbs 3 lunge 0 0
+entry nearLimbs 3 lunge-six 0 0 legs=8
+
+pose recover
+entry back 0 brake 0 0
+entry bodyFeature 0 brake 0 0
+entry torso 0 brake 1 0
+entry head 0 membranous-rest 1 0
+entry tail 0 membranous-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 membranous-near-normal 0 0 eyes=2
+entry eyes 1 membranous-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 swimmer-recover-0 0 0 eyes=6
+entry eyes 1 swimmer-recover-1 0 0 eyes=6
+entry eyes 2 swimmer-recover-2 0 0 eyes=6
+entry eyes 3 swimmer-recover-3 0 0 eyes=6
+entry eyes 4 swimmer-recover-4 0 0 eyes=6
+entry eyes 5 swimmer-recover-5 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 brake 1 -2 legs=3
+entry torso 0 brake 1 -1 legs=6
+entry torso 0 brake 1 -1 legs=8
+entry farWings 0 brake 0 0
+entry nearWings 0 brake 0 0
+entry farLimbs 0 brake 0 0
+entry farLimbs 0 brake 0 0 legs=2
+entry farLimbs 0 brake-three 0 0 legs=3
+entry farLimbs 0 brake-six 0 0 legs=6
+entry farLimbs 0 brake-six 0 0 legs=8
+entry farLimbs 1 brake 0 0
+entry farLimbs 1 brake-six 0 0 legs=6
+entry farLimbs 1 brake-six -8 0 legs=8
+entry farLimbs 2 brake 0 0
+entry farLimbs 2 brake-six 0 0 legs=6
+entry farLimbs 2 brake-six 0 0 legs=8
+entry farLimbs 3 brake 0 0
+entry farLimbs 3 brake-six 0 0 legs=8
+entry nearLimbs 0 brake 0 0
+entry nearLimbs 0 brake 0 0 legs=2
+entry nearLimbs 0 brake-three 0 0 legs=3
+entry nearLimbs 0 brake-six 0 0 legs=6
+entry nearLimbs 0 brake-six 0 0 legs=8
+entry nearLimbs 1 brake 0 0
+entry nearLimbs 1 brake-three 0 0 legs=3
+entry nearLimbs 1 brake-six 0 0 legs=6
+entry nearLimbs 1 brake-six 0 0 legs=8
+entry nearLimbs 2 brake 0 0
+entry nearLimbs 2 brake-six 0 0 legs=6
+entry nearLimbs 2 brake-six 0 0 legs=8
+entry nearLimbs 3 brake 0 0
+entry nearLimbs 3 brake-six 0 0 legs=8
+
+pose hit
+entry back 0 recoil 0 0
+entry bodyFeature 0 recoil 0 0
+entry torso 0 recoil -2 0
+entry head 0 membranous-rest -2 -1
+entry tail 0 membranous-rest 0 0
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 membranous-near-lower 0 0 eyes=2
+entry eyes 1 membranous-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 swimmer-hit-0 0 0 eyes=6
+entry eyes 1 swimmer-hit-1 0 0 eyes=6
+entry eyes 2 swimmer-hit-2 0 0 eyes=6
+entry eyes 3 swimmer-hit-3 0 0 eyes=6
+entry eyes 4 swimmer-hit-4 0 0 eyes=6
+entry eyes 5 swimmer-hit-5 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 recoil -2 -2 legs=3
+entry torso 0 recoil -2 -1 legs=6
+entry torso 0 recoil -2 -1 legs=8
+entry farWings 0 recoil 0 0
+entry nearWings 0 recoil 0 0
+entry farLimbs 0 recoil 0 0
+entry farLimbs 0 recoil 0 0 legs=2
+entry farLimbs 0 recoil-three 0 0 legs=3
+entry farLimbs 0 recoil-six 0 0 legs=6
+entry farLimbs 0 recoil-six 0 0 legs=8
+entry farLimbs 1 recoil 0 0
+entry farLimbs 1 recoil-six 0 0 legs=6
+entry farLimbs 1 recoil-six -3 0 legs=8
+entry farLimbs 2 recoil 0 0
+entry farLimbs 2 recoil-six 0 0 legs=6
+entry farLimbs 2 recoil-six 0 0 legs=8
+entry farLimbs 3 recoil 0 0
+entry farLimbs 3 recoil-six 0 0 legs=8
+entry nearLimbs 0 recoil 0 0
+entry nearLimbs 0 recoil 0 0 legs=2
+entry nearLimbs 0 recoil-three 0 0 legs=3
+entry nearLimbs 0 recoil-six 0 0 legs=6
+entry nearLimbs 0 recoil-six 0 0 legs=8
+entry nearLimbs 1 recoil 0 0
+entry nearLimbs 1 recoil-three 0 0 legs=3
+entry nearLimbs 1 recoil-six 0 0 legs=6
+entry nearLimbs 1 recoil-six 0 0 legs=8
+entry nearLimbs 2 recoil 0 0
+entry nearLimbs 2 recoil-six 0 0 legs=6
+entry nearLimbs 2 recoil-six 0 0 legs=8
+entry nearLimbs 3 recoil 0 0
+entry nearLimbs 3 recoil-six 0 0 legs=8
+
+pose faint
+entry back 0 down 0 0
+entry bodyFeature 0 down 0 0
+entry torso 0 down 0 8
+entry head 0 membranous-faint 1 2
+entry headFeature 0 folded 0 0
+entry tail 0 membranous-relaxed 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-lid 0 0 eyes=1
+entry eyes 0 lid-near 0 1 eyes=2
+entry eyes 1 lid-far 0 1 eyes=2
+entry eyes 0 proof-crease 0 0 eyes=4
+entry eyes 1 proof-crease 0 0 eyes=4
+entry eyes 2 proof-lid 0 0 eyes=4
+entry eyes 3 proof-crease 0 0 eyes=4
+entry eyes 0 proof-crease 0 0 eyes=6
+entry eyes 1 proof-crease 0 0 eyes=6
+entry eyes 2 proof-crease 0 0 eyes=6
+entry eyes 3 proof-lid 0 0 eyes=6
+entry eyes 4 proof-crease 0 0 eyes=6
+entry eyes 5 proof-crease 0 0 eyes=6
+entry eyes 0 proof-crease 0 0 eyes=8
+entry eyes 1 proof-crease 0 0 eyes=8
+entry eyes 2 proof-crease 0 0 eyes=8
+entry eyes 3 proof-crease 0 0 eyes=8
+entry eyes 4 proof-lid 0 0 eyes=8
+entry eyes 5 proof-crease 0 0 eyes=8
+entry eyes 6 proof-crease 0 0 eyes=8
+entry eyes 7 proof-crease 0 0 eyes=8
+entry torso 0 down 0 6 legs=3
+entry torso 0 down 0 7 legs=6
+entry torso 0 down 0 7 legs=8
+entry farWings 0 down 0 0
+entry nearWings 0 down 0 0
+entry farLimbs 0 down 0 0
+entry farLimbs 0 down 0 0 legs=2
+entry farLimbs 0 down-three 0 0 legs=3
+entry farLimbs 0 down-six 0 0 legs=6
+entry farLimbs 0 down-six 0 0 legs=8
+entry farLimbs 1 down 0 0
+entry farLimbs 1 down-six 0 0 legs=6
+entry farLimbs 1 down-six -8 0 legs=8
+entry farLimbs 2 down 0 0
+entry farLimbs 2 down-six 0 0 legs=6
+entry farLimbs 2 down-six 5 0 legs=8
+entry farLimbs 3 down 0 0
+entry farLimbs 3 down-six 7 0 legs=8
+entry nearLimbs 0 down 0 0
+entry nearLimbs 0 down 0 0 legs=2
+entry nearLimbs 0 down-three 0 0 legs=3
+entry nearLimbs 0 down-six 0 0 legs=6
+entry nearLimbs 0 down-six 0 0 legs=8
+entry nearLimbs 1 down 0 0
+entry nearLimbs 1 down-three 0 0 legs=3
+entry nearLimbs 1 down-six 0 0 legs=6
+entry nearLimbs 1 down-six 0 0 legs=8
+entry nearLimbs 2 down 0 0
+entry nearLimbs 2 down-six 0 0 legs=6
+entry nearLimbs 2 down-six 0 0 legs=8
+entry nearLimbs 3 down 0 0
+entry nearLimbs 3 down-six 0 0 legs=8
+
+scaffold quadruped/fourwinged/medium origin=46,41
+
+pose rest
+entry back 0 rest 0 0
+entry bodyFeature 0 rest 0 0
+entry torso 0 rest 0 0
+entry head 0 fourwinged-settled 0 0
+entry tail 0 fourwinged-settled 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 fourwinged-near-normal 0 0 eyes=2
+entry eyes 1 fourwinged-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 rest 0 -2 legs=3
+entry torso 0 rest 0 -1 legs=6
+entry torso 0 rest 0 -1 legs=8
+entry farWings 0 rest 0 0
+entry farWings 1 rest 0 0
+entry nearWings 0 rest 0 0
+entry nearWings 1 rest 0 0
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-three 0 0 legs=3
+entry farLimbs 0 rest-six 0 0 legs=6
+entry farLimbs 0 rest-six 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-six 0 0 legs=6
+entry farLimbs 1 rest-six 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-six 0 0 legs=6
+entry farLimbs 2 rest-six 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-six 0 0 legs=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-three 0 0 legs=3
+entry nearLimbs 0 rest-six 0 0 legs=6
+entry nearLimbs 0 rest-six 0 0 legs=8
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 1 rest-three 0 0 legs=3
+entry nearLimbs 1 rest-six 0 0 legs=6
+entry nearLimbs 1 rest-six 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-six 0 0 legs=6
+entry nearLimbs 2 rest-six 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-six 0 0 legs=8
+
+pose approach
+entry back 0 stride 0 0
+entry bodyFeature 0 stride 0 0
+entry torso 0 stride 1 1
+entry head 0 fourwinged-rest 1 0
+entry tail 0 fourwinged-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 fourwinged-near-normal 0 0 eyes=2
+entry eyes 1 fourwinged-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 stride 1 -1 legs=3
+entry torso 0 stride 1 0 legs=6
+entry torso 0 stride 1 0 legs=8
+entry farWings 0 stride 0 0
+entry farWings 1 stride 0 0
+entry nearWings 0 stride 0 0
+entry nearWings 1 stride 0 0
+entry farLimbs 0 stride 0 0
+entry farLimbs 0 stride 0 0 legs=2
+entry farLimbs 0 stride-three 0 0 legs=3
+entry farLimbs 0 stride-six 0 0 legs=6
+entry farLimbs 0 stride-six 0 0 legs=8
+entry farLimbs 1 stride 0 0
+entry farLimbs 1 stride-six 0 0 legs=6
+entry farLimbs 1 stride-six 0 0 legs=8
+entry farLimbs 2 stride 0 0
+entry farLimbs 2 stride-six 0 0 legs=6
+entry farLimbs 2 stride-six 0 0 legs=8
+entry farLimbs 3 stride 0 0
+entry farLimbs 3 stride-six 0 0 legs=8
+entry nearLimbs 0 stride 0 0
+entry nearLimbs 0 stride 0 0 legs=2
+entry nearLimbs 0 stride-three 0 0 legs=3
+entry nearLimbs 0 stride-six 0 0 legs=6
+entry nearLimbs 0 stride-six 0 0 legs=8
+entry nearLimbs 1 stride 0 0
+entry nearLimbs 1 stride-three 0 0 legs=3
+entry nearLimbs 1 stride-six 0 0 legs=6
+entry nearLimbs 1 stride-six 0 0 legs=8
+entry nearLimbs 2 stride 0 0
+entry nearLimbs 2 stride-six 0 0 legs=6
+entry nearLimbs 2 stride-six 0 0 legs=8
+entry nearLimbs 3 stride 0 0
+entry nearLimbs 3 stride-six 0 0 legs=8
+
+pose windup
+entry back 0 crouch 0 0
+entry bodyFeature 0 crouch 0 0
+entry torso 0 crouch -2 2
+entry head 0 fourwinged-lowered -2 -1
+entry tail 0 fourwinged-rest 0 -2
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 fourwinged-near-lower 0 0 eyes=2
+entry eyes 1 fourwinged-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 crouch -2 0 legs=3
+entry torso 0 crouch -2 1 legs=6
+entry torso 0 crouch -2 1 legs=8
+entry farWings 0 crouch 0 0
+entry farWings 1 crouch 0 0
+entry nearWings 0 crouch 0 0
+entry nearWings 1 crouch 0 0
+entry farLimbs 0 crouch 0 0
+entry farLimbs 0 crouch 0 0 legs=2
+entry farLimbs 0 crouch-three 0 0 legs=3
+entry farLimbs 0 crouch-six 0 0 legs=6
+entry farLimbs 0 crouch-six 0 0 legs=8
+entry farLimbs 1 crouch 0 0
+entry farLimbs 1 crouch-six 0 0 legs=6
+entry farLimbs 1 crouch-six -1 0 legs=8
+entry farLimbs 2 crouch 0 0
+entry farLimbs 2 crouch-six 0 0 legs=6
+entry farLimbs 2 crouch-six 0 0 legs=8
+entry farLimbs 3 crouch 0 0
+entry farLimbs 3 crouch-six 0 0 legs=8
+entry nearLimbs 0 crouch 0 0
+entry nearLimbs 0 crouch 0 0 legs=2
+entry nearLimbs 0 crouch-three 0 0 legs=3
+entry nearLimbs 0 crouch-six 0 0 legs=6
+entry nearLimbs 0 crouch-six 0 0 legs=8
+entry nearLimbs 1 crouch 0 0
+entry nearLimbs 1 crouch-three 0 0 legs=3
+entry nearLimbs 1 crouch-six 0 0 legs=6
+entry nearLimbs 1 crouch-six 0 0 legs=8
+entry nearLimbs 2 crouch 0 0
+entry nearLimbs 2 crouch-six 0 0 legs=6
+entry nearLimbs 2 crouch-six 0 0 legs=8
+entry nearLimbs 3 crouch 0 0
+entry nearLimbs 3 crouch-six 0 0 legs=8
+
+pose strike contact=86,37
+entry back 0 lunge 0 0
+entry bodyFeature 0 lunge 0 0
+entry torso 0 lunge 2 0
+entry head 0 fourwinged-open 1 1
+entry tail 0 fourwinged-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 fourwinged-near-lower 0 0 eyes=2
+entry eyes 1 fourwinged-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 lunge 2 -2 legs=3
+entry torso 0 lunge 2 -1 legs=6
+entry torso 0 lunge 2 -1 legs=8
+entry farWings 0 lunge 0 0
+entry farWings 1 lunge 0 0
+entry nearWings 0 lunge 0 0
+entry nearWings 1 lunge 0 0
+entry farLimbs 0 lunge 0 0
+entry farLimbs 0 lunge 0 0 legs=2
+entry farLimbs 0 lunge-three 0 0 legs=3
+entry farLimbs 0 lunge-six 0 0 legs=6
+entry farLimbs 0 lunge-six 0 0 legs=8
+entry farLimbs 1 lunge 0 0
+entry farLimbs 1 lunge-six 0 0 legs=6
+entry farLimbs 1 lunge-six 0 0 legs=8
+entry farLimbs 2 lunge 0 0
+entry farLimbs 2 lunge-six 0 0 legs=6
+entry farLimbs 2 lunge-six 0 0 legs=8
+entry farLimbs 3 lunge 0 0
+entry farLimbs 3 lunge-six 0 0 legs=8
+entry nearLimbs 0 lunge 0 0
+entry nearLimbs 0 lunge 0 0 legs=2
+entry nearLimbs 0 lunge-three 0 0 legs=3
+entry nearLimbs 0 lunge-six 0 0 legs=6
+entry nearLimbs 0 lunge-six 0 0 legs=8
+entry nearLimbs 1 lunge 0 0
+entry nearLimbs 1 lunge-three 0 0 legs=3
+entry nearLimbs 1 lunge-six 0 0 legs=6
+entry nearLimbs 1 lunge-six 0 0 legs=8
+entry nearLimbs 2 lunge 0 0
+entry nearLimbs 2 lunge-six 0 0 legs=6
+entry nearLimbs 2 lunge-six 0 0 legs=8
+entry nearLimbs 3 lunge 0 0
+entry nearLimbs 3 lunge-six 0 0 legs=8
+
+pose recover
+entry back 0 brake 0 0
+entry bodyFeature 0 brake 0 0
+entry torso 0 brake 1 0
+entry head 0 fourwinged-rest 1 0
+entry tail 0 fourwinged-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 fourwinged-near-normal 0 0 eyes=2
+entry eyes 1 fourwinged-far-normal 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-almond 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-almond 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-almond 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 brake 1 -2 legs=3
+entry torso 0 brake 1 -1 legs=6
+entry torso 0 brake 1 -1 legs=8
+entry farWings 0 brake 0 0
+entry farWings 1 brake 0 0
+entry nearWings 0 brake 0 0
+entry nearWings 1 brake 0 0
+entry farLimbs 0 brake 0 0
+entry farLimbs 0 brake 0 0 legs=2
+entry farLimbs 0 brake-three 0 0 legs=3
+entry farLimbs 0 brake-six 0 0 legs=6
+entry farLimbs 0 brake-six 0 0 legs=8
+entry farLimbs 1 brake 0 0
+entry farLimbs 1 brake-six 0 0 legs=6
+entry farLimbs 1 brake-six -2 0 legs=8
+entry farLimbs 2 brake 0 0
+entry farLimbs 2 brake-six 0 0 legs=6
+entry farLimbs 2 brake-six 0 0 legs=8
+entry farLimbs 3 brake 0 0
+entry farLimbs 3 brake-six 0 0 legs=8
+entry nearLimbs 0 brake 0 0
+entry nearLimbs 0 brake 0 0 legs=2
+entry nearLimbs 0 brake-three 0 0 legs=3
+entry nearLimbs 0 brake-six 0 0 legs=6
+entry nearLimbs 0 brake-six 0 0 legs=8
+entry nearLimbs 1 brake 0 0
+entry nearLimbs 1 brake-three 0 0 legs=3
+entry nearLimbs 1 brake-six 0 0 legs=6
+entry nearLimbs 1 brake-six 0 0 legs=8
+entry nearLimbs 2 brake 0 0
+entry nearLimbs 2 brake-six 0 0 legs=6
+entry nearLimbs 2 brake-six 0 0 legs=8
+entry nearLimbs 3 brake 0 0
+entry nearLimbs 3 brake-six 0 0 legs=8
+
+pose hit
+entry back 0 recoil 0 0
+entry bodyFeature 0 recoil 0 0
+entry torso 0 recoil -2 0
+entry head 0 fourwinged-rest -2 -1
+entry tail 0 fourwinged-rest 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-low 0 0 eyes=1
+entry eyes 0 fourwinged-near-lower 0 0 eyes=2
+entry eyes 1 fourwinged-far-lower 0 0 eyes=2
+entry eyes 0 proof-back 0 0 eyes=4
+entry eyes 1 proof-sliver 0 0 eyes=4
+entry eyes 2 proof-low 0 0 eyes=4
+entry eyes 3 proof-sliver 0 0 eyes=4
+entry eyes 0 proof-back 0 0 eyes=6
+entry eyes 1 proof-sliver 0 0 eyes=6
+entry eyes 2 proof-small 0 0 eyes=6
+entry eyes 3 proof-low 0 0 eyes=6
+entry eyes 4 proof-small 0 0 eyes=6
+entry eyes 5 proof-back 0 0 eyes=6
+entry eyes 0 proof-back 0 0 eyes=8
+entry eyes 1 proof-sliver 0 0 eyes=8
+entry eyes 2 proof-small 0 0 eyes=8
+entry eyes 3 proof-sliver 0 0 eyes=8
+entry eyes 4 proof-low 0 0 eyes=8
+entry eyes 5 proof-back 0 0 eyes=8
+entry eyes 6 proof-small 0 0 eyes=8
+entry eyes 7 proof-sliver 0 0 eyes=8
+entry torso 0 recoil -2 -2 legs=3
+entry torso 0 recoil -2 -1 legs=6
+entry torso 0 recoil -2 -1 legs=8
+entry farWings 0 recoil 0 0
+entry farWings 1 recoil 0 0
+entry nearWings 0 recoil 0 0
+entry nearWings 1 recoil 0 0
+entry farLimbs 0 recoil 0 0
+entry farLimbs 0 recoil 0 0 legs=2
+entry farLimbs 0 recoil-three 0 0 legs=3
+entry farLimbs 0 recoil-six 0 0 legs=6
+entry farLimbs 0 recoil-six 0 0 legs=8
+entry farLimbs 1 recoil 0 0
+entry farLimbs 1 recoil-six 0 0 legs=6
+entry farLimbs 1 recoil-six 0 0 legs=8
+entry farLimbs 2 recoil 0 0
+entry farLimbs 2 recoil-six 0 0 legs=6
+entry farLimbs 2 recoil-six 0 0 legs=8
+entry farLimbs 3 recoil 0 0
+entry farLimbs 3 recoil-six 0 0 legs=8
+entry nearLimbs 0 recoil 0 0
+entry nearLimbs 0 recoil 0 0 legs=2
+entry nearLimbs 0 recoil-three 0 0 legs=3
+entry nearLimbs 0 recoil-six 0 0 legs=6
+entry nearLimbs 0 recoil-six 0 0 legs=8
+entry nearLimbs 1 recoil 0 0
+entry nearLimbs 1 recoil-three 0 0 legs=3
+entry nearLimbs 1 recoil-six 0 0 legs=6
+entry nearLimbs 1 recoil-six 0 0 legs=8
+entry nearLimbs 2 recoil 0 0
+entry nearLimbs 2 recoil-six 0 0 legs=6
+entry nearLimbs 2 recoil-six 0 0 legs=8
+entry nearLimbs 3 recoil 0 0
+entry nearLimbs 3 recoil-six 0 0 legs=8
+
+pose faint
+entry back 0 down 0 0
+entry bodyFeature 0 down 0 0
+entry torso 0 down 0 8
+entry head 0 fourwinged-faint 1 2
+entry headFeature 0 folded 0 0
+entry tail 0 fourwinged-relaxed 0 -1
+entry eyes 1 far 0 0
+entry eyes 0 proof-lid 0 0 eyes=1
+entry eyes 0 lid-near 0 1 eyes=2
+entry eyes 1 lid-far 0 1 eyes=2
+entry eyes 0 proof-crease 0 0 eyes=4
+entry eyes 1 proof-crease 0 0 eyes=4
+entry eyes 2 proof-lid 0 0 eyes=4
+entry eyes 3 proof-crease 0 0 eyes=4
+entry eyes 0 proof-crease 0 0 eyes=6
+entry eyes 1 proof-crease 0 0 eyes=6
+entry eyes 2 proof-crease 0 0 eyes=6
+entry eyes 3 proof-lid 0 0 eyes=6
+entry eyes 4 proof-crease 0 0 eyes=6
+entry eyes 5 proof-crease 0 0 eyes=6
+entry eyes 0 proof-crease 0 0 eyes=8
+entry eyes 1 proof-crease 0 0 eyes=8
+entry eyes 2 proof-crease 0 0 eyes=8
+entry eyes 3 proof-crease 0 0 eyes=8
+entry eyes 4 proof-lid 0 0 eyes=8
+entry eyes 5 proof-crease 0 0 eyes=8
+entry eyes 6 proof-crease 0 0 eyes=8
+entry eyes 7 proof-crease 0 0 eyes=8
+entry torso 0 down 0 6 legs=3
+entry torso 0 down 0 7 legs=6
+entry torso 0 down 0 7 legs=8
+entry farWings 0 down 0 0
+entry farWings 1 down 0 0
+entry nearWings 0 down 0 0
+entry nearWings 1 down 0 0
+entry farLimbs 0 down 0 0
+entry farLimbs 0 down 0 0 legs=2
+entry farLimbs 0 down-three 0 0 legs=3
+entry farLimbs 0 down-six 0 0 legs=6
+entry farLimbs 0 down-six 0 0 legs=8
+entry farLimbs 1 down 0 0
+entry farLimbs 1 down-six 0 0 legs=6
+entry farLimbs 1 down-six -1 0 legs=8
+entry farLimbs 2 down 0 0
+entry farLimbs 2 down-six 0 0 legs=6
+entry farLimbs 2 down-six 0 0 legs=8
+entry farLimbs 3 down 0 0
+entry farLimbs 3 down-six 0 0 legs=8
+entry nearLimbs 0 down 0 0
+entry nearLimbs 0 down 0 0 legs=2
+entry nearLimbs 0 down-three 0 0 legs=3
+entry nearLimbs 0 down-six 0 0 legs=6
+entry nearLimbs 0 down-six 0 0 legs=8
+entry nearLimbs 1 down 0 0
+entry nearLimbs 1 down-three 0 0 legs=3
+entry nearLimbs 1 down-six 0 0 legs=6
+entry nearLimbs 1 down-six 0 0 legs=8
+entry nearLimbs 2 down 0 0
+entry nearLimbs 2 down-six 0 0 legs=6
+entry nearLimbs 2 down-six 0 0 legs=8
+entry nearLimbs 3 down 0 0
+entry nearLimbs 3 down-six 0 0 legs=8
+
+fallback quadruped quadruped/torso/fallback/medium/v0
+

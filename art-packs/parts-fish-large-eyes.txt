@@ -1,0 +1,223 @@
+part fish/eyes/eye-1/large/v0
+frame rest anchor=1,0
+..887..
+.8edd77
+7dddd76
+.66665.
+
+frame bead anchor=1,0
+..887..
+.8edd77
+7dddd76
+.66665.
+
+frame round-iris anchor=1,0
+..887..
+.8edd77
+7dddd76
+.66665.
+
+frame lid anchor=1,0
+qq....
+.pppqq
+....qq
+
+part fish/eyes/eye-2/large/v0
+frame rest anchor=1,0
+.8887.
+78edd7
+7dddd7
+76dd66
+.6665.
+
+frame bead anchor=1,0
+.8887.
+78edd7
+7dddd7
+76dd66
+.6665.
+
+frame round-iris anchor=1,0
+.8887.
+78edd7
+7dddd7
+76dd66
+.6665.
+
+frame lid anchor=1,0
+qq....
+.pppqq
+....qq
+
+part fish/eyes/eye-0/large/v0
+frame rest anchor=1,0
+.ssnn.
+sqddns
+rqddns
+.rssr.
+
+frame bead anchor=1,0
+.ssnn.
+sqddns
+rqddns
+.rssr.
+
+frame round-iris anchor=1,0
+.ssnn.
+sqddns
+rqddns
+.rssr.
+
+frame lid anchor=1,0
+qq....
+.pppqq
+....qq
+
+part fish/eyes/eye-4/large/v0
+frame rest anchor=1,0
+..887.
+.8dd77
+7edd76
+76dd66
+.6dd5.
+..55..
+
+frame bead anchor=1,0
+..887.
+.8dd77
+7edd76
+76dd66
+.6dd5.
+..55..
+
+frame round-iris anchor=1,0
+..887.
+.8dd77
+7edd76
+76dd66
+.6dd5.
+..55..
+
+frame lid anchor=1,0
+qq....
+.pppqq
+....qq
+
+part fish/eyes/eye-6/large/v0
+frame rest anchor=1,0
+..88877.
+.8edddd7
+7dddddd6
+.666655.
+
+frame bead anchor=1,0
+..88877.
+.8edddd7
+7dddddd6
+.666655.
+
+frame round-iris anchor=1,0
+..88877.
+.8edddd7
+7dddddd6
+.666655.
+
+frame lid anchor=1,0
+qq....
+.pppqq
+....qq
+
+part fish/eyes/eye-8/large/v0
+frame rest anchor=1,0
+..8877.
+.8e8776
+78ddd66
+76ddd56
+.66557.
+..555..
+
+frame bead anchor=1,0
+..8877.
+.8e8776
+78ddd66
+76ddd56
+.66557.
+..555..
+
+frame round-iris anchor=1,0
+..8877.
+.8e8776
+78ddd66
+76ddd56
+.66557.
+..555..
+
+frame lid anchor=1,0
+qq....
+.pppqq
+....qq
+
+part fish/eyes/eye/large/v0
+frame rest anchor=0,0
+ed
+dd
+
+frame bead anchor=0,0
+e77
+7dd
+.77
+
+frame lid anchor=0,0
+ss
+
+frame lid-left anchor=0,0
+ss
+
+frame lid-right anchor=0,0
+ss
+
+frame flat-eye anchor=0,0
+.e777.
+78dd87
+78dd87
+.7667.
+
+frame socket anchor=0,0
+.e777.
+78..87
+78..87
+.7667.
+
+frame pupil anchor=0,0
+dd
+dd
+
+frame dome-eye anchor=0,0
+.qq.
+qedq
+.776
+
+frame round-iris anchor=0,0
+.e77
+78dd
+.766
+
+frame iris-and-pupil anchor=0,0
+e77
+7dd
+667
+
+frame hooked-eye anchor=0,0
+e7.
+6dd
+.67
+
+frame lit-bead anchor=0,0
+e7
+6d
+.6
+
+part fish/eyes/pit/large/v0
+frame rest anchor=0,0
+ss
+

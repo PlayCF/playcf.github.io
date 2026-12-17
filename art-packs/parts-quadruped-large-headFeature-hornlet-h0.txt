@@ -1,0 +1,427 @@
+part quadruped/headFeature/hornlet-h0/large/v0
+frame rest anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame sturdy-rest anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame sturdy-approach anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame sturdy-windup anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame sturdy-strike anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame sturdy-recover anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame sturdy-hit anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame sturdy-faint anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame crystalline-rest anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame crystalline-approach anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame crystalline-windup anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame crystalline-strike anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame crystalline-recover anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame crystalline-hit anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame crystalline-faint anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame fourwinged-rest anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame fourwinged-approach anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame fourwinged-windup anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame fourwinged-strike anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame fourwinged-recover anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame fourwinged-hit anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame fourwinged-faint anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame horned-rest anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame horned-approach anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame horned-windup anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame horned-strike anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame horned-recover anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame horned-hit anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame horned-faint anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame shelled-rest anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame shelled-approach anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame shelled-windup anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame shelled-strike anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame shelled-recover anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame shelled-hit anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame shelled-faint anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame spindly-rest anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame spindly-approach anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame spindly-windup anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame spindly-strike anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame spindly-recover anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame spindly-hit anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame spindly-faint anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame squat-rest anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame squat-approach anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame squat-windup anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame squat-strike anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame squat-recover anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame squat-hit anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame squat-faint anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame tusked-rest anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame tusked-approach anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame tusked-windup anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame tusked-strike anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame tusked-recover anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame tusked-hit anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame tusked-faint anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame membranous-rest anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame membranous-approach anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame membranous-windup anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame membranous-strike anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame membranous-recover anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame membranous-hit anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame membranous-faint anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame stilt-rest anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame stilt-approach anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame stilt-windup anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame stilt-strike anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame stilt-recover anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame stilt-hit anchor=1,4
+..o.
+.oon
+oonn
+onnm
+
+frame stilt-faint anchor=1,4
+..o.
+.oon
+oonn
+onnm
+

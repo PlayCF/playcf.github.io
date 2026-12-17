@@ -1,0 +1,93 @@
+part quadruped/eyes/pit/small/v0
+frame rest anchor=0,0
+p
+
+part quadruped/eyes/eye/small/v0
+frame rest anchor=0,0
+e7
+6d
+
+frame far-rest anchor=1,0
+p8
+pd
+
+frame far-rest2 anchor=0,0
+6d
+78
+
+frame near-hit anchor=0,0
+d7
+6d
+
+frame far-hit anchor=1,0
+d7
+6d
+
+frame near-faint anchor=0,0
+dd
+qq
+
+frame far-faint anchor=1,0
+dd
+qq
+
+part quadruped/eyes/eye-2/small/v0
+frame rest anchor=1,1
+qe7
+8d8
+.77
+
+frame near-hit anchor=1,0
+.qq.
+ed87
+
+frame near-faint anchor=0,0
+qq
+dd
+
+
+part quadruped/eyes/eye-4/small/v0
+frame rest anchor=1,1
+qd.
+ed7
+7d6
+
+frame near-hit anchor=1,1
+qd.
+ed7
+.d6
+
+frame near-faint anchor=0,0
+qd
+qd
+
+
+part quadruped/eyes/eye-6/small/v0
+frame rest anchor=1,0
+qe87
+7ddd
+
+frame near-hit anchor=1,0
+qedd
+.677
+
+frame near-faint anchor=0,0
+dd
+qq
+
+
+part quadruped/eyes/eye-8/small/v0
+frame rest anchor=2,1
+qe.8.
+887d8
+.78.7
+
+frame near-hit anchor=2,1
+qe.8.
+87d78
+.67.6
+
+frame near-faint anchor=0,0
+qd
+dq
+
