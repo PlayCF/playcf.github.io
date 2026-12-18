@@ -1,5 +1,5 @@
-/* 7fa3f50d9d1ff1f2640f8f4c303b309bc5677d272afc135c369b0e81520b2f17 */
-const CF_SHELL_BUILD={"buildId":"7fa3f50d9d1ff1f2640f8f4c303b309bc5677d272afc135c369b0e81520b2f17","workerRevision":"c1dcc5c96cc091c1fa22bf0549e0851ba686346797597090b11fc8f41e4654f8","basePath":"/","files":[{"path":"/assets/index-C8E9pNlr.js","sha256":"142aed2e7c952da06524b0f4fa9d56be449677c2c39272d9392af427c8af95af"},{"path":"/assets/index-D7pluxrN.css","sha256":"893e53292b6e9f2a7540b2fee8e3696ed151f5a85a4c03937857cfa09798fb95"},{"path":"/icons/app-192.png","sha256":"c95ce64569cba8c75bee74eaaabbcadbd3a375ea73de27faba54d80436e04955"},{"path":"/icons/app-512.png","sha256":"787dd940acb442ac4a28fbbc5988e3e71ea47a1de8eef09ff082e9c429d57c3d"},{"path":"/icons/app-maskable-512.png","sha256":"605d3b4a91813f6a167dc18e1400058a2cb8e19d0d0a93fa413c44007fef6f92"},{"path":"/icons/app-touch-180.png","sha256":"1d2129e10e98b0fa05528ca6ac5da7b753cf1f5f9aaddf1f763e9aaa7d8fe238"},{"path":"/index.html","sha256":"adab4bc031b40a58613c46b60400e8ae80e5d1c046b1848d9e7bedff182a3ef1"},{"path":"/manifest.webmanifest","sha256":"27e0807853bb2469fb5def8f8e7fe636c39c8a7d0542151d51f6210ee918c754"}]};
+/* 3fff4f387a10081de9cc4e45f5669d461eac1d5068c069fa184f722962e155ce */
+const CF_SHELL_BUILD={"buildId":"3fff4f387a10081de9cc4e45f5669d461eac1d5068c069fa184f722962e155ce","workerRevision":"12731650342674e6155ecfe536e40aa93c3d732097615d10ec4561453546e723","basePath":"/","files":[{"path":"/assets/index-D7pluxrN.css","sha256":"893e53292b6e9f2a7540b2fee8e3696ed151f5a85a4c03937857cfa09798fb95"},{"path":"/assets/index-N_sJpu8H.js","sha256":"02ea8168b334dbdd4649648df96f8d65cf450ae0a51be5ed98f2b1405f4e700f"},{"path":"/icons/app-192.png","sha256":"c95ce64569cba8c75bee74eaaabbcadbd3a375ea73de27faba54d80436e04955"},{"path":"/icons/app-512.png","sha256":"787dd940acb442ac4a28fbbc5988e3e71ea47a1de8eef09ff082e9c429d57c3d"},{"path":"/icons/app-maskable-512.png","sha256":"605d3b4a91813f6a167dc18e1400058a2cb8e19d0d0a93fa413c44007fef6f92"},{"path":"/icons/app-touch-180.png","sha256":"1d2129e10e98b0fa05528ca6ac5da7b753cf1f5f9aaddf1f763e9aaa7d8fe238"},{"path":"/index.html","sha256":"646d36b091363ba0755aa4903422d16992aa0d7023ed67b80c89127eb176b2f1"},{"path":"/manifest.webmanifest","sha256":"27e0807853bb2469fb5def8f8e7fe636c39c8a7d0542151d51f6210ee918c754"}]};
 (function() {
 	// offline/worker-source.ts
 	const SHELL_SCHEMA = "cf-v2-pixel-shell/v1";
@@ -284,7 +284,7 @@ const CF_SHELL_BUILD={"buildId":"7fa3f50d9d1ff1f2640f8f4c303b309bc5677d272afc135
 				if (request.method !== "GET") return refuse(405, "Celestial Frontier is local-first; this build has no network write route.");
 				if (url.origin !== ports.origin) return refuse(403, "External resources are not part of this Celestial Frontier build.");
 				const state = await readState();
-				if (!state) return refuse(503, "No complete Celestial Frontier build is active.");
+				if (!state) return null;
 				const pinned = request.navigation ? null : await readPin(request.clientId);
 				if (pinned !== null && pinned !== state.activeBuildId && pinned !== state.priorBuildId) return refuse(503, "This page no longer owns a retained Celestial Frontier build.");
 				const selected = pinned ?? state.activeBuildId;
@@ -335,6 +335,6 @@ const CF_SHELL_BUILD={"buildId":"7fa3f50d9d1ff1f2640f8f4c303b309bc5677d272afc135
 			clientId: event.clientId,
 			resultingClientId: event.resultingClientId
 		};
-		if (worker.owns(facts)) event.respondWith(worker.respond(facts));
+		if (worker.owns(facts)) event.respondWith(worker.respond(facts).then((held) => held ?? fetch(request)));
 	});
 })();
