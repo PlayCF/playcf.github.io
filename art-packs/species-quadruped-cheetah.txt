@@ -27,6 +27,11 @@ scaffold quadruped/cheetah/medium origin=48,30
 pose rest
 entry torso 0 rest 0 0
 
+pose alert
+entry torso 0 rest 0 0
+entry head 0 rest -2 -5
+entry nearLimbs 0 rest 1 -4
+
 pose approach
 entry farLimbs 0 approach 0 0
 entry farLimbs 1 approach 0 0
@@ -1223,10 +1228,10 @@ part quadruped/eyes/cheetah/medium/v0
 frame rest anchor=0,0
 8d
 
-frame faint anchor=0,0
-..
-..
-..
-..
-..
-12
+frame faint anchor=1,0
+....
+....
+....
+....
+dccd
+.dd.

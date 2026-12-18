@@ -27,6 +27,16 @@ scaffold quadruped/bobcat/medium origin=48,30
 pose rest
 entry torso 0 rest 0 0
 
+pose alert
+entry farLimbs 0 rest -1 0
+entry farLimbs 1 rest 0 0
+entry tail 0 rest 0 -2
+entry torso 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 0 rest 1 0
+entry head 0 rest 0 -5
+entry eyes 0 rest 0 0
+
 pose approach
 entry farLimbs 0 approach 0 0
 entry farLimbs 1 approach 0 0
@@ -631,8 +641,8 @@ frame faint anchor=2,2
 .1988...................
 11988a..................
 .11667668aa1............
-...........1966a........
-...............5555555b4
+...166667aa1966a..33bb..
+........1661966a55555bb4
 
 part quadruped/nearLimbs/hind-bobcat/medium/v0
 
@@ -851,7 +861,7 @@ frame faint anchor=0,4 attach=eye0:11,1
 ......8547888854.
 .33323114378888..
 677.333133334435.
-783333122.36655a.
+783333122336655a.
 86667336646b43444
 .787333374bab444.
 .333333cbbcb9cc5.
@@ -864,9 +874,9 @@ part quadruped/eyes/bobcat/medium/v0
 frame rest anchor=0,0
 ed
 
-frame faint anchor=0,0
-..
-..
-..
-..
-12
+frame faint anchor=1,0
+....
+....
+....
+d..d
+.dd.

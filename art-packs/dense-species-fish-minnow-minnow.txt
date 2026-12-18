@@ -1,0 +1,501 @@
+density 2
+palette
+colour 8007744 3b3928
+colour 8007745 524e3f
+colour 8007746 685731
+colour 8007747 706d49
+colour 8007748 8c7352
+colour 8007749 968666
+colour 8007750 a19e7d
+colour 8007751 b19d7c
+colour 8007752 b6a88c
+colour 8007753 beb49b
+colour 8007754 c7bea4
+colour 8007755 d9cfb3
+colour 8007756 fff0bf
+colour 8007757 b98518
+colour 8007758 e2ac39
+colour 8007759 f6c655
+colour 8007760 ffe898
+colour 8007761 572f30
+colour 8007762 895832
+colour 8007763 ffc37b
+colour 8007764 171923
+colour 8007765 241921
+colour 8007766 9ff6e9
+ramp minnow 8007744 8007745 8007746 8007747
+ramp minnow-accent 8007748 8007749 8007750 8007751
+ramp minnow-under 8007752 8007753 8007754 8007755
+ramp minnow-iris 8007757 8007758 8007759 8007760
+ramp minnow-bone 8007761 8007762 8007763 8007756
+outline 8007764
+eye 8007765
+eyeHighlight 8007756
+glow 8007766
+
+species minnow fish-minnow small legs=0 eyes=1 iris=0 tail=1 head=1 eyeHighlight=8007756 template=fish
+
+scaffold fish-minnow/minnow/small origin=48,32
+
+pose rest
+entry torso 0 rest -4 0
+entry head 0 rest 3 1
+entry tail 0 rest 1 -1
+entry eyes 0 rest 3 -1
+
+pose approach
+entry torso 0 approach -1 -6
+entry head 0 approach 0 6
+entry tail 0 approach -1 -2
+entry eyes 0 approach 3 -1
+
+pose windup
+entry torso 0 windup -4 1
+entry head 0 windup 0 0
+entry tail 0 windup -1 -2
+entry eyes 0 windup 5 -1
+
+pose strike contact=76,38
+entry torso 0 strike 1 -4
+entry head 0 strike 0 3
+entry tail 0 strike -1 -9
+entry eyes 0 strike 1 1
+
+pose recover
+entry torso 0 recover -4 -7
+entry head 0 recover -5 8
+entry tail 0 recover 16 -15
+entry eyes 0 recover 4 -1
+
+pose hit
+entry torso 0 hit -5 -7
+entry head 0 hit 2 1
+entry tail 0 hit 0 7
+entry eyes 0 hit 4 1
+
+pose faint
+entry torso 0 faint -4 0
+entry head 0 faint 3 3
+entry tail 0 faint 1 0
+entry eyes 0 faint 4 -2
+
+pose alert
+entry torso 0 alert -6 0
+entry head 0 alert 6 1
+entry tail 0 alert 1 1
+entry eyes 0 alert 1 -1
+
+part fish-minnow/torso/minnow/small/v0
+
+frame rest anchor=14,0 attach=head:24,10,tail:0,8
+..............a8............
+.............b965...........
+.............a8853..........
+............b885533.........
+............433111111111....
+........33334444444444443333
+3333333444777888778888877444
+5888888882221111111111111111
+5111111111111111111111111111
+3baaaa9999777779999777aabbbb
+.....a8888bbbbaaaabbbbb88553
+......a88558bbbbcccccccb8855
+......b98....aa855abbccba8..
+.......b......a885..........
+..............b88...........
+..............ba............
+
+frame approach anchor=12,0 attach=head:26,6,tail:0,8
+5..........................
+53.........................
+553........................
+533........................
+5333.......a8..............
+38833.....b885.............
+3118833..ba8853............
+11188433ba8855333333333333.
+a11118843311111111111444444
+.a9911188444444444477788887
+..aaa9111888877788811111111
+..ba89911111111111111111111
+..b885711111111111777999999
+.ba885ba999999999abbbbbaa83
+.ba88..bbaaaabbbbbbcccca885
+.b9......bbbcccccccbaaaba88
+.........ba8855.......ba8..
+........ba885........b9....
+........ba8................
+........b..................
+
+frame windup anchor=18,2 attach=head:24,6,tail:0,6
+5......................33
+55.........a8.......33344
+855.......ba85....3334448
+8553......a88655333477888
+55333.....b98653347888111
+5533333333344778822111117
+5533344447778822111111799
+5533388888221111177779988
+53111111111111777999bba88
+..a88aa7777799aabbbccb9..
+...baaa9999aabbbbba8.....
+......a8855bbaa885.......
+......b885...a885........
+......ba.....b98.........
+.............ba..........
+
+frame strike anchor=12,0 attach=head:28,8,tail:0,10
+3........ba9...............
+3333......a885.............
+8844433...a88553...........
+188844433..a885533.........
+1111188884338855533........
+aa111118884433335533.......
+..aa91111188844443311111...
+...ba8891111188888777744433
+..ba8855baa1111118888887774
+.baa85...bbaa91111111111111
+.b9........baaa971111111111
+..........ba885a99977777711
+.........baa8855bbbbaaaabbb
+........ba8855bbccccba88855
+.......ba88....bbbbaa885995
+.................ba8855....
+................ba88.......
+................b9.........
+
+frame recover anchor=14,0 attach=head:24,10,tail:0,10
+........a8533111133.
+.......a8531118844..
+......a853118844....
+.....a853118443.....
+....ba93118443......
+....ba911843........
+...ba9911843........
+...ba9911843....ba..
+..baaa9118843..ba8..
+.ba8859118843.ba85..
+ba885aa91188443885..
+b98.baaa9118844355..
+....bbaa9111884433..
+.....baa99111888443.
+.....baaa99111188844
+......bbaa9911111111
+.......baaa997777711
+.......a885bbbaa9999
+......ba88..bbbccca5
+......ba88..bbbbbba5
+......b9.......baa88
+...............ba885
+...............ba8..
+
+frame hit anchor=18,4 attach=head:22,8,tail:0,8
+........b9...............
+........a85..............
+........a885.............
+........a8853............
+.......ba88553...........
+......3331111111.........
+....334444444444333......
+...344778888878884433..33
+..34788221111118884433344
+.347821111111111888444488
+.348211799999111111188811
+34782179aaaabbb7111111111
+3482179abbcccccba99111177
+4782179a885bbaabbbaaaaaaa
+482179ba885..ba8855baa885
+82179ba885....a8855..ba88
+3179.b98.......a885...ba8
+339..b..........ba8....b9
+.................b.......
+
+frame faint anchor=14,0 attach=head:24,8,tail:0,8
+............ba..............
+............b98.............
+......ba....a885............
+......a885..a8855.....ba88..
+.....a8855abbbccccccbba8855.
+.99bbbbaaaaabbbbbbaaa8885555
+3baaa99997779999777aabbbbccb
+3111111111111111111111111abb
+5888822211111111111111111118
+3444447777888877888888777444
+3......333344444444444433333
+...........44311111111111111
+...........b986553..........
+...........a8853............
+...........b98..............
+...........ba...............
+
+frame alert anchor=14,4 attach=head:22,6,tail:0,10
+............a8.............
+............b85............
+............a885...........
+............a8853......3333
+...........b986533311113334
+...........4333444447777888
+.........334477788888822211
+......334477788882221111111
+333334477888221111111777999
+344778882211111777999bbb885
+5888211111177999aabbbcca885
+311111777799aabbbccccb.ba98
+8baaa999abbbbbba886....b9..
+.....98865...a885..........
+......a885...b98...........
+......b9.....ba............
+.............b.............
+
+part fish-minnow/head/minnow/small/v0
+
+frame rest anchor=0,6 attach=eye0:2,4
+333.......
+4666331...
+18b58aa83.
+18b58bb853
+b5bbbbb853
+3b58c8889.
+5abbcaa...
+
+frame approach anchor=0,4 attach=eye0:2,4
+433.......
+7666331...
+18b58aa83.
+15b58bb853
+95bbbbb855
+3b58c8859.
+5abbcca...
+8.........
+
+frame windup anchor=0,6 attach=eye0:0,4
+3333......
+466633....
+85b58aa83.
+85b58bb853
+115bbbb858
+778588858.
+989bccc...
+85aa......
+8.........
+
+frame strike anchor=2,4 attach=eye0:4,2
+33333........
+44666331.....
+18b58aa888553
+18b58bb8511..
+15b58bb853...
+b5bbb88553885
+53b58cccba98.
+5abbccc......
+
+frame recover anchor=0,6 attach=eye0:2,4
+......3333...
+...333466883.
+43448858aa853
+118b58bb8853.
+115b58bb858..
+9b5bbb8859...
+53b58ccc.....
+55abbb.......
+855..........
+5............
+
+frame hit anchor=0,4 attach=eye0:2,2
+....3333....
+..334668883.
+3348858aa853
+478b58bb8853
+885b58bb858.
+115bbb8859..
+1a5b58cc....
+799bbc......
+abbbb.......
+55b.........
+855.........
+88..........
+9...........
+
+frame faint anchor=0,6 attach=eye0:0,4
+59ba......
+bcccccb...
+bcbbbbcbb.
+8cccccba98
+45bbaaa858
+385588555.
+144333....
+
+frame alert anchor=2,4 attach=eye0:4,4
+3333......
+433111....
+886689933.
+15b58bb853
+15b58bb858
+95bbb8858.
+5b58ccc...
+59ba......
+8.........
+
+part fish-minnow/tail/minnow/small/v0
+
+frame rest anchor=8,4
+a86.....
+ba885...
+.a88533.
+..885533
+..a85535
+...88535
+..a88533
+..88553.
+.a8853..
+.a85....
+b9......
+
+frame approach anchor=8,8
+......b9..
+......a85.
+......a885
+......9885
+......9885
+......8855
+.....a8855
+....a88553
+..ba885553
+ba8855aa11
+b98.....aa
+
+frame windup anchor=6,8
+a8......
+ba85....
+.aa885..
+..a8885.
+...a8855
+....ba85
+.....a88
+.....a88
+.....885
+....a885
+...aa885
+..ba8855
+.baa8555
+ba8855..
+b98.....
+
+frame strike anchor=8,4
+.....b9...
+.....a85..
+.....a885.
+.....98853
+....a88553
+...a885538
+.ba8855311
+ba8855aa11
+b98.....aa
+
+frame recover anchor=8,4
+..ba...........
+..a88..........
+..a885.........
+..98855........
+..88553.....ba8
+..88553...baa85
+..a85553ba8855.
+..a8555388855..
+.a8533555533...
+a8533111133....
+
+frame hit anchor=8,4
+........3..
+........3..
+.......34..
+.......34..
+......a88..
+.....ba53..
+....a885339
+...a885533.
+..ba88553..
+.ba8...85..
+b9.....85..
+.......ba..
+
+frame faint anchor=8,4
+a8......
+ba885...
+.a886533
+..a88553
+...88535
+..a88533
+..a88553
+.ba885..
+.a885...
+ba85....
+b9......
+
+frame alert anchor=8,6
+a8......
+ba85....
+.a8865..
+..988553
+..a88553
+...88535
+..a88533
+..a88538
+.b885...
+.a86....
+ba......
+b.......
+
+part fish-minnow/eyes/minnow/small/v0
+
+frame rest anchor=0,0
+ed
+dd
+
+frame approach anchor=0,0
+ed
+dd
+
+frame windup anchor=0,0
+ed
+dd
+
+frame strike anchor=0,0
+ed
+dd
+
+frame recover anchor=0,0
+ed
+dd
+
+frame hit anchor=0,0
+ed
+dd
+
+frame faint anchor=2,0
+3333
+
+frame alert anchor=0,0
+ed
+dd
+
+part fish-minnow/torso/fallback/small/v0
+frame rest anchor=5,2
+3....44.....
+33.3444333..
+.2333333333d
+223222222232
+22..222221..
+layer plated
+............
+...443......
+...332.443..
+...22..332..
+.......22...
+layer chitinous
+............
+....42......
+....342.42..
+.....42.342.
+.........4..
+
+fallback fish-minnow fish-minnow/torso/fallback/small/v0

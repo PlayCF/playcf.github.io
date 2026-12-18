@@ -30,6 +30,16 @@ entry nearLimbs 0 rest 0 0
 entry head 0 rest 0 0
 entry eyes 0 rest 0 0
 
+pose alert
+entry farLimbs 0 rest 2 0
+entry farLimbs 1 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 0 rest -1 0
+entry head 0 rest 0 -5
+entry eyes 0 rest 0 0
+
 pose approach
 entry farLimbs 0 approach 0 0
 entry farLimbs 1 approach 0 0

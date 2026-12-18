@@ -10,6 +10,30 @@ qde77q
 q7dddq
 .q66q.
 
+frame lure-open-2-0 anchor=0,0
+.e8.
+7dd.
+
+frame lure-open-2-1 anchor=0,0
+....
+...8
+6dd7
+.66.
+
+frame lure-open-3-0 anchor=0,0
+.e8.
+7...
+
+frame lure-open-3-1 anchor=0,0
+....
+.dd8
+
+frame lure-open-3-2 anchor=0,0
+....
+....
+6dd7
+.66.
+
 frame lure-eye anchor=2,1
 .qqqq.
 qde77q
@@ -226,12 +250,12 @@ qdd1
 .34.
 
 frame flat-pore-0 anchor=2,1
-.1qq.
-4qqp3
-.344.
+.1q1.
+4ddd3
+.3cc.
 
 frame flat-pore-1 anchor=2,1
 .1q4
-3qq3
-..4.
+3ddd
+.cc.
 

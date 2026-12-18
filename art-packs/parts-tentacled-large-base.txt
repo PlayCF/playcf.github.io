@@ -1,0 +1,190 @@
+part tentacled/torso/fallback/large/v0
+frame rest anchor=17,11
+..........444444444.................
+.......444443333333333..............
+.......444443333333333..............
+......433333333333333333............
+....333333333333333332222...........
+....333333333333333332222...........
+....333333333333222222223...........
+......333333222222233444333.........
+......333333222222233444333.........
+.......222222333333331cc1333........
+............233333333111333333333...
+............233333333111333333333...
+.............33333333333333...3333..
+..........333334333333333333.....322
+..........333334333333333333.....322
+.......33333...433333b...22333......
+......3332.....4333..bbb....22333...
+......3332.....4333..bbb....22333...
+......322....44333....bb3.....233...
+.......22....332......332......22...
+.......22....332......332......22...
+...............2........2...........
+...............2........2...........
+
+fallback tentacled tentacled/torso/fallback/large/v0
+
+scaffold tentacled/cuttlefish/large origin=72,48
+pose rest
+entry torso 0 rest 0 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose approach
+entry torso 0 approach 0 0
+entry tail 0 rest 0 0
+entry back 0 approach 0 0
+pose windup
+entry torso 0 windup 0 0
+entry tail 0 rest 0 0
+entry back 0 windup 0 0
+pose strike contact=141,31
+entry torso 0 strike 0 0
+entry tail 0 rest 0 0
+entry back 0 strike 0 0
+pose recover
+entry torso 0 recover 0 0
+entry tail 0 rest 0 0
+entry back 0 recover 0 0
+pose hit
+entry torso 0 hit 0 0
+entry tail 0 rest 0 0
+entry back 0 hit 0 0
+pose faint
+entry torso 0 faint 0 0
+entry tail 0 rest 0 0
+entry back 0 faint 0 0
+pose alert
+entry torso 0 alert 3 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose cast
+entry torso 0 cast 0 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose dodge
+entry torso 0 dodge -5 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose victory
+entry torso 0 victory 0 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose tame
+entry torso 0 tame 11 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose feed
+entry torso 0 feed 3 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+
+scaffold tentacled/octopus/large origin=72,48
+pose rest
+entry torso 0 rest 0 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose approach
+entry torso 0 approach 0 0
+entry tail 0 rest 0 0
+entry back 0 approach 0 0
+pose windup
+entry torso 0 windup 0 0
+entry tail 0 rest 0 0
+entry back 0 windup 0 0
+pose strike contact=140,35
+entry torso 0 strike 0 0
+entry tail 0 rest 0 0
+entry back 0 strike 0 0
+pose recover
+entry torso 0 recover 0 0
+entry tail 0 rest 0 0
+entry back 0 recover 0 0
+pose hit
+entry torso 0 hit 0 0
+entry tail 0 rest 0 0
+entry back 0 hit 0 0
+pose faint
+entry torso 0 faint 0 0
+entry tail 0 rest 0 0
+entry back 0 faint 0 0
+pose alert
+entry torso 0 alert 3 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose cast
+entry torso 0 cast 0 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose dodge
+entry torso 0 dodge -13 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose victory
+entry torso 0 victory 0 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose tame
+entry torso 0 tame 15 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose feed
+entry torso 0 feed 3 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+
+scaffold tentacled/squid/large origin=72,48
+pose rest
+entry torso 0 rest 0 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose approach
+entry torso 0 approach 0 0
+entry tail 0 rest 0 0
+entry back 0 approach 0 0
+pose windup
+entry torso 0 windup 0 0
+entry tail 0 rest 0 0
+entry back 0 windup 0 0
+pose strike contact=138,77
+entry torso 0 strike 0 0
+entry tail 0 rest 0 0
+entry back 0 strike 0 0
+pose recover
+entry torso 0 recover 0 0
+entry tail 0 rest 0 0
+entry back 0 recover 0 0
+pose hit
+entry torso 0 hit 0 0
+entry tail 0 rest 0 0
+entry back 0 hit 0 0
+pose faint
+entry torso 0 faint 0 0
+entry tail 0 rest 0 0
+entry back 0 faint 0 0
+pose alert
+entry torso 0 alert 3 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose cast
+entry torso 0 cast 0 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose dodge
+entry torso 0 dodge -5 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose victory
+entry torso 0 victory 0 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose tame
+entry torso 0 tame 11 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+pose feed
+entry torso 0 feed 3 0
+entry tail 0 rest 0 0
+entry back 0 rest 0 0
+

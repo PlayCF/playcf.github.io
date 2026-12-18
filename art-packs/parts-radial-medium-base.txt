@@ -1,0 +1,135 @@
+# Medium radial bodies. Three eye-spots are drawn into each torso.
+
+scaffold radial/anemone/medium origin=48,37
+pose rest
+entry torso 0 rest 0 0
+pose approach
+entry torso 0 approach 0 0
+pose windup
+entry torso 0 windup 0 0
+pose strike contact=87,26
+entry torso 0 strike 0 0
+pose recover
+entry torso 0 recover 0 0
+pose hit
+entry torso 0 hit 0 0
+pose faint
+entry torso 0 faint 0 0
+pose alert
+entry torso 0 alert 0 0
+pose cast
+entry torso 0 cast 0 0
+pose dodge
+entry torso 0 dodge 0 0
+pose victory
+entry torso 0 victory 0 0
+pose tame
+entry torso 0 tame 0 0
+pose feed
+entry torso 0 feed 0 0
+
+part radial/torso/fallback/medium/v0
+frame rest anchor=17,8
+..............44.....4..............
+.............4433...433.............
+.........43..4333..4332..43.........
+........43333433333433334332........
+.....43.4333343333333333332..3......
+.....4333333444444333333333333......
+.....4333344443333333333333322......
+....433344443333333333333333222.....
+...43334443333333333313313312222....
+..4333444333333333333333333322222...
+..4333333333333333333333333222222...
+..4333333333333333333333322222222...
+...33333333333333333333222222222....
+....333333333333333222222222222.....
+.....3333333333222222222222222......
+......33333aaaaaaa99999999999.......
+.........aaaaaaaaa99999999..........
+
+fallback radial radial/torso/fallback/medium/v0
+
+scaffold radial/urchin/medium origin=48,37
+pose rest
+entry torso 0 rest 0 0
+pose approach
+entry torso 0 approach 0 0
+pose windup
+entry torso 0 windup 0 0
+pose strike contact=84,30
+entry torso 0 strike 0 0
+pose recover
+entry torso 0 recover 0 0
+pose hit
+entry torso 0 hit 0 0
+pose faint
+entry torso 0 faint 0 0
+pose alert
+entry torso 0 alert 0 0
+pose cast
+entry torso 0 cast 0 0
+pose dodge
+entry torso 0 dodge 0 0
+pose victory
+entry torso 0 victory 0 0
+pose tame
+entry torso 0 tame 0 0
+pose feed
+entry torso 0 feed 0 0
+
+scaffold radial/coral/medium origin=48,37
+pose rest
+entry torso 0 rest 0 0
+pose approach
+entry torso 0 approach 0 0
+pose windup
+entry torso 0 windup 0 0
+pose strike contact=91,47
+entry torso 0 strike 0 0
+pose recover
+entry torso 0 recover 0 0
+pose hit
+entry torso 0 hit 0 0
+pose faint
+entry torso 0 faint 0 0
+pose alert
+entry torso 0 alert 0 0
+pose cast
+entry torso 0 cast 0 0
+pose dodge
+entry torso 0 dodge 0 0
+pose victory
+entry torso 0 victory 0 0
+pose tame
+entry torso 0 tame 0 0
+pose feed
+entry torso 0 feed 0 0
+
+scaffold radial/cucumber/medium origin=48,37
+pose rest
+entry torso 0 rest 0 0
+pose approach
+entry torso 0 approach 0 0
+pose windup
+entry torso 0 windup 0 0
+pose strike contact=94,19
+entry torso 0 strike 0 0
+pose recover
+entry torso 0 recover 0 0
+pose hit
+entry torso 0 hit 0 0
+pose faint
+entry torso 0 faint 0 0
+pose alert
+entry torso 0 alert 0 0
+pose cast
+entry torso 0 cast 0 0
+pose dodge
+entry torso 0 dodge 0 0
+pose victory
+entry torso 0 victory 0 0
+pose tame
+entry torso 0 tame 0 0
+pose feed
+entry torso 0 feed 0 0

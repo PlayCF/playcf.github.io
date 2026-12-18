@@ -260,6 +260,228 @@ entry eyes 6 lid 0 0
 entry eyes 7 lid 0 0
 entry eyes 0 rest 0 0 eyes=0
 entry eyes 1 rest 0 0 eyes=0
+pose alert
+entry back 0 alert 0 0
+entry headFeature 0 angler-rest 0 0
+entry headFeature 1 angler-rest 0 0
+entry eyes 0 dome-eye 0 0 eyes=4
+entry eyes 0 dome-eye 0 0 eyes=6
+entry eyes 0 dome-eye 0 0 eyes=8
+entry eyes 1 dome-eye 0 0 eyes=4
+entry eyes 1 dome-eye 0 0 eyes=6
+entry eyes 1 dome-eye 0 0 eyes=8
+entry eyes 2 dome-eye 0 0 eyes=4
+entry eyes 2 dome-eye 0 0 eyes=6
+entry eyes 2 dome-eye 0 0 eyes=8
+entry eyes 3 dome-eye 0 0 eyes=4
+entry eyes 3 dome-eye 0 0 eyes=6
+entry eyes 3 dome-eye 0 0 eyes=8
+entry eyes 4 dome-eye 0 0 eyes=6
+entry eyes 4 dome-eye 0 0 eyes=8
+entry eyes 5 dome-eye 0 0 eyes=6
+entry eyes 5 dome-eye 0 0 eyes=8
+entry eyes 6 dome-eye 0 0 eyes=8
+entry eyes 7 dome-eye 0 0 eyes=8
+entry torso 0 alert 0 0
+entry head 0 angler-rest 0 0
+entry tail 0 angler-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose cast
+entry back 0 windup 0 0
+entry headFeature 0 angler-windup 0 0
+entry headFeature 1 angler-windup 0 0
+entry eyes 0 dome-eye 0 0 eyes=4
+entry eyes 0 dome-eye 0 0 eyes=6
+entry eyes 0 dome-eye 0 0 eyes=8
+entry eyes 1 dome-eye 0 0 eyes=4
+entry eyes 1 dome-eye 0 0 eyes=6
+entry eyes 1 dome-eye 0 0 eyes=8
+entry eyes 2 dome-eye 0 0 eyes=4
+entry eyes 2 dome-eye 0 0 eyes=6
+entry eyes 2 dome-eye 0 0 eyes=8
+entry eyes 3 dome-eye 0 0 eyes=4
+entry eyes 3 dome-eye 0 0 eyes=6
+entry eyes 3 dome-eye 0 0 eyes=8
+entry eyes 4 dome-eye 0 0 eyes=6
+entry eyes 4 dome-eye 0 0 eyes=8
+entry eyes 5 dome-eye 0 0 eyes=6
+entry eyes 5 dome-eye 0 0 eyes=8
+entry eyes 6 dome-eye 0 0 eyes=8
+entry eyes 7 dome-eye 0 0 eyes=8
+entry torso 0 windup 0 -3
+entry head 0 angler-windup 0 0
+entry tail 0 angler-windup 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose dodge
+entry back 0 rest 0 0
+entry headFeature 0 angler-rest 0 0
+entry headFeature 1 angler-rest 0 0
+entry eyes 0 dome-eye 0 0 eyes=4
+entry eyes 0 dome-eye 0 0 eyes=6
+entry eyes 0 dome-eye 0 0 eyes=8
+entry eyes 1 dome-eye 0 0 eyes=4
+entry eyes 1 dome-eye 0 0 eyes=6
+entry eyes 1 dome-eye 0 0 eyes=8
+entry eyes 2 dome-eye 0 0 eyes=4
+entry eyes 2 dome-eye 0 0 eyes=6
+entry eyes 2 dome-eye 0 0 eyes=8
+entry eyes 3 dome-eye 0 0 eyes=4
+entry eyes 3 dome-eye 0 0 eyes=6
+entry eyes 3 dome-eye 0 0 eyes=8
+entry eyes 4 dome-eye 0 0 eyes=6
+entry eyes 4 dome-eye 0 0 eyes=8
+entry eyes 5 dome-eye 0 0 eyes=6
+entry eyes 5 dome-eye 0 0 eyes=8
+entry eyes 6 dome-eye 0 0 eyes=8
+entry eyes 7 dome-eye 0 0 eyes=8
+entry torso 0 rest -7 -6
+entry head 0 angler-rest 0 0
+entry tail 0 angler-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose victory
+entry back 0 victory 0 0
+entry headFeature 0 angler-rest 0 0
+entry headFeature 1 angler-rest 0 0
+entry eyes 0 dome-eye 0 0 eyes=4
+entry eyes 0 dome-eye 0 0 eyes=6
+entry eyes 0 dome-eye 0 0 eyes=8
+entry eyes 1 dome-eye 0 0 eyes=4
+entry eyes 1 dome-eye 0 0 eyes=6
+entry eyes 1 dome-eye 0 0 eyes=8
+entry eyes 2 dome-eye 0 0 eyes=4
+entry eyes 2 dome-eye 0 0 eyes=6
+entry eyes 2 dome-eye 0 0 eyes=8
+entry eyes 3 dome-eye 0 0 eyes=4
+entry eyes 3 dome-eye 0 0 eyes=6
+entry eyes 3 dome-eye 0 0 eyes=8
+entry eyes 4 dome-eye 0 0 eyes=6
+entry eyes 4 dome-eye 0 0 eyes=8
+entry eyes 5 dome-eye 0 0 eyes=6
+entry eyes 5 dome-eye 0 0 eyes=8
+entry eyes 6 dome-eye 0 0 eyes=8
+entry eyes 7 dome-eye 0 0 eyes=8
+entry torso 0 victory 0 0
+entry head 0 angler-rest 0 0
+entry tail 0 angler-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose tame
+entry back 0 rest 0 0
+entry headFeature 0 angler-rest 0 0
+entry headFeature 1 angler-rest 0 0
+entry eyes 0 dome-eye 0 0 eyes=4
+entry eyes 0 dome-eye 0 0 eyes=6
+entry eyes 0 dome-eye 0 0 eyes=8
+entry eyes 1 dome-eye 0 0 eyes=4
+entry eyes 1 dome-eye 0 0 eyes=6
+entry eyes 1 dome-eye 0 0 eyes=8
+entry eyes 2 dome-eye 0 0 eyes=4
+entry eyes 2 dome-eye 0 0 eyes=6
+entry eyes 2 dome-eye 0 0 eyes=8
+entry eyes 3 dome-eye 0 0 eyes=4
+entry eyes 3 dome-eye 0 0 eyes=6
+entry eyes 3 dome-eye 0 0 eyes=8
+entry eyes 4 dome-eye 0 0 eyes=6
+entry eyes 4 dome-eye 0 0 eyes=8
+entry eyes 5 dome-eye 0 0 eyes=6
+entry eyes 5 dome-eye 0 0 eyes=8
+entry eyes 6 dome-eye 0 0 eyes=8
+entry eyes 7 dome-eye 0 0 eyes=8
+entry torso 0 rest 6 0
+entry head 0 angler-rest 0 0
+entry tail 0 angler-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose feed
+entry back 0 feed 0 0
+entry headFeature 0 angler-rest 0 0
+entry headFeature 1 angler-rest 0 0
+entry eyes 0 dome-eye 0 0 eyes=4
+entry eyes 0 dome-eye 0 0 eyes=6
+entry eyes 0 dome-eye 0 0 eyes=8
+entry eyes 1 dome-eye 0 0 eyes=4
+entry eyes 1 dome-eye 0 0 eyes=6
+entry eyes 1 dome-eye 0 0 eyes=8
+entry eyes 2 dome-eye 0 0 eyes=4
+entry eyes 2 dome-eye 0 0 eyes=6
+entry eyes 2 dome-eye 0 0 eyes=8
+entry eyes 3 dome-eye 0 0 eyes=4
+entry eyes 3 dome-eye 0 0 eyes=6
+entry eyes 3 dome-eye 0 0 eyes=8
+entry eyes 4 dome-eye 0 0 eyes=6
+entry eyes 4 dome-eye 0 0 eyes=8
+entry eyes 5 dome-eye 0 0 eyes=6
+entry eyes 5 dome-eye 0 0 eyes=8
+entry eyes 6 dome-eye 0 0 eyes=8
+entry eyes 7 dome-eye 0 0 eyes=8
+entry torso 0 feed 0 0
+entry head 0 angler-rest 0 0
+entry tail 0 angler-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
 
 scaffold fish/flat/large origin=72,48
 pose rest
@@ -399,6 +621,126 @@ entry eyes 4 lid 0 0
 entry eyes 5 lid 0 0
 entry eyes 6 lid 0 0
 entry eyes 7 lid 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose alert
+entry back 0 alert 0 0
+entry headFeature 0 flat-rest 0 0
+entry headFeature 1 flat-rest 0 0
+entry eyes 0 round-iris 0 0 eyes=1
+entry torso 0 alert 0 0
+entry head 0 flat-rest 0 0
+entry tail 0 flat-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 flat-eye 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 flat-eye 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose cast
+entry back 0 windup 0 0
+entry headFeature 0 flat-windup 0 0
+entry headFeature 1 flat-windup 0 0
+entry eyes 0 round-iris 0 0 eyes=1
+entry torso 0 windup 0 -5
+entry head 0 flat-windup 0 0
+entry tail 0 flat-windup 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 flat-eye 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 flat-eye 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose dodge
+entry back 0 rest 0 0
+entry headFeature 0 flat-rest 0 0
+entry headFeature 1 flat-rest 0 0
+entry eyes 0 round-iris 0 0 eyes=1
+entry torso 0 rest -7 -6
+entry head 0 flat-rest 0 0
+entry tail 0 flat-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 flat-eye 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 flat-eye 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose victory
+entry back 0 victory 0 0
+entry headFeature 0 flat-rest 0 0
+entry headFeature 1 flat-rest 0 0
+entry eyes 0 round-iris 0 0 eyes=1
+entry torso 0 victory 0 0
+entry head 0 flat-rest 0 0
+entry tail 0 flat-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 flat-eye 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 flat-eye 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose tame
+entry back 0 rest 0 0
+entry headFeature 0 flat-rest 0 0
+entry headFeature 1 flat-rest 0 0
+entry eyes 0 round-iris 0 0 eyes=1
+entry torso 0 rest 6 1
+entry head 0 flat-rest 0 0
+entry tail 0 flat-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 flat-eye 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 flat-eye 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose feed
+entry back 0 feed 0 0
+entry headFeature 0 flat-rest 0 0
+entry headFeature 1 flat-rest 0 0
+entry eyes 0 round-iris 0 0 eyes=1
+entry torso 0 feed 0 0
+entry head 0 flat-rest 0 0
+entry tail 0 flat-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 flat-eye 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 flat-eye 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
 entry eyes 0 rest 0 0 eyes=0
 entry eyes 1 rest 0 0 eyes=0
 
@@ -547,6 +889,132 @@ entry eyes 4 lid 0 0
 entry eyes 5 lid 0 0
 entry eyes 6 lid 0 0
 entry eyes 7 lid 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose alert
+entry back 0 alert 0 0
+entry headFeature 0 fusiform-rest 0 0
+entry headFeature 1 fusiform-rest 0 0
+entry bodyFeature 0 alert 0 0
+entry eyes 0 iris-and-pupil 0 0 eyes=8
+entry torso 0 alert 0 0
+entry head 0 fusiform-rest 0 0
+entry tail 0 fusiform-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose cast
+entry back 0 windup 0 0
+entry headFeature 0 fusiform-windup 0 0
+entry headFeature 1 fusiform-windup 0 0
+entry bodyFeature 0 windup 0 0
+entry eyes 0 iris-and-pupil 0 0 eyes=8
+entry torso 0 windup 0 -5
+entry head 0 fusiform-windup 0 0
+entry tail 0 fusiform-windup 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose dodge
+entry back 0 rest 0 0
+entry headFeature 0 fusiform-rest 0 0
+entry headFeature 1 fusiform-rest 0 0
+entry bodyFeature 0 rest 0 0
+entry eyes 0 iris-and-pupil 0 0 eyes=8
+entry torso 0 rest -7 -6
+entry head 0 fusiform-rest 0 0
+entry tail 0 fusiform-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose victory
+entry back 0 victory 0 0
+entry headFeature 0 fusiform-rest 0 0
+entry headFeature 1 fusiform-rest 0 0
+entry bodyFeature 0 victory 0 0
+entry eyes 0 iris-and-pupil 0 0 eyes=8
+entry torso 0 victory 0 0
+entry head 0 fusiform-rest 0 0
+entry tail 0 fusiform-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose tame
+entry back 0 rest 0 0
+entry headFeature 0 fusiform-rest 0 0
+entry headFeature 1 fusiform-rest 0 0
+entry bodyFeature 0 rest 0 0
+entry eyes 0 iris-and-pupil 0 0 eyes=8
+entry torso 0 rest 6 1
+entry head 0 fusiform-rest 0 0
+entry tail 0 fusiform-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose feed
+entry back 0 feed 0 0
+entry headFeature 0 fusiform-rest 0 0
+entry headFeature 1 fusiform-rest 0 0
+entry bodyFeature 0 feed 0 0
+entry eyes 0 iris-and-pupil 0 0 eyes=8
+entry torso 0 feed 0 0
+entry head 0 fusiform-rest 0 0
+entry tail 0 fusiform-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
 entry eyes 0 rest 0 0 eyes=0
 entry eyes 1 rest 0 0 eyes=0
 
@@ -732,6 +1200,168 @@ entry eyes 6 lid 0 0
 entry eyes 7 lid 0 0
 entry eyes 0 rest 0 0 eyes=0
 entry eyes 1 rest 0 0 eyes=0
+pose alert
+entry back 0 alert 0 0
+entry headFeature 0 shark-rest 0 0
+entry headFeature 1 shark-rest 0 0
+entry eyes 0 hooked-eye 0 0 eyes=8
+entry eyes 1 lit-bead 0 0 eyes=8
+entry eyes 2 lit-bead 0 0 eyes=8
+entry eyes 3 lit-bead 0 0 eyes=8
+entry eyes 4 lit-bead 0 0 eyes=8
+entry eyes 5 lit-bead 0 0 eyes=8
+entry eyes 6 lit-bead 0 0 eyes=8
+entry eyes 7 lit-bead 0 0 eyes=8
+entry torso 0 alert 0 0
+entry head 0 shark-rest 0 0
+entry tail 0 shark-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose cast
+entry back 0 windup 0 0
+entry headFeature 0 shark-windup 0 0
+entry headFeature 1 shark-windup 0 0
+entry eyes 0 hooked-eye 0 0 eyes=8
+entry eyes 1 lit-bead 0 0 eyes=8
+entry eyes 2 lit-bead 0 0 eyes=8
+entry eyes 3 lit-bead 0 0 eyes=8
+entry eyes 4 lit-bead 0 0 eyes=8
+entry eyes 5 lit-bead 0 0 eyes=8
+entry eyes 6 lit-bead 0 0 eyes=8
+entry eyes 7 lit-bead 0 0 eyes=8
+entry torso 0 windup 0 -5
+entry head 0 shark-windup 0 0
+entry tail 0 shark-windup 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose dodge
+entry back 0 rest 0 0
+entry headFeature 0 shark-rest 0 0
+entry headFeature 1 shark-rest 0 0
+entry eyes 0 hooked-eye 0 0 eyes=8
+entry eyes 1 lit-bead 0 0 eyes=8
+entry eyes 2 lit-bead 0 0 eyes=8
+entry eyes 3 lit-bead 0 0 eyes=8
+entry eyes 4 lit-bead 0 0 eyes=8
+entry eyes 5 lit-bead 0 0 eyes=8
+entry eyes 6 lit-bead 0 0 eyes=8
+entry eyes 7 lit-bead 0 0 eyes=8
+entry torso 0 rest -7 -6
+entry head 0 shark-rest 0 0
+entry tail 0 shark-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose victory
+entry back 0 victory 0 0
+entry headFeature 0 shark-rest 0 0
+entry headFeature 1 shark-rest 0 0
+entry eyes 0 hooked-eye 0 0 eyes=8
+entry eyes 1 lit-bead 0 0 eyes=8
+entry eyes 2 lit-bead 0 0 eyes=8
+entry eyes 3 lit-bead 0 0 eyes=8
+entry eyes 4 lit-bead 0 0 eyes=8
+entry eyes 5 lit-bead 0 0 eyes=8
+entry eyes 6 lit-bead 0 0 eyes=8
+entry eyes 7 lit-bead 0 0 eyes=8
+entry torso 0 victory 0 0
+entry head 0 shark-rest 0 0
+entry tail 0 shark-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose tame
+entry back 0 rest 0 0
+entry headFeature 0 shark-rest 0 0
+entry headFeature 1 shark-rest 0 0
+entry eyes 0 hooked-eye 0 0 eyes=8
+entry eyes 1 lit-bead 0 0 eyes=8
+entry eyes 2 lit-bead 0 0 eyes=8
+entry eyes 3 lit-bead 0 0 eyes=8
+entry eyes 4 lit-bead 0 0 eyes=8
+entry eyes 5 lit-bead 0 0 eyes=8
+entry eyes 6 lit-bead 0 0 eyes=8
+entry eyes 7 lit-bead 0 0 eyes=8
+entry torso 0 rest 6 1
+entry head 0 shark-rest 0 0
+entry tail 0 shark-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose feed
+entry back 0 feed 0 0
+entry headFeature 0 shark-rest 0 0
+entry headFeature 1 shark-rest 0 0
+entry eyes 0 hooked-eye 0 0 eyes=8
+entry eyes 1 lit-bead 0 0 eyes=8
+entry eyes 2 lit-bead 0 0 eyes=8
+entry eyes 3 lit-bead 0 0 eyes=8
+entry eyes 4 lit-bead 0 0 eyes=8
+entry eyes 5 lit-bead 0 0 eyes=8
+entry eyes 6 lit-bead 0 0 eyes=8
+entry eyes 7 lit-bead 0 0 eyes=8
+entry torso 0 feed 0 0
+entry head 0 shark-rest 0 0
+entry tail 0 shark-rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
 
 scaffold fish/sturgeon/large origin=72,48
 pose rest
@@ -884,6 +1514,138 @@ entry eyes 4 lid 0 0
 entry eyes 5 lid 0 0
 entry eyes 6 lid 0 0
 entry eyes 7 lid 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose alert
+entry back 0 alert 0 0
+entry headFeature 0 sturgeon-rest 0 0
+entry headFeature 1 sturgeon-rest 0 0
+entry eyes 0 iris-and-pupil 0 0 eyes=8
+entry eyes 0 iris-and-pupil 0 0 eyes=4
+entry torso 0 alert 0 0
+entry head 0 sturgeon-rest 0 0
+entry tail 0 sturgeon-rest 0 0
+entry bodyFeature 0 alert 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose cast
+entry back 0 windup 0 0
+entry headFeature 0 sturgeon-windup 0 0
+entry headFeature 1 sturgeon-windup 0 0
+entry eyes 0 iris-and-pupil 0 0 eyes=8
+entry eyes 0 iris-and-pupil 0 0 eyes=4
+entry torso 0 windup 0 -5
+entry head 0 sturgeon-windup 0 0
+entry tail 0 sturgeon-windup 0 0
+entry bodyFeature 0 rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose dodge
+entry back 0 rest 0 0
+entry headFeature 0 sturgeon-rest 0 0
+entry headFeature 1 sturgeon-rest 0 0
+entry eyes 0 iris-and-pupil 0 0 eyes=8
+entry eyes 0 iris-and-pupil 0 0 eyes=4
+entry torso 0 rest -7 -6
+entry head 0 sturgeon-rest 0 0
+entry tail 0 sturgeon-rest 0 0
+entry bodyFeature 0 rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose victory
+entry back 0 victory 0 0
+entry headFeature 0 sturgeon-rest 0 0
+entry headFeature 1 sturgeon-rest 0 0
+entry eyes 0 iris-and-pupil 0 0 eyes=8
+entry eyes 0 iris-and-pupil 0 0 eyes=4
+entry torso 0 victory 0 0
+entry head 0 sturgeon-rest 0 0
+entry tail 0 sturgeon-rest 0 0
+entry bodyFeature 0 victory 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose tame
+entry back 0 rest 0 0
+entry headFeature 0 sturgeon-rest 0 0
+entry headFeature 1 sturgeon-rest 0 0
+entry eyes 0 iris-and-pupil 0 0 eyes=8
+entry eyes 0 iris-and-pupil 0 0 eyes=4
+entry torso 0 rest 6 1
+entry head 0 sturgeon-rest 0 0
+entry tail 0 sturgeon-rest 0 0
+entry bodyFeature 0 rest 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+pose feed
+entry back 0 feed 0 0
+entry headFeature 0 sturgeon-rest 0 0
+entry headFeature 1 sturgeon-rest 0 0
+entry eyes 0 iris-and-pupil 0 0 eyes=8
+entry eyes 0 iris-and-pupil 0 0 eyes=4
+entry torso 0 feed 0 0
+entry head 0 sturgeon-rest 0 0
+entry tail 0 sturgeon-rest 0 0
+entry bodyFeature 0 feed 0 0
+entry eyes 0 bead 0 0
+entry eyes 0 socket 0 0 eyes=2
+entry eyes 1 bead 0 0
+entry eyes 1 pupil 0 0 eyes=2
+entry eyes 2 bead 0 0
+entry eyes 3 bead 0 0
+entry eyes 4 bead 0 0
+entry eyes 5 bead 0 0
+entry eyes 6 bead 0 0
+entry eyes 7 bead 0 0
 entry eyes 0 rest 0 0 eyes=0
 entry eyes 1 rest 0 0 eyes=0
 

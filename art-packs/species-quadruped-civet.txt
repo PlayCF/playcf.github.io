@@ -6,6 +6,12 @@ scaffold quadruped/civet/medium origin=47,40
 pose rest
 entry torso 0 rest 0 0
 
+pose alert
+entry torso 0 rest 0 0
+entry head 0 rest -2 -6
+entry nearLimbs 0 reach 1 -2
+entry tail 0 lift 0 0
+
 pose approach
 entry torso 0 rest 1 1
 entry head 0 reach 1 0

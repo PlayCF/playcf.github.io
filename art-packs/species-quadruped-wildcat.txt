@@ -27,6 +27,16 @@ scaffold quadruped/wildcat/medium origin=48,30
 pose rest
 entry torso 0 rest 0 0
 
+pose alert
+entry farLimbs 0 rest -1 0
+entry farLimbs 1 rest 0 0
+entry tail 0 rest 0 -2
+entry torso 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 0 rest 2 0
+entry head 0 rest 0 -5
+entry eyes 0 rest 0 0
+
 pose approach
 entry farLimbs 0 approach 0 0
 entry farLimbs 1 approach 0 0
@@ -567,11 +577,11 @@ frame hit anchor=2,2
 ..........44444
 
 frame faint anchor=2,0
-.332.............4....
-7723234..........4....
-.4663334.........4....
-........43336....4....
-.................44444
+.332..................
+7723234...............
+.4663334..............
+...6633343336333..44..
+........43336555344444
 
 part quadruped/nearLimbs/hind-wildcat/medium/v0
 
@@ -755,8 +765,8 @@ part quadruped/eyes/wildcat/medium/v0
 frame rest anchor=0,0
 ed
 
-frame faint anchor=0,0
-..
-..
-..
-12
+frame faint anchor=1,0
+....
+....
+d..d
+.dd.

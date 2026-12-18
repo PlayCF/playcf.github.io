@@ -30,6 +30,16 @@ entry nearLimbs 0 rest 0 0
 entry head 0 rest 0 0
 entry eyes 0 rest 0 0
 
+pose alert
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry tail 0 rest 0 0
+entry torso 0 alert 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry head 0 rest -3 -6
+entry eyes 0 rest 0 0
+
 pose approach
 entry farLimbs 0 approach 0 0
 entry farLimbs 1 approach 0 0
@@ -388,6 +398,22 @@ frame rest anchor=19,8 attach=near1:14,9,far1:11,9,near0:31,8,far0:36,8,head:37,
 .......99bba7774586588888999999666799886685.
 ....99bbbb6777ab796a88889855556666777444585.
 .99abbbb862229abc4a9a88886665554bb799aa5344.
+.bbbba..85227747a45999686666557bbb7993353...
+a89999.844157474a4589664333.277777755555....
+.89955..33334477a2385563333.777777435514....
+.13342..1236477723355555533..77717.4211.....
+..22.....56.47774....333333....4............
+..............7......442444.................
+
+frame alert anchor=19,8 attach=near1:14,9,far1:11,9,near0:31,8,far0:36,8,head:37,4,tail:4,9
+.............................bbcbaabcb..ac..
+............................abbcabcbabcbcb..
+..........................abbccabbccbbbbcb..
+..............9aaabbabbbbbbbcbcbaa87bbbb98b.
+..........9aacbbbbbb8988aaab9aa6aab9aaa3688.
+.......99bba7774586588888999999666799886685.
+....99bbbb6777ab796a8888985555666677744458..
+.99abbbb862229abc4a9a88886665554bb799aa53...
 .bbbba..85227747a45999686666557bbb7993353...
 a89999.844157474a4589664333.277777755555....
 .89955..33334477a2385563333.777777435514....

@@ -27,6 +27,11 @@ scaffold quadruped/jackal/medium origin=48,30
 pose rest
 entry torso 0 rest 0 0
 
+pose alert
+entry torso 0 rest 0 0
+entry head 0 rest -2 -6
+entry nearLimbs 0 rest 2 0
+
 pose approach
 entry farLimbs 0 approach 0 0
 entry farLimbs 1 approach 0 0
@@ -1081,9 +1086,9 @@ part quadruped/eyes/jackal/medium/v0
 frame rest anchor=0,0
 ed
 
-frame faint anchor=0,0
-..
-..
-..
-..
-12
+frame faint anchor=1,0
+....
+....
+....
+d..d
+.dd.

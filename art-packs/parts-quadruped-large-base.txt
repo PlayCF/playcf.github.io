@@ -446,6 +446,372 @@ entry nearWings 0 sturdy-faint 0 0
 entry headFeature 0 sturdy-faint 0 0
 entry back 0 sturdy-faint 0 0
 
+pose alert
+entry torso 0 rest-accepted 2 0 legs=0
+entry headFeature 0 sturdy-rest 0 0
+entry torso 0 rest 2 0
+entry head 0 sturdy-rest 0 -6
+entry tail 0 sturdy-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 3 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6-feet 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 3
+entry nearLimbs 1 rest-1 0 3 legs=3
+entry nearLimbs 1 rest-1-6-feet 0 3 legs=6
+entry nearLimbs 1 rest-1-8 0 3 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6-feet 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest -6 0
+entry nearLimbs 3 rest-3-8 -6 0 legs=8
+entry farLimbs 0 rest 3 0
+entry farLimbs 0 rest 6 0 legs=2
+entry farLimbs 0 rest 3 0 legs=3
+entry farLimbs 0 rest-0-6-feet 3 0 legs=6
+entry farLimbs 0 rest-0-6 3 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6-feet 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 3 -1
+entry farLimbs 2 rest-2-6-feet 3 -1 legs=6
+entry farLimbs 2 rest-2-8 3 -1 legs=8
+entry farLimbs 3 rest 3 -4
+entry farLimbs 3 rest-3-8 3 -4 legs=8
+entry nearWings 0 sturdy-rest 0 0
+entry back 0 sturdy-rest 0 0
+entry torso 0 sturdy-rest-6-stance 2 0 legs=6
+entry tail 0 sturdy-rest-6-stance 0 0 legs=6
+
+pose cast
+entry torso 0 rest-accepted -2 0 legs=0
+entry headFeature 0 sturdy-rest 0 0
+entry torso 0 rest -2 0
+entry head 0 sturdy-rest 5 -3
+entry tail 0 sturdy-rest 0 -3
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 3 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6-feet 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 3
+entry nearLimbs 1 rest-1 0 3 legs=3
+entry nearLimbs 1 rest-1-6-feet 0 3 legs=6
+entry nearLimbs 1 rest-1-8 0 3 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6-feet 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest -6 0
+entry nearLimbs 3 rest-3-8 -6 0 legs=8
+entry farLimbs 0 rest 3 0
+entry farLimbs 0 rest 6 0 legs=2
+entry farLimbs 0 rest 3 0 legs=3
+entry farLimbs 0 rest-0-6-feet 3 0 legs=6
+entry farLimbs 0 rest-0-6 3 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6-feet 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 3 -1
+entry farLimbs 2 rest-2-6-feet 3 -1 legs=6
+entry farLimbs 2 rest-2-8 3 -1 legs=8
+entry farLimbs 3 rest 3 -4
+entry farLimbs 3 rest-3-8 3 -4 legs=8
+entry nearWings 0 sturdy-rest 0 0
+entry back 0 sturdy-rest 0 0
+entry torso 0 sturdy-rest-6-stance -2 0 legs=6
+entry tail 0 sturdy-rest-6-stance 0 -3 legs=6
+
+pose dodge
+entry torso 0 rest-accepted -6 0 legs=0
+entry headFeature 0 sturdy-rest 0 0
+entry torso 0 rest -6 0
+entry head 0 sturdy-rest -3 0
+entry tail 0 sturdy-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 3 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6-feet 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 3
+entry nearLimbs 1 rest-1 0 3 legs=3
+entry nearLimbs 1 rest-1-6-feet 0 3 legs=6
+entry nearLimbs 1 rest-1-8 0 3 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6-feet 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest -6 0
+entry nearLimbs 3 rest-3-8 -6 0 legs=8
+entry farLimbs 0 rest 3 0
+entry farLimbs 0 rest 6 0 legs=2
+entry farLimbs 0 rest 3 0 legs=3
+entry farLimbs 0 rest-0-6-feet 3 0 legs=6
+entry farLimbs 0 rest-0-6 3 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6-feet 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 3 -1
+entry farLimbs 2 rest-2-6-feet 3 -1 legs=6
+entry farLimbs 2 rest-2-8 3 -1 legs=8
+entry farLimbs 3 rest 3 -4
+entry farLimbs 3 rest-3-8 3 -4 legs=8
+entry nearWings 0 sturdy-rest 0 0
+entry back 0 sturdy-rest 0 0
+entry torso 0 sturdy-rest-6-stance -6 0 legs=6
+entry tail 0 sturdy-rest-6-stance 0 0 legs=6
+
+pose victory
+entry headFeature 0 sweep 0 0
+entry torso 0 victory-rest-accepted -1 0 legs=0
+entry torso 0 victory-rest -1 0
+entry head 0 sturdy-rest -3 -16
+entry tail 0 sturdy-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 3 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6-feet 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 3
+entry nearLimbs 1 rest-1 0 3 legs=3
+entry nearLimbs 1 rest-1-6-feet 0 3 legs=6
+entry nearLimbs 1 rest-1-8 0 3 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6-feet 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest -6 0
+entry nearLimbs 3 rest-3-8 -6 0 legs=8
+entry farLimbs 0 rest 3 0
+entry farLimbs 0 rest 6 0 legs=2
+entry farLimbs 0 rest 3 0 legs=3
+entry farLimbs 0 rest-0-6-feet 3 0 legs=6
+entry farLimbs 0 rest-0-6 3 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6-feet 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 3 -1
+entry farLimbs 2 rest-2-6-feet 3 -1 legs=6
+entry farLimbs 2 rest-2-8 3 -1 legs=8
+entry farLimbs 3 rest 3 -4
+entry farLimbs 3 rest-3-8 3 -4 legs=8
+entry nearWings 0 sturdy-rest 0 0
+entry back 0 sturdy-rest 0 0
+entry torso 0 victory-sturdy-rest-6-stance -1 0 legs=6
+entry tail 0 sturdy-rest-6-stance 0 0 legs=6
+
+pose tame
+entry torso 0 rest-accepted -2 0 legs=0
+entry headFeature 0 sturdy-rest 0 0
+entry torso 0 rest -2 0
+entry head 0 sturdy-rest 5 3
+entry tail 0 sturdy-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 3 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6-feet 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 3
+entry nearLimbs 1 rest-1 0 3 legs=3
+entry nearLimbs 1 rest-1-6-feet 0 3 legs=6
+entry nearLimbs 1 rest-1-8 0 3 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6-feet 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest -6 0
+entry nearLimbs 3 rest-3-8 -6 0 legs=8
+entry farLimbs 0 rest 3 0
+entry farLimbs 0 rest 6 0 legs=2
+entry farLimbs 0 rest 3 0 legs=3
+entry farLimbs 0 rest-0-6-feet 3 0 legs=6
+entry farLimbs 0 rest-0-6 3 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6-feet 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 3 -1
+entry farLimbs 2 rest-2-6-feet 3 -1 legs=6
+entry farLimbs 2 rest-2-8 3 -1 legs=8
+entry farLimbs 3 rest 3 -4
+entry farLimbs 3 rest-3-8 3 -4 legs=8
+entry nearWings 0 sturdy-rest 0 0
+entry back 0 sturdy-rest 0 0
+entry torso 0 sturdy-rest-6-stance -2 0 legs=6
+entry tail 0 sturdy-rest-6-stance 0 0 legs=6
+
+pose feed
+entry torso 0 rest-accepted 0 0 legs=0
+entry headFeature 0 sturdy-rest 0 0
+entry torso 0 rest 0 0
+entry head 0 sturdy-rest 3 13
+entry tail 0 sturdy-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 3 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6-feet 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 3
+entry nearLimbs 1 rest-1 0 3 legs=3
+entry nearLimbs 1 rest-1-6-feet 0 3 legs=6
+entry nearLimbs 1 rest-1-8 0 3 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6-feet 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest -6 0
+entry nearLimbs 3 rest-3-8 -6 0 legs=8
+entry farLimbs 0 rest 3 0
+entry farLimbs 0 rest 6 0 legs=2
+entry farLimbs 0 rest 3 0 legs=3
+entry farLimbs 0 rest-0-6-feet 3 0 legs=6
+entry farLimbs 0 rest-0-6 3 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6-feet 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 3 -1
+entry farLimbs 2 rest-2-6-feet 3 -1 legs=6
+entry farLimbs 2 rest-2-8 3 -1 legs=8
+entry farLimbs 3 rest 3 -4
+entry farLimbs 3 rest-3-8 3 -4 legs=8
+entry nearWings 0 sturdy-rest 0 0
+entry back 0 sturdy-rest 0 0
+entry torso 0 sturdy-rest-6-stance 0 0 legs=6
+entry tail 0 sturdy-rest-6-stance 0 0 legs=6
+
 scaffold quadruped/crystalline/large origin=70,56
 
 pose rest
@@ -881,6 +1247,378 @@ entry bodyFeature 0 rest 0 0
 entry back 0 crystalline-faint 0 0
 entry nearWings 0 crystalline-faint 0 0
 entry headFeature 0 crystalline-faint 0 0
+
+pose alert
+entry headFeature 0 crystalline-rest 0 1
+entry torso 0 rest 0 0
+entry torso 0 rest 0 -3 legs=3
+entry torso 0 rest 0 -1 legs=6
+entry torso 0 rest 0 -1 legs=8
+entry head 0 crystalline-rest 0 -6
+entry tail 0 crystalline-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry bodyFeature 0 rest 0 0
+entry back 0 crystalline-rest 0 0
+entry nearWings 0 crystalline-rest 0 0
+
+pose cast
+entry headFeature 0 crystalline-rest 0 0
+entry torso 0 rest -3 0
+entry torso 0 rest -3 -3 legs=3
+entry torso 0 rest -3 -1 legs=6
+entry torso 0 rest -3 -1 legs=8
+entry head 0 crystalline-rest 5 -3
+entry tail 0 crystalline-rest 0 -4
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry bodyFeature 0 rest 0 0
+entry back 0 crystalline-rest 0 0
+entry nearWings 0 crystalline-rest 0 0
+
+pose dodge
+entry headFeature 0 crystalline-rest 0 0
+entry torso 0 rest -9 0
+entry torso 0 rest -9 -3 legs=3
+entry torso 0 rest -9 -1 legs=6
+entry torso 0 rest -9 -1 legs=8
+entry head 0 crystalline-rest -3 0
+entry tail 0 crystalline-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry bodyFeature 0 rest 0 0
+entry back 0 crystalline-rest 0 0
+entry nearWings 0 crystalline-rest 0 0
+
+pose victory
+entry headFeature 0 sweep 0 0
+entry torso 0 victory-rest -3 0
+entry torso 0 victory-rest -3 -3 legs=3
+entry torso 0 victory-rest -3 -1 legs=6
+entry torso 0 victory-rest -3 -1 legs=8
+entry head 0 crystalline-rest -3 -14
+entry tail 0 crystalline-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry bodyFeature 0 rest 0 0
+entry back 0 crystalline-rest 0 0
+entry nearWings 0 crystalline-rest 0 0
+
+pose tame
+entry headFeature 0 crystalline-rest 0 0
+entry torso 0 rest -2 0
+entry torso 0 rest -2 -3 legs=3
+entry torso 0 rest -2 -1 legs=6
+entry torso 0 rest -2 -1 legs=8
+entry head 0 crystalline-rest 5 3
+entry tail 0 crystalline-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry bodyFeature 0 rest 0 0
+entry back 0 crystalline-rest 0 0
+entry nearWings 0 crystalline-rest 0 0
+
+pose feed
+entry headFeature 0 crystalline-rest 0 0
+entry torso 0 rest 0 0
+entry torso 0 rest 0 -3 legs=3
+entry torso 0 rest 0 -1 legs=6
+entry torso 0 rest 0 -1 legs=8
+entry head 0 crystalline-rest 3 13
+entry tail 0 crystalline-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry bodyFeature 0 rest 0 0
+entry back 0 crystalline-rest 0 0
+entry nearWings 0 crystalline-rest 0 0
 
 scaffold quadruped/fourwinged/large origin=71,59
 
@@ -1374,6 +2112,427 @@ entry farWings 0 rest -2 0 legs=0
 entry farWings 1 rest -2 -3 legs=0
 entry bodyFeature 0 fourwinged-faint 3 -2 legs=0
 
+pose alert
+entry headFeature 0 fourwinged-rest 0 0
+entry torso 0 rest 0 0
+entry torso 0 rest1 0 -3 legs=3
+entry torso 0 rest2 0 -1 legs=6
+entry torso 0 rest2 0 -1 legs=8
+entry head 0 fourwinged-rest 0 -6
+entry tail 0 fourwinged-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry nearWings 1 rest 0 0
+entry farWings 0 rest 0 0
+entry farWings 1 rest 0 0
+entry back 0 fourwinged-rest 0 0
+entry bodyFeature 0 fourwinged-rest 0 0
+entry nearWings 0 rest -4 0 legs=0
+entry nearWings 1 rest -5 -6 legs=0
+entry farWings 0 rest -4 0 legs=0
+entry farWings 1 rest -5 -6 legs=0
+entry bodyFeature 0 fourwinged-rest 6 -5 legs=0
+
+pose cast
+entry headFeature 0 fourwinged-rest 0 0
+entry torso 0 rest -3 0
+entry torso 0 rest1 -3 -3 legs=3
+entry torso 0 rest2 -3 -1 legs=6
+entry torso 0 rest2 -3 -1 legs=8
+entry head 0 fourwinged-rest 5 -3
+entry tail 0 fourwinged-rest 0 -4
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry nearWings 1 rest 0 0
+entry farWings 0 rest 0 0
+entry farWings 1 rest 0 0
+entry back 0 fourwinged-rest 0 0
+entry bodyFeature 0 fourwinged-rest 0 0
+entry nearWings 0 rest -4 0 legs=0
+entry nearWings 1 rest -5 -6 legs=0
+entry farWings 0 rest -4 0 legs=0
+entry farWings 1 rest -5 -6 legs=0
+entry bodyFeature 0 fourwinged-rest 6 -5 legs=0
+
+pose dodge
+entry headFeature 0 fourwinged-rest 0 0
+entry torso 0 rest -9 0
+entry torso 0 rest1 -9 -3 legs=3
+entry torso 0 rest2 -9 -1 legs=6
+entry torso 0 rest2 -9 -1 legs=8
+entry head 0 fourwinged-rest -3 0
+entry tail 0 fourwinged-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry nearWings 1 rest 0 0
+entry farWings 0 rest 0 0
+entry farWings 1 rest 0 0
+entry back 0 fourwinged-rest 0 0
+entry bodyFeature 0 fourwinged-rest 0 0
+entry nearWings 0 rest -4 0 legs=0
+entry nearWings 1 rest -5 -6 legs=0
+entry farWings 0 rest -4 0 legs=0
+entry farWings 1 rest -5 -6 legs=0
+entry bodyFeature 0 fourwinged-rest 6 -5 legs=0
+
+pose victory
+entry headFeature 0 sweep 0 0
+entry torso 0 victory-rest -3 0
+entry torso 0 victory-rest1 -3 -3 legs=3
+entry torso 0 victory-rest2 -3 -1 legs=6
+entry torso 0 victory-rest2 -3 -1 legs=8
+entry head 0 fourwinged-rest -3 -16
+entry tail 0 fourwinged-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 10
+entry nearLimbs 0 rest 0 0 legs=4
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry nearWings 1 rest 0 0
+entry farWings 0 rest 0 0
+entry farWings 1 rest 0 0
+entry back 0 fourwinged-rest 0 0
+entry bodyFeature 0 fourwinged-rest 0 0
+entry nearWings 0 rest -4 0 legs=0
+entry nearWings 1 rest -5 -6 legs=0
+entry farWings 0 rest -4 0 legs=0
+entry farWings 1 rest -5 -6 legs=0
+entry bodyFeature 0 fourwinged-rest 6 -5 legs=0
+
+pose tame
+entry headFeature 0 fourwinged-rest 0 0
+entry torso 0 rest -2 0
+entry torso 0 rest1 -2 -3 legs=3
+entry torso 0 rest2 -2 -1 legs=6
+entry torso 0 rest2 -2 -1 legs=8
+entry head 0 fourwinged-rest 5 3
+entry tail 0 fourwinged-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry nearWings 1 rest 0 0
+entry farWings 0 rest 0 0
+entry farWings 1 rest 0 0
+entry back 0 fourwinged-rest 0 0
+entry bodyFeature 0 fourwinged-rest 0 0
+entry nearWings 0 rest -4 0 legs=0
+entry nearWings 1 rest -5 -6 legs=0
+entry farWings 0 rest -4 0 legs=0
+entry farWings 1 rest -5 -6 legs=0
+entry bodyFeature 0 fourwinged-rest 6 -5 legs=0
+
+pose feed
+entry headFeature 0 fourwinged-rest 0 0
+entry torso 0 rest 0 0
+entry torso 0 rest1 0 -3 legs=3
+entry torso 0 rest2 0 -1 legs=6
+entry torso 0 rest2 0 -1 legs=8
+entry head 0 fourwinged-rest 3 13
+entry tail 0 fourwinged-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry nearWings 1 rest 0 0
+entry farWings 0 rest 0 0
+entry farWings 1 rest 0 0
+entry back 0 fourwinged-rest 0 0
+entry bodyFeature 0 fourwinged-rest 0 0
+entry nearWings 0 rest -4 0 legs=0
+entry nearWings 1 rest -5 -6 legs=0
+entry farWings 0 rest -4 0 legs=0
+entry farWings 1 rest -5 -6 legs=0
+entry bodyFeature 0 fourwinged-rest 6 -5 legs=0
+
 scaffold quadruped/horned/large origin=72,55
 
 pose rest
@@ -1782,6 +2941,360 @@ entry farLimbs 3 faint-3-8 5 0 legs=8
 entry headFeature 0 horned-faint 0 0
 entry nearWings 0 horned-faint 0 0
 entry back 0 horned-faint 0 0
+
+pose alert
+entry torso 0 rest-accepted 0 0 legs=3
+entry torso 0 rest 0 0
+entry head 0 horned-rest -1 -5
+entry tail 0 horned-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 6 0
+entry farLimbs 0 rest 6 0 legs=2
+entry farLimbs 0 rest 6 0 legs=3
+entry farLimbs 0 rest 6 0 legs=6
+entry farLimbs 0 rest 6 0 legs=8
+entry farLimbs 1 rest 6 0
+entry farLimbs 1 rest-1-6 6 0 legs=6
+entry farLimbs 1 rest-1-8 6 0 legs=8
+entry farLimbs 2 rest 6 0
+entry farLimbs 2 rest-2-6 6 0 legs=6
+entry farLimbs 2 rest-2-8 6 0 legs=8
+entry farLimbs 3 rest 6 0
+entry farLimbs 3 rest-3-8 6 0 legs=8
+entry headFeature 0 horned-rest 0 0
+entry nearWings 0 horned-rest 0 0
+entry back 0 horned-rest 0 0
+
+pose cast
+entry torso 0 rest-accepted -3 0 legs=3
+entry torso 0 rest -3 0
+entry head 0 horned-rest 5 -5
+entry tail 0 horned-rest 0 -3
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 6 0
+entry farLimbs 0 rest 6 0 legs=2
+entry farLimbs 0 rest 6 0 legs=3
+entry farLimbs 0 rest 6 0 legs=6
+entry farLimbs 0 rest 6 0 legs=8
+entry farLimbs 1 rest 6 0
+entry farLimbs 1 rest-1-6 6 0 legs=6
+entry farLimbs 1 rest-1-8 6 0 legs=8
+entry farLimbs 2 rest 6 0
+entry farLimbs 2 rest-2-6 6 0 legs=6
+entry farLimbs 2 rest-2-8 6 0 legs=8
+entry farLimbs 3 rest 6 0
+entry farLimbs 3 rest-3-8 6 0 legs=8
+entry headFeature 0 horned-rest 0 0
+entry nearWings 0 horned-rest 0 0
+entry back 0 horned-rest 0 0
+
+pose dodge
+entry torso 0 rest-accepted -9 0 legs=3
+entry torso 0 rest -9 0
+entry head 0 horned-rest -3 -4
+entry tail 0 horned-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 6 0
+entry farLimbs 0 rest 6 0 legs=2
+entry farLimbs 0 rest 6 0 legs=3
+entry farLimbs 0 rest 6 0 legs=6
+entry farLimbs 0 rest 6 0 legs=8
+entry farLimbs 1 rest 6 0
+entry farLimbs 1 rest-1-6 6 0 legs=6
+entry farLimbs 1 rest-1-8 6 0 legs=8
+entry farLimbs 2 rest 6 0
+entry farLimbs 2 rest-2-6 6 0 legs=6
+entry farLimbs 2 rest-2-8 6 0 legs=8
+entry farLimbs 3 rest 6 0
+entry farLimbs 3 rest-3-8 6 0 legs=8
+entry headFeature 0 horned-rest 0 0
+entry nearWings 0 horned-rest 0 0
+entry back 0 horned-rest 0 0
+
+pose victory
+entry torso 0 victory-rest-accepted -3 0 legs=3
+entry torso 0 victory-rest -3 0
+entry head 0 horned-rest -3 -5
+entry tail 0 horned-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 6 0
+entry farLimbs 0 rest 6 0 legs=2
+entry farLimbs 0 rest 6 0 legs=3
+entry farLimbs 0 rest 6 0 legs=6
+entry farLimbs 0 rest 6 0 legs=8
+entry farLimbs 1 rest 6 0
+entry farLimbs 1 rest-1-6 6 0 legs=6
+entry farLimbs 1 rest-1-8 6 0 legs=8
+entry farLimbs 2 rest 6 0
+entry farLimbs 2 rest-2-6 6 0 legs=6
+entry farLimbs 2 rest-2-8 6 0 legs=8
+entry farLimbs 3 rest 6 0
+entry farLimbs 3 rest-3-8 6 0 legs=8
+entry headFeature 0 horned-rest 0 0
+entry nearWings 0 horned-rest 0 0
+entry back 0 horned-rest 0 0
+
+pose tame
+entry torso 0 rest-accepted -3 0 legs=3
+entry torso 0 rest -3 0
+entry head 0 horned-rest 5 -1
+entry tail 0 horned-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 6 0
+entry farLimbs 0 rest 6 0 legs=2
+entry farLimbs 0 rest 6 0 legs=3
+entry farLimbs 0 rest 6 0 legs=6
+entry farLimbs 0 rest 6 0 legs=8
+entry farLimbs 1 rest 6 0
+entry farLimbs 1 rest-1-6 6 0 legs=6
+entry farLimbs 1 rest-1-8 6 0 legs=8
+entry farLimbs 2 rest 6 0
+entry farLimbs 2 rest-2-6 6 0 legs=6
+entry farLimbs 2 rest-2-8 6 0 legs=8
+entry farLimbs 3 rest 6 0
+entry farLimbs 3 rest-3-8 6 0 legs=8
+entry headFeature 0 horned-rest 0 0
+entry nearWings 0 horned-rest 0 0
+entry back 0 horned-rest 0 0
+
+pose feed
+entry torso 0 rest-accepted -1 0 legs=3
+entry torso 0 rest -1 0
+entry head 0 horned-rest 3 9
+entry tail 0 horned-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 6 0
+entry farLimbs 0 rest 6 0 legs=2
+entry farLimbs 0 rest 6 0 legs=3
+entry farLimbs 0 rest 6 0 legs=6
+entry farLimbs 0 rest 6 0 legs=8
+entry farLimbs 1 rest 6 0
+entry farLimbs 1 rest-1-6 6 0 legs=6
+entry farLimbs 1 rest-1-8 6 0 legs=8
+entry farLimbs 2 rest 6 0
+entry farLimbs 2 rest-2-6 6 0 legs=6
+entry farLimbs 2 rest-2-8 6 0 legs=8
+entry farLimbs 3 rest 6 0
+entry farLimbs 3 rest-3-8 6 0 legs=8
+entry headFeature 0 horned-rest 0 0
+entry nearWings 0 horned-rest 0 0
+entry back 0 horned-rest 0 0
 
 scaffold quadruped/shelled/large origin=72,62
 
@@ -2216,9 +3729,387 @@ entry farLimbs 2 faint-2-8 0 0 legs=8
 entry farLimbs 3 windup-3 0 0
 entry farLimbs 3 faint-3-8 0 0 legs=8
 entry bodyFeature 0 settled-lip 0 0
-entry nearWings 0 rest 0 0
+entry nearWings 0 shelled-faint 0 0
 entry headFeature 0 shelled-faint 0 0
 entry back 0 shelled-faint 0 0
+
+pose alert
+entry headFeature 0 shelled-rest 0 0
+entry torso 0 rest 0 0
+entry torso 0 rest 0 -3 legs=3
+entry torso 0 rest 0 -1 legs=6
+entry torso 0 rest 0 -1 legs=8
+entry head 0 shelled-rest 0 -6
+entry tail 0 shelled-rest 0 -6
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 s106-proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 -6 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 3 0 legs=6
+entry farLimbs 2 rest-2-8 3 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry bodyFeature 0 settled-lip 0 0
+entry bodyFeature 0 rest 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry back 0 shelled-rest 0 0
+
+pose cast
+entry headFeature 0 shelled-rest 0 0
+entry torso 0 rest -3 0
+entry torso 0 rest -3 -3 legs=3
+entry torso 0 rest -3 -1 legs=6
+entry torso 0 rest -3 -1 legs=8
+entry head 0 shelled-rest 5 -3
+entry tail 0 shelled-rest 0 -9
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 s106-proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 -6 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 3 0 legs=6
+entry farLimbs 2 rest-2-8 3 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry bodyFeature 0 settled-lip 0 0
+entry bodyFeature 0 rest 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry back 0 shelled-rest 0 0
+
+pose dodge
+entry headFeature 0 shelled-rest 0 0
+entry torso 0 rest -9 0
+entry torso 0 rest -9 -3 legs=3
+entry torso 0 rest -9 -1 legs=6
+entry torso 0 rest -9 -1 legs=8
+entry head 0 shelled-rest -3 0
+entry tail 0 shelled-rest 0 -6
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 s106-proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 -6 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 3 0 legs=6
+entry farLimbs 2 rest-2-8 3 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry bodyFeature 0 settled-lip 0 0
+entry bodyFeature 0 rest 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry back 0 shelled-rest 0 0
+
+pose victory
+entry headFeature 0 sweep 0 0
+entry torso 0 victory-rest -3 0
+entry torso 0 victory-rest -3 -3 legs=3
+entry torso 0 victory-rest -3 -1 legs=6
+entry torso 0 victory-rest -3 -1 legs=8
+entry head 0 shelled-rest -3 -16
+entry tail 0 shelled-rest 0 -6
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 s106-proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 -6 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 3 0 legs=6
+entry farLimbs 2 rest-2-8 3 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry bodyFeature 0 settled-lip 0 0
+entry bodyFeature 0 rest 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry back 0 shelled-rest 0 0
+
+pose tame
+entry headFeature 0 shelled-rest 0 0
+entry torso 0 rest -3 0
+entry torso 0 rest -3 -3 legs=3
+entry torso 0 rest -3 -1 legs=6
+entry torso 0 rest -3 -1 legs=8
+entry head 0 shelled-rest 5 3
+entry tail 0 shelled-rest 0 -6
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 s106-proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 -6 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 3 0 legs=6
+entry farLimbs 2 rest-2-8 3 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry bodyFeature 0 settled-lip 0 0
+entry bodyFeature 0 rest 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry back 0 shelled-rest 0 0
+
+pose feed
+entry headFeature 0 shelled-rest 0 0
+entry torso 0 rest -1 0
+entry torso 0 rest -1 -3 legs=3
+entry torso 0 rest -1 -1 legs=6
+entry torso 0 rest -1 -1 legs=8
+entry head 0 shelled-rest 3 10
+entry tail 0 shelled-rest 0 -6
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 s106-proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 -6 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 3 0 legs=6
+entry farLimbs 2 rest-2-8 3 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry bodyFeature 0 settled-lip 0 0
+entry bodyFeature 0 rest 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry back 0 shelled-rest 0 0
 
 scaffold quadruped/spindly/large origin=72,33
 
@@ -2649,6 +4540,372 @@ entry back 0 spindly-faint 0 0
 entry nearWings 0 spindly-faint 0 0
 entry headFeature 0 spindly-faint 0 0
 
+pose alert
+entry headFeature 0 sweep-high 0 0
+entry torso 0 rest 0 0
+entry torso 0 rest 0 -3 legs=3
+entry torso 0 rest 0 -1 legs=6
+entry torso 0 rest 0 -1 legs=8
+entry head 0 spindly-rest -1 -1
+entry tail 0 spindly-rest 0 0
+entry eyes 0 small-pit 0 0 legs=2
+entry eyes 1 small-pit 0 0 legs=2
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-8-feet 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8-feet 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8-feet 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8-feet 0 0 legs=8
+entry back 0 spindly-rest 0 0
+entry nearWings 0 spindly-rest 0 0
+
+pose cast
+entry headFeature 0 sweep-high 0 0
+entry torso 0 rest -3 0
+entry torso 0 rest -3 -3 legs=3
+entry torso 0 rest -3 -1 legs=6
+entry torso 0 rest -3 -1 legs=8
+entry head 0 spindly-rest 5 -1
+entry tail 0 spindly-rest 0 -3
+entry eyes 0 small-pit 0 0 legs=2
+entry eyes 1 small-pit 0 0 legs=2
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-8-feet 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8-feet 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8-feet 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8-feet 0 0 legs=8
+entry back 0 spindly-rest 0 0
+entry nearWings 0 spindly-rest 0 0
+
+pose dodge
+entry headFeature 0 sweep-high 0 0
+entry torso 0 rest -9 0
+entry torso 0 rest -9 -3 legs=3
+entry torso 0 rest -9 -1 legs=6
+entry torso 0 rest -9 -1 legs=8
+entry head 0 spindly-rest -3 0
+entry tail 0 spindly-rest 0 0
+entry eyes 0 small-pit 0 0 legs=2
+entry eyes 1 small-pit 0 0 legs=2
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-8-feet 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8-feet 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8-feet 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8-feet 0 0 legs=8
+entry back 0 spindly-rest 0 0
+entry nearWings 0 spindly-rest 0 0
+
+pose victory
+entry headFeature 0 sweep-high 0 0
+entry torso 0 victory-rest -3 0
+entry torso 0 victory-rest -3 -3 legs=3
+entry torso 0 victory-rest -3 -1 legs=6
+entry torso 0 victory-rest -3 -1 legs=8
+entry head 0 spindly-rest -3 -1
+entry tail 0 spindly-rest 0 0
+entry eyes 0 small-pit 0 0 legs=2
+entry eyes 1 small-pit 0 0 legs=2
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-8-feet 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8-feet 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8-feet 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8-feet 0 0 legs=8
+entry back 0 spindly-rest 0 0
+entry nearWings 0 spindly-rest 0 0
+
+pose tame
+entry headFeature 0 sweep-high 0 0
+entry torso 0 rest -1 0
+entry torso 0 rest -1 -3 legs=3
+entry torso 0 rest -1 -1 legs=6
+entry torso 0 rest -1 -1 legs=8
+entry head 0 spindly-rest 5 3
+entry tail 0 spindly-rest 0 0
+entry eyes 0 small-pit 0 0 legs=2
+entry eyes 1 small-pit 0 0 legs=2
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-8-feet 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8-feet 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8-feet 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8-feet 0 0 legs=8
+entry back 0 spindly-rest 0 0
+entry nearWings 0 spindly-rest 0 0
+
+pose feed
+entry headFeature 0 sweep-eating 0 0
+entry torso 0 rest 0 0
+entry torso 0 rest 0 -3 legs=3
+entry torso 0 rest 0 -1 legs=6
+entry torso 0 rest 0 -1 legs=8
+entry head 0 spindly-rest 3 14
+entry tail 0 spindly-rest 0 0
+entry eyes 0 small-pit 0 0 legs=2
+entry eyes 1 small-pit 0 0 legs=2
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-8-feet 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8-feet 0 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8-feet 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8-feet 0 0 legs=8
+entry back 0 spindly-rest 0 0
+entry nearWings 0 spindly-rest 0 0
+
 scaffold quadruped/squat/large origin=70,63
 
 pose rest
@@ -3058,6 +5315,366 @@ entry farLimbs 3 faint-3-8-feet 5 0 legs=8
 entry nearWings 0 squat-faint 0 0
 entry headFeature 0 squat-faint 0 0
 entry back 0 squat-faint 0 0
+
+pose alert
+entry headFeature 0 squat-rest 0 0
+entry torso 0 rest 0 0
+entry head 0 squat-rest 0 -6
+entry tail 0 squat-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 9 0
+entry farLimbs 0 rest 9 0 legs=2
+entry farLimbs 0 rest 9 0 legs=3
+entry farLimbs 0 rest 9 0 legs=6
+entry farLimbs 0 rest-0-8-feet 9 0 legs=8
+entry farLimbs 1 rest-1 9 0
+entry farLimbs 1 rest-1-6 9 0 legs=6
+entry farLimbs 1 rest-1-8-feet 8 0 legs=8
+entry farLimbs 2 rest 9 0
+entry farLimbs 2 rest-2-6 9 0 legs=6
+entry farLimbs 2 rest-2-8-feet 9 0 legs=8
+entry farLimbs 3 rest 9 0
+entry farLimbs 3 rest-3-8-feet 5 0 legs=8
+entry nearWings 0 squat-rest 0 0
+entry back 0 squat-rest 0 0
+entry torso 0 squat-rest-8-stance 0 0 legs=8
+entry tail 0 squat-rest-8-stance 0 0 legs=8
+
+pose cast
+entry headFeature 0 squat-rest 0 0
+entry torso 0 rest -3 0
+entry head 0 squat-rest 5 -3
+entry tail 0 squat-rest 0 -3
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 9 0
+entry farLimbs 0 rest 9 0 legs=2
+entry farLimbs 0 rest 9 0 legs=3
+entry farLimbs 0 rest 9 0 legs=6
+entry farLimbs 0 rest-0-8-feet 9 0 legs=8
+entry farLimbs 1 rest-1 9 0
+entry farLimbs 1 rest-1-6 9 0 legs=6
+entry farLimbs 1 rest-1-8-feet 8 0 legs=8
+entry farLimbs 2 rest 9 0
+entry farLimbs 2 rest-2-6 9 0 legs=6
+entry farLimbs 2 rest-2-8-feet 9 0 legs=8
+entry farLimbs 3 rest 9 0
+entry farLimbs 3 rest-3-8-feet 5 0 legs=8
+entry nearWings 0 squat-rest 0 0
+entry back 0 squat-rest 0 0
+entry torso 0 squat-rest-8-stance -3 0 legs=8
+entry tail 0 squat-rest-8-stance 0 -3 legs=8
+
+pose dodge
+entry headFeature 0 squat-rest 0 0
+entry torso 0 rest -8 0
+entry head 0 squat-rest -3 0
+entry tail 0 squat-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 9 0
+entry farLimbs 0 rest 9 0 legs=2
+entry farLimbs 0 rest 9 0 legs=3
+entry farLimbs 0 rest 9 0 legs=6
+entry farLimbs 0 rest-0-8-feet 9 0 legs=8
+entry farLimbs 1 rest-1 9 0
+entry farLimbs 1 rest-1-6 9 0 legs=6
+entry farLimbs 1 rest-1-8-feet 8 0 legs=8
+entry farLimbs 2 rest 9 0
+entry farLimbs 2 rest-2-6 9 0 legs=6
+entry farLimbs 2 rest-2-8-feet 9 0 legs=8
+entry farLimbs 3 rest 9 0
+entry farLimbs 3 rest-3-8-feet 5 0 legs=8
+entry nearWings 0 squat-rest 0 0
+entry back 0 squat-rest 0 0
+entry torso 0 squat-rest-8-stance -8 0 legs=8
+entry tail 0 squat-rest-8-stance 0 0 legs=8
+
+pose victory
+entry headFeature 0 squat-rest 0 0
+entry torso 0 victory-rest -3 0
+entry head 0 squat-rest -3 -15
+entry tail 0 squat-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 9 0
+entry farLimbs 0 rest 9 0 legs=2
+entry farLimbs 0 rest 9 0 legs=3
+entry farLimbs 0 rest 9 0 legs=6
+entry farLimbs 0 rest-0-8-feet 9 0 legs=8
+entry farLimbs 1 rest-1 9 0
+entry farLimbs 1 rest-1-6 9 0 legs=6
+entry farLimbs 1 rest-1-8-feet 8 0 legs=8
+entry farLimbs 2 rest 9 0
+entry farLimbs 2 rest-2-6 9 0 legs=6
+entry farLimbs 2 rest-2-8-feet 9 0 legs=8
+entry farLimbs 3 rest 9 0
+entry farLimbs 3 rest-3-8-feet 5 0 legs=8
+entry nearWings 0 squat-rest 0 0
+entry back 0 squat-rest 0 0
+entry torso 0 victory-squat-rest-8-stance -3 0 legs=8
+entry tail 0 squat-rest-8-stance 0 0 legs=8
+
+pose tame
+entry headFeature 0 squat-rest 0 0
+entry torso 0 rest -2 0
+entry head 0 squat-rest 5 3
+entry tail 0 squat-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 9 0
+entry farLimbs 0 rest 9 0 legs=2
+entry farLimbs 0 rest 9 0 legs=3
+entry farLimbs 0 rest 9 0 legs=6
+entry farLimbs 0 rest-0-8-feet 9 0 legs=8
+entry farLimbs 1 rest-1 9 0
+entry farLimbs 1 rest-1-6 9 0 legs=6
+entry farLimbs 1 rest-1-8-feet 8 0 legs=8
+entry farLimbs 2 rest 9 0
+entry farLimbs 2 rest-2-6 9 0 legs=6
+entry farLimbs 2 rest-2-8-feet 9 0 legs=8
+entry farLimbs 3 rest 9 0
+entry farLimbs 3 rest-3-8-feet 5 0 legs=8
+entry nearWings 0 squat-rest 0 0
+entry back 0 squat-rest 0 0
+entry torso 0 squat-rest-8-stance -2 0 legs=8
+entry tail 0 squat-rest-8-stance 0 0 legs=8
+
+pose feed
+entry headFeature 0 squat-rest 0 0
+entry torso 0 rest 0 0
+entry head 0 squat-rest 3 7
+entry tail 0 squat-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 9 0
+entry farLimbs 0 rest 9 0 legs=2
+entry farLimbs 0 rest 9 0 legs=3
+entry farLimbs 0 rest 9 0 legs=6
+entry farLimbs 0 rest-0-8-feet 9 0 legs=8
+entry farLimbs 1 rest-1 9 0
+entry farLimbs 1 rest-1-6 9 0 legs=6
+entry farLimbs 1 rest-1-8-feet 8 0 legs=8
+entry farLimbs 2 rest 9 0
+entry farLimbs 2 rest-2-6 9 0 legs=6
+entry farLimbs 2 rest-2-8-feet 9 0 legs=8
+entry farLimbs 3 rest 9 0
+entry farLimbs 3 rest-3-8-feet 5 0 legs=8
+entry nearWings 0 squat-rest 0 0
+entry back 0 squat-rest 0 0
+entry torso 0 squat-rest-8-stance 0 0 legs=8
+entry tail 0 squat-rest-8-stance 0 0 legs=8
 
 scaffold quadruped/tusked/large origin=70,55
 
@@ -3477,6 +6094,384 @@ entry headFeature 0 tusked-faint -1 2
 entry headFeature 1 rest 0 0
 entry nearWings 0 tusked-faint 0 0
 entry back 0 tusked-faint 0 0
+
+pose alert
+entry torso 0 rest-accepted 0 0 legs=4
+entry torso 0 rest-accepted 0 0 legs=0
+entry torso 0 rest 0 0
+entry head 0 tusked-rest 0 -6
+entry tail 0 tusked-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 8 0
+entry farLimbs 0 rest 8 0 legs=2
+entry farLimbs 0 rest 8 0 legs=3
+entry farLimbs 0 rest-0-6 8 0 legs=6
+entry farLimbs 0 rest-0-8-feet 8 0 legs=8
+entry farLimbs 1 rest-1 8 0
+entry farLimbs 1 rest-1-6 8 0 legs=6
+entry farLimbs 1 rest-1-8-feet 8 0 legs=8
+entry farLimbs 2 rest 8 0
+entry farLimbs 2 rest-2-6 8 0 legs=6
+entry farLimbs 2 rest-2-8-feet 8 0 legs=8
+entry farLimbs 3 rest 8 0
+entry farLimbs 3 rest-3-8-feet 6 0 legs=8
+entry headFeature 0 tusked-rest -1 2
+entry headFeature 1 rest 0 0
+entry nearWings 0 tusked-rest 0 0
+entry back 0 tusked-rest 0 0
+entry torso 0 tusked-rest-8-stance 0 0 legs=8
+entry tail 0 tusked-rest-8-stance 0 0 legs=8
+
+pose cast
+entry torso 0 rest-accepted -3 0 legs=4
+entry torso 0 rest-accepted -3 0 legs=0
+entry torso 0 rest -3 0
+entry head 0 tusked-rest 5 -3
+entry tail 0 tusked-rest 0 -3
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 8 0
+entry farLimbs 0 rest 8 0 legs=2
+entry farLimbs 0 rest 8 0 legs=3
+entry farLimbs 0 rest-0-6 8 0 legs=6
+entry farLimbs 0 rest-0-8-feet 8 0 legs=8
+entry farLimbs 1 rest-1 8 0
+entry farLimbs 1 rest-1-6 8 0 legs=6
+entry farLimbs 1 rest-1-8-feet 8 0 legs=8
+entry farLimbs 2 rest 8 0
+entry farLimbs 2 rest-2-6 8 0 legs=6
+entry farLimbs 2 rest-2-8-feet 8 0 legs=8
+entry farLimbs 3 rest 8 0
+entry farLimbs 3 rest-3-8-feet 6 0 legs=8
+entry headFeature 0 tusked-rest -1 2
+entry headFeature 1 rest 0 0
+entry nearWings 0 tusked-rest 0 0
+entry back 0 tusked-rest 0 0
+entry torso 0 tusked-rest-8-stance -3 0 legs=8
+entry tail 0 tusked-rest-8-stance 0 -3 legs=8
+
+pose dodge
+entry torso 0 rest-accepted -8 0 legs=4
+entry torso 0 rest-accepted -8 0 legs=0
+entry torso 0 rest -8 0
+entry head 0 tusked-rest -3 0
+entry tail 0 tusked-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 8 0
+entry farLimbs 0 rest 8 0 legs=2
+entry farLimbs 0 rest 8 0 legs=3
+entry farLimbs 0 rest-0-6 8 0 legs=6
+entry farLimbs 0 rest-0-8-feet 8 0 legs=8
+entry farLimbs 1 rest-1 8 0
+entry farLimbs 1 rest-1-6 8 0 legs=6
+entry farLimbs 1 rest-1-8-feet 8 0 legs=8
+entry farLimbs 2 rest 8 0
+entry farLimbs 2 rest-2-6 8 0 legs=6
+entry farLimbs 2 rest-2-8-feet 8 0 legs=8
+entry farLimbs 3 rest 8 0
+entry farLimbs 3 rest-3-8-feet 6 0 legs=8
+entry headFeature 0 tusked-rest -1 2
+entry headFeature 1 rest 0 0
+entry nearWings 0 tusked-rest 0 0
+entry back 0 tusked-rest 0 0
+entry torso 0 tusked-rest-8-stance -8 0 legs=8
+entry tail 0 tusked-rest-8-stance 0 0 legs=8
+
+pose victory
+entry torso 0 victory-rest-accepted -3 0 legs=4
+entry torso 0 victory-rest-accepted -3 0 legs=0
+entry torso 0 victory-rest -3 0
+entry head 0 tusked-rest -3 -9
+entry tail 0 tusked-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 8 0
+entry farLimbs 0 rest 8 0 legs=2
+entry farLimbs 0 rest 8 0 legs=3
+entry farLimbs 0 rest-0-6 8 0 legs=6
+entry farLimbs 0 rest-0-8-feet 8 0 legs=8
+entry farLimbs 1 rest-1 8 0
+entry farLimbs 1 rest-1-6 8 0 legs=6
+entry farLimbs 1 rest-1-8-feet 8 0 legs=8
+entry farLimbs 2 rest 8 0
+entry farLimbs 2 rest-2-6 8 0 legs=6
+entry farLimbs 2 rest-2-8-feet 8 0 legs=8
+entry farLimbs 3 rest 8 0
+entry farLimbs 3 rest-3-8-feet 6 0 legs=8
+entry headFeature 0 tusked-rest -1 2
+entry headFeature 1 rest 0 0
+entry nearWings 0 tusked-rest 0 0
+entry back 0 tusked-rest 0 0
+entry torso 0 victory-tusked-rest-8-stance -3 0 legs=8
+entry tail 0 tusked-rest-8-stance 0 0 legs=8
+
+pose tame
+entry torso 0 rest-accepted 6 0 legs=4
+entry torso 0 rest-accepted 6 0 legs=0
+entry torso 0 rest 6 0
+entry head 0 tusked-rest 5 3
+entry tail 0 tusked-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 8 0
+entry farLimbs 0 rest 8 0 legs=2
+entry farLimbs 0 rest 8 0 legs=3
+entry farLimbs 0 rest-0-6 8 0 legs=6
+entry farLimbs 0 rest-0-8-feet 8 0 legs=8
+entry farLimbs 1 rest-1 8 0
+entry farLimbs 1 rest-1-6 8 0 legs=6
+entry farLimbs 1 rest-1-8-feet 8 0 legs=8
+entry farLimbs 2 rest 8 0
+entry farLimbs 2 rest-2-6 8 0 legs=6
+entry farLimbs 2 rest-2-8-feet 8 0 legs=8
+entry farLimbs 3 rest 8 0
+entry farLimbs 3 rest-3-8-feet 6 0 legs=8
+entry headFeature 0 tusked-rest -1 2
+entry headFeature 1 rest 0 0
+entry nearWings 0 tusked-rest 0 0
+entry back 0 tusked-rest 0 0
+entry torso 0 tusked-rest-8-stance 6 0 legs=8
+entry tail 0 tusked-rest-8-stance 0 0 legs=8
+
+pose feed
+entry torso 0 rest-accepted 0 0 legs=4
+entry torso 0 rest-accepted 0 0 legs=0
+entry torso 0 rest 0 0
+entry head 0 tusked-rest 3 10
+entry tail 0 tusked-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8-feet 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8-feet 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8-feet 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8-feet 0 0 legs=8
+entry farLimbs 0 rest 8 0
+entry farLimbs 0 rest 8 0 legs=2
+entry farLimbs 0 rest 8 0 legs=3
+entry farLimbs 0 rest-0-6 8 0 legs=6
+entry farLimbs 0 rest-0-8-feet 8 0 legs=8
+entry farLimbs 1 rest-1 8 0
+entry farLimbs 1 rest-1-6 8 0 legs=6
+entry farLimbs 1 rest-1-8-feet 8 0 legs=8
+entry farLimbs 2 rest 8 0
+entry farLimbs 2 rest-2-6 8 0 legs=6
+entry farLimbs 2 rest-2-8-feet 8 0 legs=8
+entry farLimbs 3 rest 8 0
+entry farLimbs 3 rest-3-8-feet 6 0 legs=8
+entry headFeature 0 tusked-rest -1 2
+entry headFeature 1 rest 0 0
+entry nearWings 0 tusked-rest 0 0
+entry back 0 tusked-rest 0 0
+entry torso 0 tusked-rest-8-stance 0 0 legs=8
+entry tail 0 tusked-rest-8-stance 0 0 legs=8
 
 fallback quadruped quadruped/torso/fallback/large/v0
 
@@ -3923,6 +6918,384 @@ entry back 0 membranous-faint 0 0
 entry bodyFeature 0 membranous-faint 0 0
 entry headFeature 0 membranous-faint 0 0
 
+pose alert
+entry headFeature 0 membranous-rest 0 0
+entry torso 0 rest 0 0
+entry torso 0 rest 0 -3 legs=3
+entry torso 0 rest 0 -1 legs=6
+entry torso 0 rest 0 -1 legs=8
+entry head 0 membranous-rest 0 -6
+entry tail 0 membranous-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 -1 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry farWings 0 rest 0 0
+entry back 0 membranous-rest 0 0
+entry bodyFeature 0 membranous-rest 0 0
+
+pose cast
+entry headFeature 0 membranous-rest 0 0
+entry torso 0 rest -3 0
+entry torso 0 rest -3 -3 legs=3
+entry torso 0 rest -3 -1 legs=6
+entry torso 0 rest -3 -1 legs=8
+entry head 0 membranous-rest 5 -3
+entry tail 0 membranous-rest 0 -4
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 -1 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry farWings 0 rest 0 0
+entry back 0 membranous-rest 0 0
+entry bodyFeature 0 membranous-rest 0 0
+
+pose dodge
+entry headFeature 0 membranous-rest 0 0
+entry torso 0 rest -9 0
+entry torso 0 rest -9 -3 legs=3
+entry torso 0 rest -9 -1 legs=6
+entry torso 0 rest -9 -1 legs=8
+entry head 0 membranous-rest -3 0
+entry tail 0 membranous-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 -1 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry farWings 0 rest 0 0
+entry back 0 membranous-rest 0 0
+entry bodyFeature 0 membranous-rest 0 0
+
+pose victory
+entry headFeature 0 sweep 0 0
+entry torso 0 victory-rest -3 0
+entry torso 0 victory-rest -3 -3 legs=3
+entry torso 0 victory-rest -3 -1 legs=6
+entry torso 0 victory-rest -3 -1 legs=8
+entry head 0 membranous-rest -3 -16
+entry tail 0 membranous-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 -1 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry farWings 0 rest 0 0
+entry back 0 membranous-rest 0 0
+entry bodyFeature 0 membranous-rest 0 0
+
+pose tame
+entry headFeature 0 membranous-rest 0 0
+entry torso 0 rest -3 0
+entry torso 0 rest -3 -3 legs=3
+entry torso 0 rest -3 -1 legs=6
+entry torso 0 rest -3 -1 legs=8
+entry head 0 membranous-rest 5 3
+entry tail 0 membranous-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 -1 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry farWings 0 rest 0 0
+entry back 0 membranous-rest 0 0
+entry bodyFeature 0 membranous-rest 0 0
+
+pose feed
+entry headFeature 0 membranous-rest 0 0
+entry torso 0 rest -1 0
+entry torso 0 rest -1 -3 legs=3
+entry torso 0 rest -1 -1 legs=6
+entry torso 0 rest -1 -1 legs=8
+entry head 0 membranous-rest 3 13
+entry tail 0 membranous-rest 0 -1
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest-0-3 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1-3 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 0 0
+entry farLimbs 0 rest 0 0 legs=2
+entry farLimbs 0 rest-0-3 0 0 legs=3
+entry farLimbs 0 rest-0-6 0 0 legs=6
+entry farLimbs 0 rest-0-6 0 0 legs=8
+entry farLimbs 1 rest-1 0 0
+entry farLimbs 1 rest-1-6 0 0 legs=6
+entry farLimbs 1 rest-1-8 -1 0 legs=8
+entry farLimbs 2 rest 0 0
+entry farLimbs 2 rest-2-6 0 0 legs=6
+entry farLimbs 2 rest-2-8 0 0 legs=8
+entry farLimbs 3 rest 0 0
+entry farLimbs 3 rest-3-8 0 0 legs=8
+entry nearWings 0 rest 0 0
+entry farWings 0 rest 0 0
+entry back 0 membranous-rest 0 0
+entry bodyFeature 0 membranous-rest 0 0
+
 
 scaffold quadruped/stilt/large origin=72,39
 
@@ -4331,5 +7704,353 @@ entry farLimbs 3 faint-3-8 5 0 legs=8
 entry nearWings 0 stilt-faint 0 0
 entry headFeature 0 stilt-faint 0 0
 entry back 0 stilt-faint 0 0
+
+pose alert
+entry headFeature 0 sweep 0 0
+entry torso 0 rest 0 0
+entry head 0 stilt-rest -1 -2
+entry tail 0 stilt-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 stilt-proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 5 0
+entry farLimbs 0 rest 5 0 legs=2
+entry farLimbs 0 rest 5 0 legs=3
+entry farLimbs 0 rest-0-6 5 0 legs=6
+entry farLimbs 0 rest-0-6 5 0 legs=8
+entry farLimbs 1 rest 5 0
+entry farLimbs 1 rest-1-6 5 0 legs=6
+entry farLimbs 1 rest-1-8 5 0 legs=8
+entry farLimbs 2 rest 5 0
+entry farLimbs 2 rest-2-6 5 0 legs=6
+entry farLimbs 2 rest-2-8 5 0 legs=8
+entry farLimbs 3 rest 5 0
+entry farLimbs 3 rest-3-8 5 0 legs=8
+entry nearWings 0 stilt-rest 0 0
+entry back 0 stilt-rest 0 0
+
+pose cast
+entry headFeature 0 sweep 0 0
+entry torso 0 rest -3 0
+entry head 0 stilt-rest 5 -2
+entry tail 0 stilt-rest 0 -3
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 stilt-proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 5 0
+entry farLimbs 0 rest 5 0 legs=2
+entry farLimbs 0 rest 5 0 legs=3
+entry farLimbs 0 rest-0-6 5 0 legs=6
+entry farLimbs 0 rest-0-6 5 0 legs=8
+entry farLimbs 1 rest 5 0
+entry farLimbs 1 rest-1-6 5 0 legs=6
+entry farLimbs 1 rest-1-8 5 0 legs=8
+entry farLimbs 2 rest 5 0
+entry farLimbs 2 rest-2-6 5 0 legs=6
+entry farLimbs 2 rest-2-8 5 0 legs=8
+entry farLimbs 3 rest 5 0
+entry farLimbs 3 rest-3-8 5 0 legs=8
+entry nearWings 0 stilt-rest 0 0
+entry back 0 stilt-rest 0 0
+
+pose dodge
+entry headFeature 0 sweep 0 0
+entry torso 0 rest -8 0
+entry head 0 stilt-rest -3 0
+entry tail 0 stilt-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 stilt-proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 5 0
+entry farLimbs 0 rest 5 0 legs=2
+entry farLimbs 0 rest 5 0 legs=3
+entry farLimbs 0 rest-0-6 5 0 legs=6
+entry farLimbs 0 rest-0-6 5 0 legs=8
+entry farLimbs 1 rest 5 0
+entry farLimbs 1 rest-1-6 5 0 legs=6
+entry farLimbs 1 rest-1-8 5 0 legs=8
+entry farLimbs 2 rest 5 0
+entry farLimbs 2 rest-2-6 5 0 legs=6
+entry farLimbs 2 rest-2-8 5 0 legs=8
+entry farLimbs 3 rest 5 0
+entry farLimbs 3 rest-3-8 5 0 legs=8
+entry nearWings 0 stilt-rest 0 0
+entry back 0 stilt-rest 0 0
+
+pose victory
+entry headFeature 0 sweep 0 0
+entry torso 0 victory-rest -3 0
+entry head 0 stilt-rest -3 -2
+entry tail 0 stilt-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 stilt-proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 5 0
+entry farLimbs 0 rest 5 0 legs=2
+entry farLimbs 0 rest 5 0 legs=3
+entry farLimbs 0 rest-0-6 5 0 legs=6
+entry farLimbs 0 rest-0-6 5 0 legs=8
+entry farLimbs 1 rest 5 0
+entry farLimbs 1 rest-1-6 5 0 legs=6
+entry farLimbs 1 rest-1-8 5 0 legs=8
+entry farLimbs 2 rest 5 0
+entry farLimbs 2 rest-2-6 5 0 legs=6
+entry farLimbs 2 rest-2-8 5 0 legs=8
+entry farLimbs 3 rest 5 0
+entry farLimbs 3 rest-3-8 5 0 legs=8
+entry nearWings 0 stilt-rest 0 0
+entry back 0 stilt-rest 0 0
+
+pose tame
+entry headFeature 0 sweep-low 0 0
+entry torso 0 rest -3 0
+entry head 0 stilt-rest 5 3
+entry tail 0 stilt-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 stilt-proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 5 0
+entry farLimbs 0 rest 5 0 legs=2
+entry farLimbs 0 rest 5 0 legs=3
+entry farLimbs 0 rest-0-6 5 0 legs=6
+entry farLimbs 0 rest-0-6 5 0 legs=8
+entry farLimbs 1 rest 5 0
+entry farLimbs 1 rest-1-6 5 0 legs=6
+entry farLimbs 1 rest-1-8 5 0 legs=8
+entry farLimbs 2 rest 5 0
+entry farLimbs 2 rest-2-6 5 0 legs=6
+entry farLimbs 2 rest-2-8 5 0 legs=8
+entry farLimbs 3 rest 5 0
+entry farLimbs 3 rest-3-8 5 0 legs=8
+entry nearWings 0 stilt-rest 0 0
+entry back 0 stilt-rest 0 0
+
+pose feed
+entry headFeature 0 stilt-rest 0 0
+entry torso 0 rest -1 0
+entry head 0 stilt-rest 3 14
+entry tail 0 stilt-rest 0 0
+entry eyes 0 rest 0 0 eyes=0
+entry eyes 1 rest 0 0 eyes=0
+entry eyes 0 stilt-proof-almond 0 0 eyes=1
+entry eyes 0 orbit-orb 0 0 eyes=2
+entry eyes 1 orbit-lens 0 0 eyes=2
+entry eyes 0 orbit-orb 0 0 eyes=4
+entry eyes 1 orbit-lens 0 0 eyes=4
+entry eyes 2 orbit-temple 0 0 eyes=4
+entry eyes 3 orbit-bead 0 0 eyes=4
+entry eyes 0 orbit-orb 0 0 eyes=6
+entry eyes 1 orbit-lens 0 0 eyes=6
+entry eyes 2 orbit-temple 0 0 eyes=6
+entry eyes 3 orbit-bead 0 0 eyes=6
+entry eyes 4 orbit-bead 0 0 eyes=6
+entry eyes 5 orbit-seed 0 0 eyes=6
+entry eyes 0 orbit-orb 0 0 eyes=8
+entry eyes 1 orbit-lens 0 0 eyes=8
+entry eyes 2 orbit-temple 0 0 eyes=8
+entry eyes 3 orbit-bead 0 0 eyes=8
+entry eyes 4 orbit-bead 0 0 eyes=8
+entry eyes 5 orbit-seed 0 0 eyes=8
+entry eyes 6 orbit-seed 0 0 eyes=8
+entry eyes 7 orbit-seed 0 0 eyes=8
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 0 rest 0 0 legs=2
+entry nearLimbs 0 rest 0 0 legs=3
+entry nearLimbs 0 rest-0-6 0 0 legs=6
+entry nearLimbs 0 rest-0-8 0 0 legs=8
+entry nearLimbs 1 rest-1 0 0
+entry nearLimbs 1 rest-1 0 0 legs=3
+entry nearLimbs 1 rest-1-6 0 0 legs=6
+entry nearLimbs 1 rest-1-8 0 0 legs=8
+entry nearLimbs 2 rest 0 0
+entry nearLimbs 2 rest-2-6 0 0 legs=6
+entry nearLimbs 2 rest-2-8 0 0 legs=8
+entry nearLimbs 3 rest 0 0
+entry nearLimbs 3 rest-3-8 0 0 legs=8
+entry farLimbs 0 rest 5 0
+entry farLimbs 0 rest 5 0 legs=2
+entry farLimbs 0 rest 5 0 legs=3
+entry farLimbs 0 rest-0-6 5 0 legs=6
+entry farLimbs 0 rest-0-6 5 0 legs=8
+entry farLimbs 1 rest 5 0
+entry farLimbs 1 rest-1-6 5 0 legs=6
+entry farLimbs 1 rest-1-8 5 0 legs=8
+entry farLimbs 2 rest 5 0
+entry farLimbs 2 rest-2-6 5 0 legs=6
+entry farLimbs 2 rest-2-8 5 0 legs=8
+entry farLimbs 3 rest 5 0
+entry farLimbs 3 rest-3-8 5 0 legs=8
+entry nearWings 0 stilt-rest 0 0
+entry back 0 stilt-rest 0 0
 
 

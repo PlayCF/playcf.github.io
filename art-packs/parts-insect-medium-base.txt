@@ -251,6 +251,210 @@ entry eyes 4 pin-shut 0 0 eyes=8
 entry eyes 5 small-shut 0 0 eyes=8
 entry eyes 6 cheek-shut 0 0 eyes=8
 entry eyes 7 pearl-shut 0 0 eyes=8
+pose alert
+entry torso 0 rest 0 0
+entry back 0 rest 0 0
+entry head 0 rest 0 -4
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry eyes 0 pit 0 0 eyes=0
+entry eyes 1 pitfar 0 0 eyes=0
+entry eyes 0 beetle-eye 0 0 eyes=1
+entry eyes 0 beetle-cut-rest 0 0 eyes=2
+entry eyes 1 beetle-cut-rest-far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 back 0 0 eyes=8
+entry eyes 1 pin 0 0 eyes=8
+entry eyes 2 slit 0 0 eyes=8
+entry eyes 3 far 0 0 eyes=8
+entry eyes 4 pin 0 0 eyes=8
+entry eyes 5 small 0 0 eyes=8
+entry eyes 6 cheek 0 0 eyes=8
+entry eyes 7 pearl 0 0 eyes=8
+
+pose cast
+entry torso 0 windup 2 1
+entry back 0 windup 0 0
+entry head 0 rest 0 2
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry eyes 0 pit 0 0 eyes=0
+entry eyes 1 pitfar 0 0 eyes=0
+entry eyes 0 beetle-eye 0 0 eyes=1
+entry eyes 0 beetle-cut-rest 0 0 eyes=2
+entry eyes 1 beetle-cut-rest-far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 back 0 0 eyes=8
+entry eyes 1 pin 0 0 eyes=8
+entry eyes 2 slit 0 0 eyes=8
+entry eyes 3 far 0 0 eyes=8
+entry eyes 4 pin 0 0 eyes=8
+entry eyes 5 small 0 0 eyes=8
+entry eyes 6 cheek 0 0 eyes=8
+entry eyes 7 pearl 0 0 eyes=8
+
+pose dodge
+entry torso 0 recover -6 1
+entry back 0 recover 0 0
+entry head 0 rest -2 2
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry eyes 0 pit 0 0 eyes=0
+entry eyes 1 pitfar 0 0 eyes=0
+entry eyes 0 beetle-eye 0 0 eyes=1
+entry eyes 0 beetle-cut-rest 0 0 eyes=2
+entry eyes 1 beetle-cut-rest-far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 back 0 0 eyes=8
+entry eyes 1 pin 0 0 eyes=8
+entry eyes 2 slit 0 0 eyes=8
+entry eyes 3 far 0 0 eyes=8
+entry eyes 4 pin 0 0 eyes=8
+entry eyes 5 small 0 0 eyes=8
+entry eyes 6 cheek 0 0 eyes=8
+entry eyes 7 pearl 0 0 eyes=8
+
+pose victory
+entry torso 0 rear -2 1
+entry back 0 rest 0 0
+entry head 0 rest 0 0
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry eyes 0 pit 0 0 eyes=0
+entry eyes 1 pitfar 0 0 eyes=0
+entry eyes 0 beetle-eye 0 0 eyes=1
+entry eyes 0 beetle-cut-rest 0 0 eyes=2
+entry eyes 1 beetle-cut-rest-far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 back 0 0 eyes=8
+entry eyes 1 pin 0 0 eyes=8
+entry eyes 2 slit 0 0 eyes=8
+entry eyes 3 far 0 0 eyes=8
+entry eyes 4 pin 0 0 eyes=8
+entry eyes 5 small 0 0 eyes=8
+entry eyes 6 cheek 0 0 eyes=8
+entry eyes 7 pearl 0 0 eyes=8
+
+pose tame
+entry torso 0 strike -2 1
+entry back 0 strike 0 0
+entry head 0 rest 0 -2
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry eyes 0 pit 0 0 eyes=0
+entry eyes 1 pitfar 0 0 eyes=0
+entry eyes 0 beetle-eye 0 0 eyes=1
+entry eyes 0 beetle-cut-rest 0 0 eyes=2
+entry eyes 1 beetle-cut-rest-far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 back 0 0 eyes=8
+entry eyes 1 pin 0 0 eyes=8
+entry eyes 2 slit 0 0 eyes=8
+entry eyes 3 far 0 0 eyes=8
+entry eyes 4 pin 0 0 eyes=8
+entry eyes 5 small 0 0 eyes=8
+entry eyes 6 cheek 0 0 eyes=8
+entry eyes 7 pearl 0 0 eyes=8
+
+pose feed
+entry torso 0 faint 2 1
+entry back 0 faint 0 0
+entry head 0 rest 0 0
+entry farLimbs 0 faint -2 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry eyes 0 pit 0 0 eyes=0
+entry eyes 1 pitfar 0 0 eyes=0
+entry eyes 0 beetle-eye 0 0 eyes=1
+entry eyes 0 beetle-cut-rest 0 0 eyes=2
+entry eyes 1 beetle-cut-rest-far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 back 0 0 eyes=8
+entry eyes 1 pin 0 0 eyes=8
+entry eyes 2 slit 0 0 eyes=8
+entry eyes 3 far 0 0 eyes=8
+entry eyes 4 pin 0 0 eyes=8
+entry eyes 5 small 0 0 eyes=8
+entry eyes 6 cheek 0 0 eyes=8
+entry eyes 7 pearl 0 0 eyes=8
+
 
 scaffold insect/mantis/medium origin=48,40
 pose rest
@@ -484,6 +688,210 @@ entry eyes 4 pin-shut 0 0 eyes=8
 entry eyes 5 small-shut 0 0 eyes=8
 entry eyes 6 cheek-shut 0 0 eyes=8
 entry eyes 7 pearl-shut 0 0 eyes=8
+pose alert
+entry torso 0 rest 0 0
+entry back 0 rest 0 0
+entry head 0 mantis-rest -1 -3
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry eyes 0 mantis-cut-rest 0 0 eyes=0
+entry eyes 1 mantis-cut-rest-far 0 0 eyes=0
+entry eyes 0 mantis-eye 0 0 eyes=1
+entry eyes 0 rest 0 0 eyes=2
+entry eyes 1 far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 back 0 0 eyes=8
+entry eyes 1 pin 0 0 eyes=8
+entry eyes 2 slit 0 0 eyes=8
+entry eyes 3 far 0 0 eyes=8
+entry eyes 4 pin 0 0 eyes=8
+entry eyes 5 small 0 0 eyes=8
+entry eyes 6 cheek 0 0 eyes=8
+entry eyes 7 pearl 0 0 eyes=8
+
+pose cast
+entry torso 0 recover -2 0
+entry back 0 recover 0 0
+entry head 0 mantis-rest 0 0
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry eyes 0 mantis-cut-rest 0 0 eyes=0
+entry eyes 1 mantis-cut-rest-far 0 0 eyes=0
+entry eyes 0 mantis-eye 0 0 eyes=1
+entry eyes 0 rest 0 0 eyes=2
+entry eyes 1 far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 back 0 0 eyes=8
+entry eyes 1 pin 0 0 eyes=8
+entry eyes 2 slit 0 0 eyes=8
+entry eyes 3 far 0 0 eyes=8
+entry eyes 4 pin 0 0 eyes=8
+entry eyes 5 small 0 0 eyes=8
+entry eyes 6 cheek 0 0 eyes=8
+entry eyes 7 pearl 0 0 eyes=8
+
+pose dodge
+entry torso 0 recover -8 0
+entry back 0 recover 0 0
+entry head 0 mantis-rest -2 2
+entry farLimbs 0 recover 2 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry eyes 0 mantis-cut-rest 0 0 eyes=0
+entry eyes 1 mantis-cut-rest-far 0 0 eyes=0
+entry eyes 0 mantis-eye 0 0 eyes=1
+entry eyes 0 rest 0 0 eyes=2
+entry eyes 1 far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 back 0 0 eyes=8
+entry eyes 1 pin 0 0 eyes=8
+entry eyes 2 slit 0 0 eyes=8
+entry eyes 3 far 0 0 eyes=8
+entry eyes 4 pin 0 0 eyes=8
+entry eyes 5 small 0 0 eyes=8
+entry eyes 6 cheek 0 0 eyes=8
+entry eyes 7 pearl 0 0 eyes=8
+
+pose victory
+entry torso 0 windup -2 0
+entry back 0 windup 0 0
+entry head 0 mantis-rest -2 0
+entry farLimbs 0 strike 0 -2
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry nearLimbs 0 strike 0 -2
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry eyes 0 mantis-cut-rest 0 0 eyes=0
+entry eyes 1 mantis-cut-rest-far 0 0 eyes=0
+entry eyes 0 mantis-eye 0 0 eyes=1
+entry eyes 0 rest 0 0 eyes=2
+entry eyes 1 far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 back 0 0 eyes=8
+entry eyes 1 pin 0 0 eyes=8
+entry eyes 2 slit 0 0 eyes=8
+entry eyes 3 far 0 0 eyes=8
+entry eyes 4 pin 0 0 eyes=8
+entry eyes 5 small 0 0 eyes=8
+entry eyes 6 cheek 0 0 eyes=8
+entry eyes 7 pearl 0 0 eyes=8
+
+pose tame
+entry torso 0 strike 0 0
+entry back 0 strike 0 0
+entry head 0 mantis-rest 0 -2
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry eyes 0 mantis-cut-rest 0 0 eyes=0
+entry eyes 1 mantis-cut-rest-far 0 0 eyes=0
+entry eyes 0 mantis-eye 0 0 eyes=1
+entry eyes 0 rest 0 0 eyes=2
+entry eyes 1 far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 back 0 0 eyes=8
+entry eyes 1 pin 0 0 eyes=8
+entry eyes 2 slit 0 0 eyes=8
+entry eyes 3 far 0 0 eyes=8
+entry eyes 4 pin 0 0 eyes=8
+entry eyes 5 small 0 0 eyes=8
+entry eyes 6 cheek 0 0 eyes=8
+entry eyes 7 pearl 0 0 eyes=8
+
+pose feed
+entry torso 0 faint 2 0
+entry back 0 faint 0 0
+entry head 0 mantis-rest 0 0
+entry farLimbs 0 faint -2 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry eyes 0 mantis-cut-rest 0 0 eyes=0
+entry eyes 1 mantis-cut-rest-far 0 0 eyes=0
+entry eyes 0 mantis-eye 0 0 eyes=1
+entry eyes 0 rest 0 0 eyes=2
+entry eyes 1 far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 back 0 0 eyes=8
+entry eyes 1 pin 0 0 eyes=8
+entry eyes 2 slit 0 0 eyes=8
+entry eyes 3 far 0 0 eyes=8
+entry eyes 4 pin 0 0 eyes=8
+entry eyes 5 small 0 0 eyes=8
+entry eyes 6 cheek 0 0 eyes=8
+entry eyes 7 pearl 0 0 eyes=8
+
 
 scaffold insect/generic/medium origin=48,40
 pose rest
@@ -717,4 +1125,208 @@ entry eyes 4 compound-shut 0 0 eyes=8
 entry eyes 5 compound-shut 0 0 eyes=8
 entry eyes 6 compound-shut 0 0 eyes=8
 entry eyes 7 compound-shut 0 0 eyes=8
+pose alert
+entry torso 0 rest 0 0
+entry back 0 rest 0 0
+entry head 0 generic-rest 0 -4
+entry farLimbs 0 rest 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry nearLimbs 0 rest 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry eyes 0 ant-pit 0 0 eyes=0
+entry eyes 1 ant-far-pit 0 0 eyes=0
+entry eyes 0 generic-eye 0 0 eyes=1
+entry eyes 0 rest 0 0 eyes=2
+entry eyes 1 far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 compound 0 0 eyes=8
+entry eyes 1 compound 0 0 eyes=8
+entry eyes 2 compound 0 0 eyes=8
+entry eyes 3 compound 0 0 eyes=8
+entry eyes 4 compound 0 0 eyes=8
+entry eyes 5 compound 0 0 eyes=8
+entry eyes 6 compound 0 0 eyes=8
+entry eyes 7 compound 0 0 eyes=8
+
+pose cast
+entry torso 0 windup 2 0
+entry back 0 windup 0 0
+entry head 0 generic-rest 0 2
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 windup 0 0
+entry farLimbs 2 windup 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 windup 0 0
+entry nearLimbs 2 windup 0 0
+entry eyes 0 ant-pit 0 0 eyes=0
+entry eyes 1 ant-far-pit 0 0 eyes=0
+entry eyes 0 generic-eye 0 0 eyes=1
+entry eyes 0 rest 0 0 eyes=2
+entry eyes 1 far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 compound 0 0 eyes=8
+entry eyes 1 compound 0 0 eyes=8
+entry eyes 2 compound 0 0 eyes=8
+entry eyes 3 compound 0 0 eyes=8
+entry eyes 4 compound 0 0 eyes=8
+entry eyes 5 compound 0 0 eyes=8
+entry eyes 6 compound 0 0 eyes=8
+entry eyes 7 compound 0 0 eyes=8
+
+pose dodge
+entry torso 0 recover -8 0
+entry back 0 recover 0 0
+entry head 0 generic-rest -2 2
+entry farLimbs 0 recover 0 0
+entry farLimbs 1 recover 0 0
+entry farLimbs 2 recover 0 0
+entry nearLimbs 0 recover 0 0
+entry nearLimbs 1 recover 0 0
+entry nearLimbs 2 recover 0 0
+entry eyes 0 ant-pit 0 0 eyes=0
+entry eyes 1 ant-far-pit 0 0 eyes=0
+entry eyes 0 generic-eye 0 0 eyes=1
+entry eyes 0 rest 0 0 eyes=2
+entry eyes 1 far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 compound 0 0 eyes=8
+entry eyes 1 compound 0 0 eyes=8
+entry eyes 2 compound 0 0 eyes=8
+entry eyes 3 compound 0 0 eyes=8
+entry eyes 4 compound 0 0 eyes=8
+entry eyes 5 compound 0 0 eyes=8
+entry eyes 6 compound 0 0 eyes=8
+entry eyes 7 compound 0 0 eyes=8
+
+pose victory
+entry torso 0 rear -2 0
+entry back 0 rest 0 0
+entry head 0 generic-rest 0 0
+entry farLimbs 0 windup 0 0
+entry farLimbs 1 rest 0 0
+entry farLimbs 2 rest 0 0
+entry nearLimbs 0 windup 0 0
+entry nearLimbs 1 rest 0 0
+entry nearLimbs 2 rest 0 0
+entry eyes 0 ant-pit 0 0 eyes=0
+entry eyes 1 ant-far-pit 0 0 eyes=0
+entry eyes 0 generic-eye 0 0 eyes=1
+entry eyes 0 rest 0 0 eyes=2
+entry eyes 1 far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 compound 0 0 eyes=8
+entry eyes 1 compound 0 0 eyes=8
+entry eyes 2 compound 0 0 eyes=8
+entry eyes 3 compound 0 0 eyes=8
+entry eyes 4 compound 0 0 eyes=8
+entry eyes 5 compound 0 0 eyes=8
+entry eyes 6 compound 0 0 eyes=8
+entry eyes 7 compound 0 0 eyes=8
+
+pose tame
+entry torso 0 strike -2 0
+entry back 0 strike 0 0
+entry head 0 generic-rest 0 -2
+entry farLimbs 0 strike 0 0
+entry farLimbs 1 strike 0 0
+entry farLimbs 2 strike 0 0
+entry nearLimbs 0 strike 0 0
+entry nearLimbs 1 strike 0 0
+entry nearLimbs 2 strike 0 0
+entry eyes 0 ant-pit 0 0 eyes=0
+entry eyes 1 ant-far-pit 0 0 eyes=0
+entry eyes 0 generic-eye 0 0 eyes=1
+entry eyes 0 rest 0 0 eyes=2
+entry eyes 1 far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 compound 0 0 eyes=8
+entry eyes 1 compound 0 0 eyes=8
+entry eyes 2 compound 0 0 eyes=8
+entry eyes 3 compound 0 0 eyes=8
+entry eyes 4 compound 0 0 eyes=8
+entry eyes 5 compound 0 0 eyes=8
+entry eyes 6 compound 0 0 eyes=8
+entry eyes 7 compound 0 0 eyes=8
+
+pose feed
+entry torso 0 faint 2 0
+entry back 0 faint 0 0
+entry head 0 generic-rest 0 0
+entry farLimbs 0 faint -2 0
+entry farLimbs 1 faint 0 0
+entry farLimbs 2 faint 0 0
+entry nearLimbs 0 faint 0 0
+entry nearLimbs 1 faint 0 0
+entry nearLimbs 2 faint 0 0
+entry eyes 0 ant-pit 0 0 eyes=0
+entry eyes 1 ant-far-pit 0 0 eyes=0
+entry eyes 0 generic-eye 0 0 eyes=1
+entry eyes 0 rest 0 0 eyes=2
+entry eyes 1 far 0 0 eyes=2
+entry eyes 0 pearl 0 0 eyes=4
+entry eyes 1 slit 0 0 eyes=4
+entry eyes 2 cheek 0 0 eyes=4
+entry eyes 3 small 0 0 eyes=4
+entry eyes 0 slit 0 0 eyes=6
+entry eyes 1 pin 0 0 eyes=6
+entry eyes 2 far 0 0 eyes=6
+entry eyes 3 small 0 0 eyes=6
+entry eyes 4 cheek 0 0 eyes=6
+entry eyes 5 pearl 0 0 eyes=6
+entry eyes 0 compound 0 0 eyes=8
+entry eyes 1 compound 0 0 eyes=8
+entry eyes 2 compound 0 0 eyes=8
+entry eyes 3 compound 0 0 eyes=8
+entry eyes 4 compound 0 0 eyes=8
+entry eyes 5 compound 0 0 eyes=8
+entry eyes 6 compound 0 0 eyes=8
+entry eyes 7 compound 0 0 eyes=8
+
 
