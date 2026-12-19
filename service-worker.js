@@ -1,5 +1,5 @@
-/* 716eefd255c4a0698e5c3adb9b3f468f518bb47ab5612cfc139a15e8dcfe69e8 */
-const CF_SHELL_BUILD={"buildId":"716eefd255c4a0698e5c3adb9b3f468f518bb47ab5612cfc139a15e8dcfe69e8","workerRevision":"12731650342674e6155ecfe536e40aa93c3d732097615d10ec4561453546e723","basePath":"/","files":[{"path":"/assets/index-A_vqxiG_.js","sha256":"ee389eadf8926c90bfa70342d40dce28a23fd62950a85827094b18b99391f9f8"},{"path":"/assets/index-D7pluxrN.css","sha256":"893e53292b6e9f2a7540b2fee8e3696ed151f5a85a4c03937857cfa09798fb95"},{"path":"/icons/app-192.png","sha256":"c95ce64569cba8c75bee74eaaabbcadbd3a375ea73de27faba54d80436e04955"},{"path":"/icons/app-512.png","sha256":"787dd940acb442ac4a28fbbc5988e3e71ea47a1de8eef09ff082e9c429d57c3d"},{"path":"/icons/app-maskable-512.png","sha256":"605d3b4a91813f6a167dc18e1400058a2cb8e19d0d0a93fa413c44007fef6f92"},{"path":"/icons/app-touch-180.png","sha256":"1d2129e10e98b0fa05528ca6ac5da7b753cf1f5f9aaddf1f763e9aaa7d8fe238"},{"path":"/index.html","sha256":"9cd9e88f336829b9ab398e79f53fc5e853d16e913bf4511fdb8934bce3e80c45"},{"path":"/manifest.webmanifest","sha256":"27e0807853bb2469fb5def8f8e7fe636c39c8a7d0542151d51f6210ee918c754"}]};
+/* f41396365f3cdaa67022a60c21c89683d916bf9403809fd8ea0296443c96e264 */
+const CF_SHELL_BUILD={"buildId":"f41396365f3cdaa67022a60c21c89683d916bf9403809fd8ea0296443c96e264","workerRevision":"5d2a162ee7971c05083239494e946db1b2cf22c34f91ff8905ea16511f660302","basePath":"/","files":[{"path":"/assets/index-CoXTta4U.js","sha256":"c874e4bd129aea1d26cde2ac54a27e2cf4d2f5f475646aa1a51aa581b0df9332"},{"path":"/assets/index-D7pluxrN.css","sha256":"893e53292b6e9f2a7540b2fee8e3696ed151f5a85a4c03937857cfa09798fb95"},{"path":"/icons/app-192.png","sha256":"c95ce64569cba8c75bee74eaaabbcadbd3a375ea73de27faba54d80436e04955"},{"path":"/icons/app-512.png","sha256":"787dd940acb442ac4a28fbbc5988e3e71ea47a1de8eef09ff082e9c429d57c3d"},{"path":"/icons/app-maskable-512.png","sha256":"605d3b4a91813f6a167dc18e1400058a2cb8e19d0d0a93fa413c44007fef6f92"},{"path":"/icons/app-touch-180.png","sha256":"1d2129e10e98b0fa05528ca6ac5da7b753cf1f5f9aaddf1f763e9aaa7d8fe238"},{"path":"/index.html","sha256":"a216598a50fe59b7870ec3c636170ac2eca44e601b058b7f3f1bc51d8eae4095"},{"path":"/manifest.webmanifest","sha256":"7af43cf2f915ba6fc6ed0970fd7e7e4a1be3c72ae262d01a17d87428241c20b8"}]};
 (function() {
 	// offline/worker-source.ts
 	const SHELL_SCHEMA = "cf-v2-pixel-shell/v1";
@@ -281,21 +281,21 @@ const CF_SHELL_BUILD={"buildId":"716eefd255c4a0698e5c3adb9b3f468f518bb47ab5612cf
 			},
 			async respond(request) {
 				const url = new URL(request.url);
-				if (request.method !== "GET") return refuse(405, "Celestial Frontier is local-first; this build has no network write route.");
-				if (url.origin !== ports.origin) return refuse(403, "External resources are not part of this Celestial Frontier build.");
+				if (request.method !== "GET") return refuse(405, "Celestial Frontiers is local-first; this build has no network write route.");
+				if (url.origin !== ports.origin) return refuse(403, "External resources are not part of this Celestial Frontiers build.");
 				const state = await readState();
 				if (!state) return null;
 				const pinned = request.navigation ? null : await readPin(request.clientId);
-				if (pinned !== null && pinned !== state.activeBuildId && pinned !== state.priorBuildId) return refuse(503, "This page no longer owns a retained Celestial Frontier build.");
+				if (pinned !== null && pinned !== state.activeBuildId && pinned !== state.priorBuildId) return refuse(503, "This page no longer owns a retained Celestial Frontiers build.");
 				const selected = pinned ?? state.activeBuildId;
 				const cache = await caches.open(cacheName(selected));
 				const marker = await readMarker(cache, selected);
-				if (!marker) return refuse(503, "The selected Celestial Frontier build is incomplete.");
+				if (!marker) return refuse(503, "The selected Celestial Frontiers build is incomplete.");
 				const listed = (path) => marker.files.some((file) => file.path === path);
 				const path = request.navigation && !(listed(url.pathname) && url.pathname.endsWith(".html")) ? indexPath : url.pathname;
-				if (!listed(path)) return refuse(503, "Resource is not part of the selected Celestial Frontier build.");
+				if (!listed(path)) return refuse(503, "Resource is not part of the selected Celestial Frontiers build.");
 				const response = await cache.match(absolute(path));
-				if (!response) return refuse(503, "A required Celestial Frontier build resource is missing.");
+				if (!response) return refuse(503, "A required Celestial Frontiers build resource is missing.");
 				if (request.navigation) await pinIfPossible(validClientId(request.resultingClientId) ? request.resultingClientId : request.clientId, selected);
 				else if (pinned === null) await pinIfPossible(request.clientId, selected);
 				return response;
