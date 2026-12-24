@@ -1,5 +1,5 @@
-/* c49247cb0f34eeaeaf3a3c74ad4792d892a40dbaaf387ac8ea6ed9fb6d348625 */
-const CF_SHELL_BUILD={"buildId":"c49247cb0f34eeaeaf3a3c74ad4792d892a40dbaaf387ac8ea6ed9fb6d348625","workerRevision":"5d2a162ee7971c05083239494e946db1b2cf22c34f91ff8905ea16511f660302","basePath":"/","files":[{"path":"/assets/index-BU1vPUFY.js","sha256":"3852c0fa09b8c0fc936eea668b3c4db3fdf3f030f73e580d2a3694c0f4b88023"},{"path":"/assets/index-CoP7AvUK.css","sha256":"0ee2ffe79d15fc9d8ef32a67b3c115ff2d44f8b51895846a5e49ad865e90abdf"},{"path":"/icons/app-192.png","sha256":"c95ce64569cba8c75bee74eaaabbcadbd3a375ea73de27faba54d80436e04955"},{"path":"/icons/app-512.png","sha256":"787dd940acb442ac4a28fbbc5988e3e71ea47a1de8eef09ff082e9c429d57c3d"},{"path":"/icons/app-maskable-512.png","sha256":"605d3b4a91813f6a167dc18e1400058a2cb8e19d0d0a93fa413c44007fef6f92"},{"path":"/icons/app-touch-180.png","sha256":"1d2129e10e98b0fa05528ca6ac5da7b753cf1f5f9aaddf1f763e9aaa7d8fe238"},{"path":"/index.html","sha256":"f54b431cfbc0b95adbc0714d0979e091d94b4f9ac3573fe23ce20bafc4453cf6"},{"path":"/manifest.webmanifest","sha256":"7af43cf2f915ba6fc6ed0970fd7e7e4a1be3c72ae262d01a17d87428241c20b8"}]};
+/* 7aa92f21f947ea293972edcfe7a54f1d42d8b3e792d0e165fb1d90e8be1814d4 */
+const CF_SHELL_BUILD={"buildId":"7aa92f21f947ea293972edcfe7a54f1d42d8b3e792d0e165fb1d90e8be1814d4","workerRevision":"a8d17391dbae1a058de398636deb34b64a0f141392c2ae1dccaa23fcf2eb1c0d","basePath":"/","files":[{"path":"/assets/index-Dd4GxwnZ.css","sha256":"be8fb8a8b399fa6b3074c443ffbc5a9ee05d1645c2feaf791eea644352fc7074"},{"path":"/assets/index-PLG06rAU.js","sha256":"738bd5876e49756e34f509054f4ce9884e5d1db92ba721fc309b073a272a8a2c"},{"path":"/icons/app-192.png","sha256":"c95ce64569cba8c75bee74eaaabbcadbd3a375ea73de27faba54d80436e04955"},{"path":"/icons/app-512.png","sha256":"787dd940acb442ac4a28fbbc5988e3e71ea47a1de8eef09ff082e9c429d57c3d"},{"path":"/icons/app-maskable-512.png","sha256":"605d3b4a91813f6a167dc18e1400058a2cb8e19d0d0a93fa413c44007fef6f92"},{"path":"/icons/app-touch-180.png","sha256":"1d2129e10e98b0fa05528ca6ac5da7b753cf1f5f9aaddf1f763e9aaa7d8fe238"},{"path":"/index.html","sha256":"36145e1c9ab5ad560f227545b1874029c46b6d73cfdce17d83047ca6fc4ac174"},{"path":"/manifest.webmanifest","sha256":"7af43cf2f915ba6fc6ed0970fd7e7e4a1be3c72ae262d01a17d87428241c20b8"}]};
 (function() {
 	// offline/worker-source.ts
 	const SHELL_SCHEMA = "cf-v2-pixel-shell/v1";
@@ -263,7 +263,6 @@ const CF_SHELL_BUILD={"buildId":"c49247cb0f34eeaeaf3a3c74ad4792d892a40dbaaf387ac
 						return;
 					}
 					const next = await writeState(state.priorBuildId, state.activeBuildId);
-					await pruneBuildCaches(/* @__PURE__ */ new Set([cacheName(next.activeBuildId), cacheName(state.activeBuildId)]));
 					const result = {
 						type: "CF_PWA_ROLLBACK_RESULT",
 						schema: SHELL_SCHEMA,
